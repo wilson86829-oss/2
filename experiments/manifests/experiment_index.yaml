@@ -43,15 +43,15 @@ experiments:
     csv_files: 2
     checkpoints: 2
     summary: explagraphs_bv2_det_seeds12_20260404/BV2_DETERMINISTIC_TABLE_SEEDS0_3.txt
-  - name: explagraphs_e2repair_full_laf_20260330
-    local_size: 912M
-    csv_files: 0
-    checkpoints: 1
   - name: explagraphs_e2_repair_rank_20260330
     local_size: 816K
     csv_files: 2
     checkpoints: 0
     summary: explagraphs_e2_repair_rank_20260330/RANKING_AND_FULL.txt
+  - name: explagraphs_e2repair_full_laf_20260330
+    local_size: 912M
+    csv_files: 0
+    checkpoints: 1
   - name: explagraphs_e2repair_screen_20260330
     local_size: 24K
     csv_files: 0

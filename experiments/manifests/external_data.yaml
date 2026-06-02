@@ -1,12 +1,27 @@
-# 填写大文件外部下载链接（见 DATA_MANIFEST.md）
+# 大文件策略：不随仓库分发，按 REPRODUCTION.md 用代码重新生成
 llama_2_7b_hf:
+  required: true
   source: https://huggingface.co/meta-llama/Llama-2-7b-hf
   local_path: MixRAG-main/src/model/Llama-2-7b-hf
+  note: 需 Meta 授权；复现实验必需
+
+all_roberta_large:
+  required: true
+  source: https://huggingface.co/sentence-transformers/all-roberta-large-v1
+  local_path: MixRAG-main/src/model/all-roberta-large-v1
+  note: 图检索 embedding；复现实验必需
 
 scene_graphs_preprocessed:
-  source: " https://pan.baidu.com/s/1LTCy4xnPvMCAV28GTbWimQ?pwd=1111"
+  required: true
+  regenerate: true
+  commands:
+    - cd MixRAG-main && python -m src.dataset.preprocess.scene_graphs
+    - cd MixRAG-main && python -m src.dataset.scene_graphs
   local_path: MixRAG-main/dataset/scene_graphs/
+  note: 不下载预打包数据；split 索引已在 experiments/manifests/splits/
 
 experiment_checkpoints:
-  source: " https://pan.baidu.com/s/1QK9OwZUARlLd1C4LVkm5hg?pwd=1111"
-  local_path: MixRAG-experiment-runs/
+  required: false
+  regenerate: true
+  note: 重新运行 train.py 即可；experiments/results/ 中 CSV 供结果对比
+
