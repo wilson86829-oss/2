@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "three strikes law",
+      "escalate nonviolent offenses",
+      "too harsh",
+      "unfair sentences"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "three strikes law --[capable of]--> escalate nonviolent offenses --[has property]--> too harsh --[causes]--> unfair sentences",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "three strikes law",
+      "escalate nonviolent offenses",
+      "too harsh",
+      "court backlogs"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "three strikes law --[capable of]--> escalate nonviolent offenses --[has property]--> too harsh --[causes]--> court backlogs",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "escalate nonviolent offenses",
+      "too harsh",
+      "unfair sentences",
+      "effective"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not has property",
+        "dst": 5
+      }
+    ],
+    "text": "escalate nonviolent offenses --[has property]--> too harsh --[causes]--> unfair sentences --[not has property]--> effective",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "escalate nonviolent offenses",
+      "too harsh",
+      "court backlogs",
+      "effective"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has property",
+        "dst": 5
+      }
+    ],
+    "text": "escalate nonviolent offenses --[has property]--> too harsh --[causes]--> court backlogs --[not has property]--> effective",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

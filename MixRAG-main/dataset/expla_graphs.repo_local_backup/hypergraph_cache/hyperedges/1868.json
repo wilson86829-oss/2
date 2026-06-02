@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      2,
+      6
+    ],
+    "node_attrs": [
+      "reason for subsidized",
+      "expensive tuition",
+      "schools"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 6
+      }
+    ],
+    "text": "reason for subsidized --[has context]--> expensive tuition --[used for]--> schools",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "node_attrs": [
+      "poor",
+      "subsidized student loans",
+      "expensive tuition",
+      "schools"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 6
+      }
+    ],
+    "text": "poor --[receives action]--> subsidized student loans --[used for]--> expensive tuition --[used for]--> schools",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "students",
+      "poor",
+      "subsidized student loans",
+      "expensive tuition"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      }
+    ],
+    "text": "students --[has property]--> poor --[receives action]--> subsidized student loans --[used for]--> expensive tuition",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

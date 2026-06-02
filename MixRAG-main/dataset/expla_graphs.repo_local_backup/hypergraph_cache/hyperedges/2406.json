@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "meaningful",
+      "no purpose",
+      "meaningless",
+      "commitment"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      }
+    ],
+    "text": "meaningful --[not has property]--> no purpose --[synonym of]--> meaningless --[not part of]--> commitment",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "no purpose",
+      "meaningless",
+      "commitment",
+      "weddings"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      }
+    ],
+    "text": "no purpose --[synonym of]--> meaningless --[not part of]--> commitment --[created by]--> weddings",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "commitment",
+      "weddings",
+      "marriage",
+      "participants"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "desires",
+        "dst": 7
+      }
+    ],
+    "text": "commitment --[created by]--> weddings --[synonym of]--> marriage --[desires]--> participants",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "node_attrs": [
+      "weddings",
+      "marriage",
+      "participants",
+      "purposivness"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "desires",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "desires",
+        "dst": 8
+      }
+    ],
+    "text": "weddings --[synonym of]--> marriage --[desires]--> participants --[desires]--> purposivness",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "meaningless",
+      "commitment",
+      "weddings",
+      "marriage"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "meaningless --[not part of]--> commitment --[created by]--> weddings --[synonym of]--> marriage",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

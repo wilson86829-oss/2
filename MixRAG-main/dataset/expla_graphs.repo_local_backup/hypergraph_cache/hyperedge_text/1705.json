@@ -1,0 +1,6 @@
+{
+  "0": "people --[receives action]--> helped --[antonym of]--> damaging",
+  "1": "people --[receives action]--> helped --[has context]--> anxiety",
+  "2": "scientology --[capable of]--> helped --[antonym of]--> damaging",
+  "3": "scientology --[capable of]--> helped --[has context]--> anxiety"
+}

@@ -1,0 +1,6 @@
+{
+  "0": "religion --[not part of]--> atheism --[is a]--> belief --[has context]--> freedom",
+  "1": "atheism --[is a]--> belief --[has context]--> freedom --[not part of]--> forced",
+  "2": "people --[capable of]--> choice --[used for]--> religion --[not part of]--> atheism",
+  "3": "choice --[used for]--> religion --[not part of]--> atheism --[is a]--> belief"
+}

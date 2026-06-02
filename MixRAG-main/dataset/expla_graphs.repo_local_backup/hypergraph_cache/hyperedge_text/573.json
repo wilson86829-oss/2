@@ -1,0 +1,7 @@
+{
+  "0": "school prayer --[has context]--> church and state --[desires]--> separation --[has property]--> legal backing",
+  "1": "school prayer --[used for]--> religious communities --[not has property]--> autonomy from constitution --[not part of]--> united states",
+  "2": "religious communities --[not has property]--> autonomy from constitution --[not part of]--> united states --[desires]--> legal backing",
+  "3": "autonomy from constitution --[not part of]--> united states --[desires]--> legal backing --[not desires]--> should be allowed",
+  "4": "church and state --[desires]--> separation --[has property]--> legal backing --[not desires]--> should be allowed"
+}

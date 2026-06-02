@@ -1,0 +1,173 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "based on need",
+      "people",
+      "very sick",
+      "need them most"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "capable of",
+        "dst": 7
+      }
+    ],
+    "text": "based on need --[has context]--> people --[capable of]--> very sick --[capable of]--> need them most",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "who gets organs",
+      "based on need",
+      "who can pay"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has context",
+        "dst": 2
+      }
+    ],
+    "text": "who gets organs --[desires]--> based on need --[not has context]--> who can pay",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "medical science",
+      "based on need",
+      "who can pay"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has context",
+        "dst": 2
+      }
+    ],
+    "text": "medical science --[capable of]--> based on need --[not has context]--> who can pay",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "who gets organs",
+      "based on need",
+      "people",
+      "very sick"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 6
+      }
+    ],
+    "text": "who gets organs --[desires]--> based on need --[has context]--> people --[capable of]--> very sick",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      1,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "medical science",
+      "based on need",
+      "people",
+      "very sick"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 6
+      }
+    ],
+    "text": "medical science --[capable of]--> based on need --[has context]--> people --[capable of]--> very sick",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

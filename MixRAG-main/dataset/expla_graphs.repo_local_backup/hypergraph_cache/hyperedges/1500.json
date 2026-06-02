@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "take action",
+      "kill",
+      "necessary",
+      "after the accusation"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      }
+    ],
+    "text": "take action --[part of]--> kill --[capable of]--> necessary --[has property]--> after the accusation",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      0,
+      5
+    ],
+    "node_attrs": [
+      "people",
+      "take action",
+      "trial by law"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "people --[desires]--> take action --[not desires]--> trial by law",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "people",
+      "take action",
+      "kill",
+      "necessary"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "people --[desires]--> take action --[part of]--> kill --[capable of]--> necessary",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

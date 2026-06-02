@@ -1,0 +1,180 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "fully managed",
+      "america",
+      "american laws",
+      "us laws"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not at location",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "fully managed --[not at location]--> america --[has property]--> american laws --[synonym of]--> us laws",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "prison camp",
+      "controls",
+      "fully managed",
+      "america"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not at location",
+        "dst": 3
+      }
+    ],
+    "text": "prison camp --[desires]--> controls --[part of]--> fully managed --[not at location]--> america",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "controls",
+      "fully managed",
+      "america",
+      "american laws"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not at location",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "controls --[part of]--> fully managed --[not at location]--> america --[has property]--> american laws",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "controls",
+      "fully managed",
+      "america",
+      "united states"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not at location",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "controls --[part of]--> fully managed --[not at location]--> america --[synonym of]--> united states",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      0,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "prison camp",
+      "american laws",
+      "us laws"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "prison camp --[not has context]--> american laws --[synonym of]--> us laws",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

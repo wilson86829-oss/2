@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "node_attrs": [
+      "surrogacy",
+      "rented womb",
+      "implanted embryo",
+      "no biological link"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 6
+      }
+    ],
+    "text": "surrogacy --[is a]--> rented womb --[has subevent]--> implanted embryo --[capable of]--> no biological link",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      6,
+      4
+    ],
+    "node_attrs": [
+      "rented womb",
+      "implanted embryo",
+      "no biological link",
+      "biological connection"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "antonym of",
+        "dst": 4
+      }
+    ],
+    "text": "rented womb --[has subevent]--> implanted embryo --[capable of]--> no biological link --[antonym of]--> biological connection",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "rented womb",
+      "implanted embryo",
+      "no biological link",
+      "one biological parent"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not causes",
+        "dst": 7
+      }
+    ],
+    "text": "rented womb --[has subevent]--> implanted embryo --[capable of]--> no biological link --[not causes]--> one biological parent",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      6,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "implanted embryo",
+      "no biological link",
+      "biological connection",
+      "not important"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "antonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "implanted embryo --[capable of]--> no biological link --[antonym of]--> biological connection --[has property]--> not important",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "surrogacy",
+      "rented womb",
+      "implanted embryo",
+      "donated sperm egg"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "surrogacy --[is a]--> rented womb --[has subevent]--> implanted embryo --[capable of]--> donated sperm egg",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

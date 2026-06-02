@@ -1,0 +1,7 @@
+{
+  "0": "death penalty --[part of]--> justice system --[capable of]--> wrongly convicted --[created by]--> supporting evidence falsified",
+  "1": "crime --[has subevent]--> death penalty --[part of]--> justice system --[capable of]--> wrongly convicted",
+  "2": "death penalty --[part of]--> justice system --[capable of]--> wrongly convicted --[capable of]--> innocent person dying",
+  "3": "justice system --[capable of]--> wrongly convicted --[capable of]--> innocent person dying --[is not a]--> warranted",
+  "4": "people --[capable of]--> crime --[has subevent]--> death penalty --[part of]--> justice system"
+}

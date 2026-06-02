@@ -1,0 +1,6 @@
+{
+  "0": "young workers --[receives action]--> experience --[causes]--> good work --[causes]--> more valuable",
+  "1": "recruitment --[at location]--> workplaces --[has property]--> variety of roles --[has property]--> professional",
+  "2": "variety of roles --[has property]--> young workers --[receives action]--> experience --[causes]--> good work",
+  "3": "recruitment --[at location]--> workplaces --[has property]--> variety of roles --[has property]--> young workers"
+}

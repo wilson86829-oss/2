@@ -1,0 +1,5 @@
+{
+  "0": "wikipedia --[has property]--> information --[capable of]--> trust",
+  "1": "wikipedia --[has property]--> information --[part of]--> article --[capable of]--> correct",
+  "2": "information --[part of]--> article --[capable of]--> correct --[is not a]--> wrong info"
+}

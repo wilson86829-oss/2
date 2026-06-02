@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "god",
+      "eternal being",
+      "creates life",
+      "human cloning"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      }
+    ],
+    "text": "god --[is a]--> eternal being --[capable of]--> creates life --[not desires]--> human cloning",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "creates life",
+      "human cloning",
+      "moral crisis created",
+      "violates god"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 6
+      }
+    ],
+    "text": "creates life --[not desires]--> human cloning --[capable of]--> moral crisis created --[causes]--> violates god",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "creates life",
+      "human cloning",
+      "people exploited",
+      "violates god"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      }
+    ],
+    "text": "creates life --[not desires]--> human cloning --[capable of]--> people exploited --[causes]--> violates god",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      4,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "human cloning",
+      "moral crisis created",
+      "violates god",
+      "allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not desires",
+        "dst": 7
+      }
+    ],
+    "text": "human cloning --[capable of]--> moral crisis created --[causes]--> violates god --[not desires]--> allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "human cloning",
+      "people exploited",
+      "violates god",
+      "allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not desires",
+        "dst": 7
+      }
+    ],
+    "text": "human cloning --[capable of]--> people exploited --[causes]--> violates god --[not desires]--> allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

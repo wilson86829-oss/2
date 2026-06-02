@@ -1,0 +1,5 @@
+{
+  "0": "executives --[not has property]--> work harder --[part of]--> reflect hard work --[receives action]--> compensated well",
+  "1": "normal employees --[has property]--> work harder --[part of]--> reflect hard work --[receives action]--> compensated well",
+  "2": "compensation --[has context]--> reflect hard work --[receives action]--> compensated well"
+}

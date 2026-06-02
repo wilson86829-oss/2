@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "libertarianism",
+      "trample on freedoms",
+      "individual liberties",
+      "citizens have choices"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "libertarianism --[not capable of]--> trample on freedoms --[not part of]--> individual liberties --[causes]--> citizens have choices",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "trample on freedoms",
+      "individual liberties",
+      "citizens have choices",
+      "government control"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      }
+    ],
+    "text": "trample on freedoms --[not part of]--> individual liberties --[causes]--> citizens have choices --[not part of]--> government control",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "individual liberties",
+      "citizens have choices",
+      "government control",
+      "the nation"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not used for",
+        "dst": 5
+      }
+    ],
+    "text": "individual liberties --[causes]--> citizens have choices --[not part of]--> government control --[not used for]--> the nation",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

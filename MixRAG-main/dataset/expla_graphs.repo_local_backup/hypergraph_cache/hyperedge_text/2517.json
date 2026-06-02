@@ -1,0 +1,7 @@
+{
+  "0": "stem cell research --[has property]--> problematic --[has context]--> embryonic stem cells --[has context]--> abortion",
+  "1": "problematic --[has context]--> embryonic stem cells --[has context]--> abortion --[is a]--> not worth it",
+  "2": "embryonic stem cells --[has context]--> abortion --[is a]--> not worth it --[has context]--> risk",
+  "3": "abortion --[is a]--> not worth it --[has context]--> risk --[has context]--> moral disputes",
+  "4": "not worth it --[has context]--> risk --[has context]--> moral disputes --[causes]--> exhaustive to approve"
+}

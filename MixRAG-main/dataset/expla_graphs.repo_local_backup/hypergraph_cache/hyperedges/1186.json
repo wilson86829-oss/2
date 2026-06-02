@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "racial profiling",
+      "insensitive",
+      "wrong"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "racial profiling --[has property]--> insensitive --[has context]--> wrong",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

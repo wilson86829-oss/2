@@ -1,0 +1,9 @@
+Phase 1 — Reuse check (read-only verification before jobs)
+
+Verified in repository at job start:
+- src/utils/seed.py: random/np/torch/cuda manual_seed_all; cudnn.deterministic=True; cudnn.benchmark=False; TF32 off for cuda.matmul and cudnn; CUBLAS_WORKSPACE_CONFIG=:4096:8 if unset; torch.use_deterministic_algorithms(True, warn_only=True).
+- train.py: DataLoader train uses torch.Generator().manual_seed(seed); worker_init_fn when num_workers>0 (default 0).
+
+No determinism-related code was changed for this phase.
+
+Disk note (Phase 2): prior run directory explagraphs_bs5_determinism_20260403_191812 had its *.pth removed (CSVs/logs retained) to free space for eight new checkpoints; deterministic metrics for seeds 0 and 3 are taken from that pack’s logs / user record.

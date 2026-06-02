@@ -1,0 +1,143 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      0,
+      6
+    ],
+    "node_attrs": [
+      "people in need",
+      "no money",
+      "payday loans",
+      "payday loan"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not created by",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "people in need --[has property]--> no money --[not created by]--> payday loans --[synonym of]--> payday loan",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "no money",
+      "payday loans",
+      "temporary help",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not created by",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "no money --[not created by]--> payday loans --[used for]--> temporary help --[not desires]--> banned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "people in need",
+      "no money",
+      "debt"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "people in need --[has property]--> no money --[causes]--> debt",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "people in need",
+      "no money",
+      "payday loans",
+      "temporary help"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not created by",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      }
+    ],
+    "text": "people in need --[has property]--> no money --[not created by]--> payday loans --[used for]--> temporary help",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

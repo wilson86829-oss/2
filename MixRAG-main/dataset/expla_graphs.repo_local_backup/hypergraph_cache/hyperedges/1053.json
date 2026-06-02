@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "space exploration",
+      "cost much",
+      "expensive",
+      "imperative"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not created by",
+        "dst": 3
+      }
+    ],
+    "text": "space exploration --[has property]--> cost much --[part of]--> expensive --[not created by]--> imperative",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

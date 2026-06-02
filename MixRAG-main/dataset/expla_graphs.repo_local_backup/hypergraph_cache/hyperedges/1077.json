@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "compulsory voting",
+      "inefficient vote",
+      "uninformed people",
+      "good societal implementation"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not used for",
+        "dst": 3
+      }
+    ],
+    "text": "compulsory voting --[causes]--> inefficient vote --[created by]--> uninformed people --[not used for]--> good societal implementation",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

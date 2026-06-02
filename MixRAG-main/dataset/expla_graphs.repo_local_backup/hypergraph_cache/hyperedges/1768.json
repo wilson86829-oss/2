@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "citizens",
+      "murderers",
+      "capital punishment",
+      "protected"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is not a",
+        "dst": 3
+      }
+    ],
+    "text": "citizens --[capable of]--> murderers --[receives action]--> capital punishment --[is not a]--> protected",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "mistake",
+      "error",
+      "great harm"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      }
+    ],
+    "text": "mistake --[synonym of]--> error --[capable of]--> great harm",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "people",
+      "body",
+      "fragile"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "made of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      }
+    ],
+    "text": "people --[made of]--> body --[is a]--> fragile",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "people",
+      "error",
+      "great harm"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      }
+    ],
+    "text": "people --[capable of]--> error --[capable of]--> great harm",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

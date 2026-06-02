@@ -1,0 +1,6 @@
+{
+  "0": "child actors --[has property]--> young and vulnerable --[desires]--> guardians monitoring --[causes]--> well adjusted child",
+  "1": "young and vulnerable --[desires]--> guardians monitoring --[causes]--> well adjusted child --[antonym of]--> traumatized",
+  "2": "young and vulnerable --[desires]--> guardians monitoring --[causes]--> well adjusted child --[capable of]--> continue to act",
+  "3": "guardians monitoring --[causes]--> well adjusted child --[capable of]--> continue to act --[causes]--> adults actor"
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "military operations",
+      "structure",
+      "own thing",
+      "do things differently"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "military operations --[has context]--> structure --[not part of]--> own thing --[has context]--> do things differently",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "private military companies",
+      "own thing",
+      "do things differently"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "private military companies --[has context]--> own thing --[has context]--> do things differently",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

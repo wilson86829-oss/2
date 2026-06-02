@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "sensitivity",
+      "easy",
+      "doesn't hurt"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "sensitivity --[capable of]--> easy --[has context]--> doesn't hurt",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "compassionate",
+      "doesn't take anything",
+      "doesn't hurt"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 2
+      }
+    ],
+    "text": "compassionate --[has context]--> doesn't take anything --[part of]--> doesn't hurt",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "0": "telemarketing --[not causes]--> distraction --[created by]--> advertising --[not causes]--> disturbance",
+  "1": "distraction --[created by]--> advertising --[not causes]--> disturbance --[used for]--> people"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "different actors --[has context]--> adults --[not capable of]--> child's role --[desires]--> child actors",
+  "1": "hollywood --[capable of]--> movies --[created by]--> different actors --[has context]--> child",
+  "2": "movies --[created by]--> different actors --[has context]--> adults --[not capable of]--> child's role",
+  "3": "different actors --[has context]--> child --[capable of]--> child's role --[desires]--> child actors",
+  "4": "child --[capable of]--> child's role --[desires]--> child actors --[is a]--> necessary"
+}

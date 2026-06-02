@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "atheism",
+      "people",
+      "religion",
+      "no moral compass"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      }
+    ],
+    "text": "atheism --[created by]--> people --[desires]--> religion --[not has property]--> no moral compass",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "people",
+      "religion",
+      "no moral compass",
+      "adopted"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not capable of",
+        "dst": 4
+      }
+    ],
+    "text": "people --[desires]--> religion --[not has property]--> no moral compass --[not capable of]--> adopted",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

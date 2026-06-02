@@ -1,0 +1,7 @@
+{
+  "0": "targeted killings --[created by]--> government decision --[created by]--> politicians --[has context]--> jury and executioner",
+  "1": "government decision --[has subevent]--> not have trials --[causes]--> no due process --[not capable of]--> justify them",
+  "2": "not have trials --[causes]--> no due process --[is a]--> immoral --[antonym of]--> moral",
+  "3": "targeted killings --[created by]--> government decision --[has subevent]--> not have trials --[causes]--> no due process",
+  "4": "government decision --[has subevent]--> not have trials --[causes]--> no due process --[is a]--> immoral"
+}

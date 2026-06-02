@@ -1,0 +1,6 @@
+{
+  "0": "death is inevitable --[used for]--> terminally ill person --[has property]--> short lifespan --[not desires]--> forced suffering",
+  "1": "terminally ill person --[has property]--> short lifespan --[not desires]--> forced suffering --[is a]--> needlessly cruel",
+  "2": "short lifespan --[not desires]--> forced suffering --[is a]--> needlessly cruel --[not desires]--> forced",
+  "3": "forced suffering --[is a]--> needlessly cruel --[not desires]--> forced --[receives action]--> feel pain"
+}

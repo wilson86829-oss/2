@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "married",
+      "commitment",
+      "good thing",
+      "continue"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "married --[has subevent]--> commitment --[is a]--> good thing --[desires]--> continue",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      2,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "married",
+      "love",
+      "good thing",
+      "continue"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "married --[has subevent]--> love --[is a]--> good thing --[desires]--> continue",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "young people",
+      "married",
+      "commitment",
+      "good thing"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      }
+    ],
+    "text": "young people --[desires]--> married --[has subevent]--> commitment --[is a]--> good thing",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      3,
+      2,
+      1
+    ],
+    "node_attrs": [
+      "young people",
+      "married",
+      "love",
+      "good thing"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 1
+      }
+    ],
+    "text": "young people --[desires]--> married --[has subevent]--> love --[is a]--> good thing",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

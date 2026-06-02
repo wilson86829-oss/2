@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "belief systems",
+      "atheism",
+      "behaviours",
+      "doing stuff"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "belief systems --[has context]--> atheism --[not has property]--> behaviours --[is a]--> doing stuff",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "belief systems",
+      "religions",
+      "behaviours",
+      "doing stuff"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "belief systems --[has context]--> religions --[has property]--> behaviours --[is a]--> doing stuff",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "faiths",
+      "religions",
+      "behaviours",
+      "doing stuff"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "faiths --[is a]--> religions --[has property]--> behaviours --[is a]--> doing stuff",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "allowing people",
+      "work longer time",
+      "put less strain",
+      "social security"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 3
+      }
+    ],
+    "text": "allowing people --[receives action]--> work longer time --[capable of]--> put less strain --[at location]--> social security",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "work longer time",
+      "put less strain",
+      "social security",
+      "ensure more funds"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "work longer time --[capable of]--> put less strain --[at location]--> social security --[causes]--> ensure more funds",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "put less strain",
+      "social security",
+      "ensure more funds",
+      "future generations"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      }
+    ],
+    "text": "put less strain --[at location]--> social security --[causes]--> ensure more funds --[used for]--> future generations",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

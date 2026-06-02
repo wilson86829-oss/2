@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "blockades",
+      "barrier",
+      "a country",
+      "prevention"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "blockades --[is a]--> barrier --[created by]--> a country --[desires]--> prevention",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "barrier",
+      "a country",
+      "prevention",
+      "important"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "barrier --[created by]--> a country --[desires]--> prevention --[has property]--> important",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "barrier",
+      "a country",
+      "prevention",
+      "people or goods"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "barrier --[created by]--> a country --[desires]--> prevention --[used for]--> people or goods",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

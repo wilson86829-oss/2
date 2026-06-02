@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "missionary work",
+      "intrusive",
+      "oversteps boundaries",
+      "stop"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      }
+    ],
+    "text": "missionary work --[capable of]--> intrusive --[capable of]--> oversteps boundaries --[desires]--> stop",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

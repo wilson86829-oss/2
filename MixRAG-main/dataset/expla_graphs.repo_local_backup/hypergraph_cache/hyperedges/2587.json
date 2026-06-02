@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "religion",
+      "morals and values",
+      "culture",
+      "beliefs and practices"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "made of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      }
+    ],
+    "text": "religion --[made of]--> morals and values --[used for]--> culture --[made of]--> beliefs and practices",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "beliefs and practices",
+      "community",
+      "people",
+      "freedom of religion"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has property",
+        "dst": 6
+      }
+    ],
+    "text": "beliefs and practices --[part of]--> community --[used for]--> people --[has property]--> freedom of religion",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "morals and values",
+      "culture",
+      "beliefs and practices",
+      "community"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "morals and values --[used for]--> culture --[made of]--> beliefs and practices --[part of]--> community",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "culture",
+      "beliefs and practices",
+      "community",
+      "people"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      }
+    ],
+    "text": "culture --[made of]--> beliefs and practices --[part of]--> community --[used for]--> people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "community",
+      "people",
+      "freedom of religion",
+      "different religions"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has property",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "used for",
+        "dst": 7
+      }
+    ],
+    "text": "community --[used for]--> people --[has property]--> freedom of religion --[used for]--> different religions",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

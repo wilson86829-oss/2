@@ -1,0 +1,6 @@
+{
+  "0": "household --[created by]--> several members --[not capable of]--> only depend on --[has context]--> a single income",
+  "1": "only depend on --[has context]--> a single income --[causes]--> insufficient financial support --[desires]--> need to survive",
+  "2": "a single income --[causes]--> insufficient financial support --[desires]--> need to survive --[has subevent]--> on dual earnings",
+  "3": "several members --[not capable of]--> only depend on --[has context]--> a single income --[causes]--> insufficient financial support"
+}

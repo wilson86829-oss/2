@@ -1,0 +1,5 @@
+{
+  "0": "austerity --[synonym of]--> reduced government spending --[has subevent]--> reduce economic aid --[not has context]--> improve the lives",
+  "1": "reduce economic aid --[not has context]--> improve the lives --[has context]--> constituents --[has subevent]--> poor people",
+  "2": "reduced government spending --[has subevent]--> reduce economic aid --[not has context]--> improve the lives --[has context]--> constituents"
+}

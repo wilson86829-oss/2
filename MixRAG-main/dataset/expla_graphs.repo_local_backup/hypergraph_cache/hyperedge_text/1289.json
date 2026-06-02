@@ -1,0 +1,5 @@
+{
+  "0": "chose it --[is not a]--> murder --[is not a]--> crime --[is not a]--> illegal",
+  "1": "assisted suicide --[used for]--> person dying --[receives action]--> chose it --[is not a]--> murder",
+  "2": "person dying --[receives action]--> chose it --[is not a]--> murder --[is not a]--> crime"
+}

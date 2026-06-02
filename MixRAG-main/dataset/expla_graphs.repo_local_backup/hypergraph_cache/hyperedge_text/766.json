@@ -1,0 +1,4 @@
+{
+  "0": "military --[has property]--> costly --[part of]--> expensive --[desires]--> fund",
+  "1": "costly --[part of]--> expensive --[desires]--> fund --[created by]--> tax"
+}

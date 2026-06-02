@@ -1,0 +1,7 @@
+{
+  "0": "get paid --[has context]--> people's incomes --[desires]--> open borders --[part of]--> free trade",
+  "1": "free trade --[not part of]--> restricted access --[used for]--> blockades --[not has subevent]--> goods get through",
+  "2": "people's incomes --[desires]--> open borders --[part of]--> free trade --[not part of]--> restricted access",
+  "3": "goods --[used for]--> get paid --[has context]--> people's incomes --[desires]--> open borders",
+  "4": "open borders --[part of]--> free trade --[not part of]--> restricted access --[used for]--> blockades"
+}

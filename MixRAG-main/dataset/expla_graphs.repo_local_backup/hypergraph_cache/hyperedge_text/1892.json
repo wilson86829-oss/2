@@ -1,0 +1,5 @@
+{
+  "0": "mothers --[receives action]--> better equipped --[not has context]--> wrong",
+  "1": "father --[not capable of]--> childcare --[used for]--> children",
+  "2": "mothers --[used for]--> childcare --[used for]--> children"
+}

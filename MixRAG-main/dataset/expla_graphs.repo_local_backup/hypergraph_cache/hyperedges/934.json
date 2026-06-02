@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "cannot have kids",
+      "opportunity of surrogacy",
+      "helpful",
+      "advantage for people"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "cannot have kids --[desires]--> opportunity of surrogacy --[has context]--> helpful --[has context]--> advantage for people",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "surrogacy",
+      "helpful",
+      "advantage for people"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "surrogacy --[capable of]--> helpful --[has context]--> advantage for people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

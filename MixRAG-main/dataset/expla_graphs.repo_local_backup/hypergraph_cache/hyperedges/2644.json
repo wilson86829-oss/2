@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "austerity",
+      "reduced govt spending",
+      "poor less support",
+      "cripple the poor"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      }
+    ],
+    "text": "austerity --[causes]--> reduced govt spending --[causes]--> poor less support --[capable of]--> cripple the poor",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "austerity",
+      "reduced govt spending",
+      "not stimulate economy",
+      "back on track"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      }
+    ],
+    "text": "austerity --[causes]--> reduced govt spending --[causes]--> not stimulate economy --[not capable of]--> back on track",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

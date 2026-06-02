@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "married",
+      "couples",
+      "marriage",
+      "society"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      }
+    ],
+    "text": "married --[part of]--> couples --[desires]--> marriage --[part of]--> society",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "couples",
+      "marriage",
+      "society",
+      "useless"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "couples --[desires]--> marriage --[part of]--> society --[not desires]--> useless",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      5
+    ],
+    "node_attrs": [
+      "young adults",
+      "make decisions",
+      "ban"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "young adults --[capable of]--> make decisions --[not desires]--> ban",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "young adults",
+      "make decisions",
+      "their body"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "young adults --[capable of]--> make decisions --[has context]--> their body",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

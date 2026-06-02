@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "forcing people",
+      "compulsory voting",
+      "ideal"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is not a",
+        "dst": 3
+      }
+    ],
+    "text": "forcing people --[part of]--> compulsory voting --[is not a]--> ideal",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "forcing people",
+      "compulsory voting",
+      "people come out"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not causes",
+        "dst": 2
+      }
+    ],
+    "text": "forcing people --[part of]--> compulsory voting --[not causes]--> people come out",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

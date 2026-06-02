@@ -1,0 +1,6 @@
+{
+  "0": "people --[synonym of]--> citizens --[not desires]--> firearms --[part of]--> second amendment right",
+  "1": "citizens --[not desires]--> firearms --[part of]--> second amendment right --[has context]--> bear arms",
+  "2": "citizens --[not desires]--> firearms --[part of]--> second amendment right --[is a]--> antiquated",
+  "3": "citizens --[not desires]--> firearms --[part of]--> second amendment right --[not has context]--> present day"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "competition",
+      "lower prices",
+      "cheaper"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "competition --[causes]--> lower prices --[synonym of]--> cheaper",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "competition",
+      "lower prices",
+      "more affordable"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 3
+      }
+    ],
+    "text": "competition --[causes]--> lower prices --[synonym of]--> more affordable",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

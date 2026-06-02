@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      5,
+      2,
+      1
+    ],
+    "node_attrs": [
+      "some people",
+      "non binary gender",
+      "gender neutral language",
+      "establish their identity"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 1
+      }
+    ],
+    "text": "some people --[has property]--> non binary gender --[receives action]--> gender neutral language --[causes]--> establish their identity",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      2,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "non binary gender",
+      "gender neutral language",
+      "establish their identity",
+      "take away identity"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 3
+      }
+    ],
+    "text": "non binary gender --[receives action]--> gender neutral language --[causes]--> establish their identity --[antonym of]--> take away identity",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "one's identity",
+      "establish their identity",
+      "take away identity"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 3
+      }
+    ],
+    "text": "one's identity --[part of]--> establish their identity --[antonym of]--> take away identity",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

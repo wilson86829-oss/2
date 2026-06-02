@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "school uniforms",
+      "economic inequities",
+      "bullying",
+      "most schools"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 4
+      }
+    ],
+    "text": "school uniforms --[not causes]--> economic inequities --[capable of]--> bullying --[at location]--> most schools",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "school uniforms",
+      "economic inequities",
+      "bullying",
+      "children"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "school uniforms --[not causes]--> economic inequities --[capable of]--> bullying --[used for]--> children",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

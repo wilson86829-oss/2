@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "child actors",
+      "regularly monitored",
+      "no significant danger",
+      "traumatized"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      }
+    ],
+    "text": "child actors --[has context]--> regularly monitored --[has context]--> no significant danger --[not causes]--> traumatized",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

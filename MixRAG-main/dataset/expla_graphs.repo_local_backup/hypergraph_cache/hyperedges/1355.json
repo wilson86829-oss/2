@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "student loans",
+      "motivation",
+      "students work harder"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      }
+    ],
+    "text": "student loans --[causes]--> motivation --[causes]--> students work harder",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "student loans",
+      "incentive to work",
+      "pay off"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "student loans --[capable of]--> incentive to work --[causes]--> pay off",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

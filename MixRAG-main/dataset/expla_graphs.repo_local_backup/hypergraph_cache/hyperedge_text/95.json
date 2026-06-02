@@ -1,0 +1,5 @@
+{
+  "0": "cannabis --[capable of]--> medication --[used for]--> pain --[created by]--> diseases",
+  "1": "pain --[created by]--> diseases --[part of]--> people --[desires]--> legalized",
+  "2": "medication --[used for]--> pain --[created by]--> diseases --[part of]--> people"
+}

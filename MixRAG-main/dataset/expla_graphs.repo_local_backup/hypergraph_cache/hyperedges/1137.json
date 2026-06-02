@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "celibacy",
+      "abstaining from sex",
+      "personal decision",
+      "nothing is wrong"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "celibacy --[synonym of]--> abstaining from sex --[is a]--> personal decision --[has context]--> nothing is wrong",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

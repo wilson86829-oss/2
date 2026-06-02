@@ -1,0 +1,5 @@
+{
+  "0": "animal --[has subevent]--> whales --[has property]--> endangered --[has property]--> shouldn't be killed",
+  "1": "animal --[has subevent]--> cattle --[not has property]--> endangered --[has property]--> shouldn't be killed",
+  "2": "animal --[has subevent]--> cattle --[receives action]--> killed for eating"
+}

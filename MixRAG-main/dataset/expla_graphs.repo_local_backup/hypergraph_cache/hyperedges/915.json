@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "telemarketing",
+      "efficiency",
+      "safe and reliable",
+      "selling products"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "telemarketing --[has property]--> efficiency --[created by]--> safe and reliable --[used for]--> selling products",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "efficiency",
+      "safe and reliable",
+      "selling products",
+      "fast"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "efficiency --[created by]--> safe and reliable --[used for]--> selling products --[has property]--> fast",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

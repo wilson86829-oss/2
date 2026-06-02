@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "school prayer",
+      "form of reverence",
+      "be in school"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "school prayer --[is a]--> form of reverence --[desires]--> be in school",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

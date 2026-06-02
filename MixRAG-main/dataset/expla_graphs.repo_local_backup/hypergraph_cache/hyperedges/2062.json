@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "organ",
+      "anything",
+      "black market",
+      "people want badly"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      }
+    ],
+    "text": "organ --[part of]--> anything --[part of]--> black market --[created by]--> people want badly",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

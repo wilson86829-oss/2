@@ -1,0 +1,143 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      5,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "become too dependent",
+      "targeted killing",
+      "assassination",
+      "death of innocents"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      }
+    ],
+    "text": "become too dependent --[has context]--> targeted killing --[synonym of]--> assassination --[causes]--> death of innocents",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      0,
+      3
+    ],
+    "node_attrs": [
+      "governments",
+      "become too dependent",
+      "targeted killing",
+      "long term solutions"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not part of",
+        "dst": 3
+      }
+    ],
+    "text": "governments --[capable of]--> become too dependent --[has context]--> targeted killing --[not part of]--> long term solutions",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "governments",
+      "become too dependent",
+      "too reliant"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "governments --[capable of]--> become too dependent --[synonym of]--> too reliant",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "governments",
+      "become too dependent",
+      "targeted killing",
+      "assassination"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      }
+    ],
+    "text": "governments --[capable of]--> become too dependent --[has context]--> targeted killing --[synonym of]--> assassination",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "student loans",
+      "funding",
+      "subsidizing",
+      "good"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "student loans --[desires]--> funding --[capable of]--> subsidizing --[is a]--> good",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "funding",
+      "subsidizing",
+      "good",
+      "bad"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 4
+      }
+    ],
+    "text": "funding --[capable of]--> subsidizing --[is a]--> good --[antonym of]--> bad",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

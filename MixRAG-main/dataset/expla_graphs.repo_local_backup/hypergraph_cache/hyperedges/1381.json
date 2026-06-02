@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "multi-party system",
+      "choice",
+      "more options",
+      "better government"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "multi-party system --[causes]--> choice --[part of]--> more options --[causes]--> better government",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "0": "celibacy --[synonym of]--> no sex --[has property]--> action --[created by]--> expression of belief",
+  "1": "celibacy --[synonym of]--> no sex --[part of]--> devotion to god --[part of]--> religious",
+  "2": "no sex --[has property]--> action --[created by]--> expression of belief --[part of]--> religious",
+  "3": "no sex --[part of]--> devotion to god --[part of]--> religious --[receives action]--> respected",
+  "4": "action --[created by]--> expression of belief --[part of]--> religious --[receives action]--> respected"
+}

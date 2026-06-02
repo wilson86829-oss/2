@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "earth",
+      "many problems",
+      "need solving",
+      "inventions"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "earth --[has context]--> many problems --[desires]--> need solving --[desires]--> inventions",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "earth",
+      "many problems",
+      "need solving",
+      "novel pursuits"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 6
+      }
+    ],
+    "text": "earth --[has context]--> many problems --[desires]--> need solving --[desires]--> novel pursuits",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      2,
+      3,
+      7
+    ],
+    "node_attrs": [
+      "earth",
+      "many problems",
+      "important",
+      "highest priority"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 7
+      }
+    ],
+    "text": "earth --[has context]--> many problems --[has property]--> important --[has context]--> highest priority",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "behave better",
+      "schools",
+      "discipline",
+      "zero tolerance"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "behave better --[has context]--> schools --[desires]--> discipline --[created by]--> zero tolerance",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "zero tolerance",
+      "poor behavior",
+      "children",
+      "need consequences"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has property",
+        "dst": 6
+      }
+    ],
+    "text": "zero tolerance --[used for]--> poor behavior --[has context]--> children --[has property]--> need consequences",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "schools",
+      "discipline",
+      "zero tolerance",
+      "poor behavior"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "schools --[desires]--> discipline --[created by]--> zero tolerance --[used for]--> poor behavior",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "discipline",
+      "zero tolerance",
+      "poor behavior",
+      "children"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "discipline --[created by]--> zero tolerance --[used for]--> poor behavior --[has context]--> children",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "poor behavior",
+      "children",
+      "need consequences",
+      "boundaries"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has property",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      }
+    ],
+    "text": "poor behavior --[has context]--> children --[has property]--> need consequences --[has context]--> boundaries",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

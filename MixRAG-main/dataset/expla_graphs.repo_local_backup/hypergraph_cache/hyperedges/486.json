@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "factory farming",
+      "abuse",
+      "animals in cages",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "receives action",
+        "dst": 3
+      }
+    ],
+    "text": "factory farming --[capable of]--> abuse --[created by]--> animals in cages --[receives action]--> banned",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

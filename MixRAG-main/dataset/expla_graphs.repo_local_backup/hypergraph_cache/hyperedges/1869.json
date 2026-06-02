@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "dad",
+      "childcare",
+      "stay home"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "dad --[used for]--> childcare --[has context]--> stay home",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "children",
+      "childcare",
+      "stay home"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "children --[desires]--> childcare --[has context]--> stay home",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

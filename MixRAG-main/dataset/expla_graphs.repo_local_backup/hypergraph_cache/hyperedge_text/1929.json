@@ -1,0 +1,6 @@
+{
+  "0": "people --[has property]--> gender --[part of]--> identity --[receives action]--> claim",
+  "1": "gender --[has context]--> invented --[capable of]--> redefine --[has property]--> gender-neutral",
+  "2": "invented --[capable of]--> redefine --[has property]--> gender-neutral --[part of]--> acceptable gender definition",
+  "3": "people --[has property]--> gender --[has context]--> invented --[capable of]--> redefine"
+}

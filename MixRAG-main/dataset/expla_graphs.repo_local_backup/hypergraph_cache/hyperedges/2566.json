@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "people",
+      "money",
+      "low tax",
+      "taxed excessively"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is not a",
+        "dst": 3
+      }
+    ],
+    "text": "people --[desires]--> money --[created by]--> low tax --[is not a]--> taxed excessively",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "people",
+      "money",
+      "low tax",
+      "lowering taxes"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "people --[desires]--> money --[created by]--> low tax --[part of]--> lowering taxes",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

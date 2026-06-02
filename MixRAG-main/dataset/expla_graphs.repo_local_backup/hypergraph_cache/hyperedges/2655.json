@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "human cloning",
+      "designer babies",
+      "unbalanced society",
+      "bad thing"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "human cloning --[capable of]--> designer babies --[capable of]--> unbalanced society --[has property]--> bad thing",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "designer babies",
+      "unbalanced society",
+      "bad thing",
+      "allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not receives action",
+        "dst": 5
+      }
+    ],
+    "text": "designer babies --[capable of]--> unbalanced society --[has property]--> bad thing --[not receives action]--> allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "human cloning",
+      "designer babies",
+      "specific genes"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "made of",
+        "dst": 2
+      }
+    ],
+    "text": "human cloning --[capable of]--> designer babies --[made of]--> specific genes",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

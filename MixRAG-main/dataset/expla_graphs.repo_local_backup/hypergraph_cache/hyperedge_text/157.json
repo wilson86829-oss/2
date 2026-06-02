@@ -1,0 +1,6 @@
+{
+  "0": "large building --[has context]--> disrepair --[has subevent]--> tear it down --[not causes]--> spending money",
+  "1": "disrepair --[has subevent]--> tear it down --[not causes]--> spending money --[has subevent]--> fix problems",
+  "2": "tear it down --[not causes]--> spending money --[has subevent]--> fix problems --[has property]--> waste",
+  "3": "complicated urban infrastructure --[causes]--> large building --[has context]--> disrepair --[has subevent]--> tear it down"
+}

@@ -1,0 +1,5 @@
+{
+  "0": "mistreated --[not created by]--> looked after enough --[part of]--> safe nurturing environment --[not part of]--> foster care kids",
+  "1": "looked after enough --[part of]--> safe nurturing environment --[not part of]--> foster care kids --[receives action]--> abuse",
+  "2": "foster children --[receives action]--> mistreated --[not created by]--> looked after enough --[part of]--> safe nurturing environment"
+}

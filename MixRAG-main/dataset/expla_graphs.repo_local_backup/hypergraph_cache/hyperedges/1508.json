@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "murder",
+      "wrong",
+      "not necessary",
+      "necessary"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "antonym of",
+        "dst": 1
+      }
+    ],
+    "text": "murder --[is a]--> wrong --[has context]--> not necessary --[antonym of]--> necessary",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      3,
+      2,
+      0
+    ],
+    "node_attrs": [
+      "all killing",
+      "murder",
+      "wrong",
+      "not necessary"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      }
+    ],
+    "text": "all killing --[has context]--> murder --[is a]--> wrong --[has context]--> not necessary",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      3,
+      2
+    ],
+    "node_attrs": [
+      "targeted killing",
+      "all killing",
+      "murder",
+      "wrong"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "targeted killing --[part of]--> all killing --[has context]--> murder --[is a]--> wrong",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

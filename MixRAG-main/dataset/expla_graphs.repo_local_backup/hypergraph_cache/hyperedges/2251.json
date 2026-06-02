@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "multi-party system",
+      "many candidates",
+      "increases choices",
+      "less votes"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "multi-party system --[has property]--> many candidates --[capable of]--> increases choices --[causes]--> less votes",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "many candidates",
+      "increases choices",
+      "less votes",
+      "individual candidates"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "many candidates --[capable of]--> increases choices --[causes]--> less votes --[has property]--> individual candidates",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "many candidates",
+      "increases choices",
+      "less votes",
+      "decreases votes"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "many candidates --[capable of]--> increases choices --[causes]--> less votes --[synonym of]--> decreases votes",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "increases choices",
+      "less votes",
+      "decreases votes",
+      "receive votes"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "antonym of",
+        "dst": 6
+      }
+    ],
+    "text": "increases choices --[causes]--> less votes --[synonym of]--> decreases votes --[antonym of]--> receive votes",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

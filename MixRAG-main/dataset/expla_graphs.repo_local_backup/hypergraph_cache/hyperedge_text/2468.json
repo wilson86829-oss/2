@@ -1,0 +1,7 @@
+{
+  "0": "guantanamo bay --[used for]--> military prison --[used for]--> inmates --[has subevent]--> on the streets",
+  "1": "on the streets --[synonym of]--> release --[capable of]--> danger --[has context]--> people's lives",
+  "2": "release --[capable of]--> danger --[has context]--> people's lives --[part of]--> people at risk",
+  "3": "military prison --[used for]--> inmates --[has subevent]--> on the streets --[synonym of]--> release",
+  "4": "inmates --[has subevent]--> on the streets --[synonym of]--> release --[capable of]--> danger"
+}

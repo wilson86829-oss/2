@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "space exploration",
+      "government funding",
+      "ensures new discovery",
+      "technology and others"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "space exploration --[desires]--> government funding --[capable of]--> ensures new discovery --[capable of]--> technology and others",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "space exploration",
+      "government funding",
+      "subsidizing"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "space exploration --[desires]--> government funding --[synonym of]--> subsidizing",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

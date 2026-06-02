@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      5,
+      4
+    ],
+    "node_attrs": [
+      "company",
+      "executives",
+      "already high pay",
+      "be paid more"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has property",
+        "dst": 4
+      }
+    ],
+    "text": "company --[has property]--> executives --[has property]--> already high pay --[not has property]--> be paid more",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      5,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "executives",
+      "already high pay",
+      "be paid more",
+      "be compensated more"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "executives --[has property]--> already high pay --[not has property]--> be paid more --[synonym of]--> be compensated more",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "company",
+      "workers",
+      "do most work",
+      "be paid more"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "company --[has property]--> workers --[has property]--> do most work --[has context]--> be paid more",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "workers",
+      "do most work",
+      "be paid more",
+      "be compensated more"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "workers --[has property]--> do most work --[has context]--> be paid more --[synonym of]--> be compensated more",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

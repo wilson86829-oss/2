@@ -1,0 +1,122 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "iq tests",
+      "intelligence tests",
+      "feel isolated"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "iq tests --[synonym of]--> intelligence tests --[causes]--> feel isolated",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "iq tests",
+      "intelligence tests",
+      "properly placed"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not causes",
+        "dst": 4
+      }
+    ],
+    "text": "iq tests --[synonym of]--> intelligence tests --[not causes]--> properly placed",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "child",
+      "intelligence tests",
+      "feel isolated"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "child --[not desires]--> intelligence tests --[causes]--> feel isolated",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "child",
+      "intelligence tests",
+      "properly placed"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not causes",
+        "dst": 4
+      }
+    ],
+    "text": "child --[not desires]--> intelligence tests --[not causes]--> properly placed",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

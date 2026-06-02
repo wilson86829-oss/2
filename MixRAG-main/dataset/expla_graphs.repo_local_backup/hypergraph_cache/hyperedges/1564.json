@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "military",
+      "war",
+      "many jobs",
+      "types of work"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "military --[used for]--> war --[capable of]--> many jobs --[has context]--> types of work",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "military",
+      "war",
+      "many jobs",
+      "necessary roles"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      }
+    ],
+    "text": "military --[used for]--> war --[capable of]--> many jobs --[part of]--> necessary roles",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

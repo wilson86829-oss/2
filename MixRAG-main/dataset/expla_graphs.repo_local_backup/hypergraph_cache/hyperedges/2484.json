@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "cosmetic surgery",
+      "people",
+      "good look",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not receives action",
+        "dst": 4
+      }
+    ],
+    "text": "cosmetic surgery --[used for]--> people --[desires]--> good look --[not receives action]--> banned",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "cosmetic surgery",
+      "people",
+      "good look",
+      "disfigurement"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "cosmetic surgery --[used for]--> people --[desires]--> good look --[used for]--> disfigurement",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

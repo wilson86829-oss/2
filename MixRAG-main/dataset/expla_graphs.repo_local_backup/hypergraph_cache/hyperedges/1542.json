@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1,
+      6
+    ],
+    "node_attrs": [
+      "targeted killings",
+      "prevent overpopulation",
+      "animal populations",
+      "growing"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 6
+      }
+    ],
+    "text": "targeted killings --[capable of]--> prevent overpopulation --[has context]--> animal populations --[not desires]--> growing",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      6,
+      4
+    ],
+    "node_attrs": [
+      "prevent overpopulation",
+      "animal populations",
+      "growing",
+      "becoming too large"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "prevent overpopulation --[has context]--> animal populations --[not desires]--> growing --[synonym of]--> becoming too large",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      6,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "animal populations",
+      "growing",
+      "becoming too large",
+      "environment damage"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      }
+    ],
+    "text": "animal populations --[not desires]--> growing --[synonym of]--> becoming too large --[capable of]--> environment damage",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

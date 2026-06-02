@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "surrogacy",
+      "helping people",
+      "have children",
+      "want children"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "surrogacy --[used for]--> helping people --[not capable of]--> have children --[created by]--> want children",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "surrogacy",
+      "helping people",
+      "allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 4
+      }
+    ],
+    "text": "surrogacy --[used for]--> helping people --[receives action]--> allowed",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

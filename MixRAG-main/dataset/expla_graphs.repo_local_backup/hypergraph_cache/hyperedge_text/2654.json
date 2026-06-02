@@ -1,0 +1,6 @@
+{
+  "0": "patient --[receives action]--> organ transplant --[used for]--> make person healthy --[is a]--> important",
+  "1": "kidneys --[capable of]--> organ transplant --[used for]--> make person healthy --[is a]--> important",
+  "2": "patient --[receives action]--> organ transplant --[used for]--> make person healthy --[not causes]--> death",
+  "3": "kidneys --[capable of]--> organ transplant --[used for]--> make person healthy --[not causes]--> death"
+}

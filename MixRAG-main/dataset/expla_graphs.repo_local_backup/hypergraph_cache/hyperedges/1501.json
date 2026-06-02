@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "node_attrs": [
+      "decided by society",
+      "capital punishment",
+      "right to live",
+      "right to life"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 7
+      }
+    ],
+    "text": "decided by society --[has property]--> capital punishment --[not causes]--> right to live --[synonym of]--> right to life",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      6,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "everyone",
+      "murderers",
+      "taken the life",
+      "punishment"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      }
+    ],
+    "text": "everyone --[has subevent]--> murderers --[has property]--> taken the life --[receives action]--> punishment",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "punishment",
+      "decided by society",
+      "capital punishment",
+      "right to live"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "receives action",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not causes",
+        "dst": 5
+      }
+    ],
+    "text": "punishment --[receives action]--> decided by society --[has property]--> capital punishment --[not causes]--> right to live",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "murderers",
+      "taken the life",
+      "punishment",
+      "decided by society"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "receives action",
+        "dst": 3
+      }
+    ],
+    "text": "murderers --[has property]--> taken the life --[receives action]--> punishment --[receives action]--> decided by society",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "taken the life",
+      "punishment",
+      "decided by society",
+      "capital punishment"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "receives action",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "taken the life --[receives action]--> punishment --[receives action]--> decided by society --[has property]--> capital punishment",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

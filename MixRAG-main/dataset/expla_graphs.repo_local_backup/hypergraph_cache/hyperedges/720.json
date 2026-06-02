@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "three strikes law",
+      "effective",
+      "good idea",
+      "working"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "three strikes law --[has property]--> effective --[is a]--> good idea --[has context]--> working",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "effective",
+      "good idea",
+      "working",
+      "three-strikes law"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      }
+    ],
+    "text": "effective --[is a]--> good idea --[has context]--> working --[created by]--> three-strikes law",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

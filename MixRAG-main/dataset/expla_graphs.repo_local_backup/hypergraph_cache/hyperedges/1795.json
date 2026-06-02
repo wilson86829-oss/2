@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "people",
+      "journalism",
+      "necessity",
+      "guarantee"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "people --[desires]--> journalism --[is a]--> necessity --[desires]--> guarantee",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

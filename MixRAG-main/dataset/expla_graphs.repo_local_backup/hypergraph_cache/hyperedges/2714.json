@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "person",
+      "low confidence",
+      "cosmetic surgery",
+      "placebo"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "person --[capable of]--> low confidence --[receives action]--> cosmetic surgery --[is a]--> placebo",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "low confidence",
+      "cosmetic surgery",
+      "placebo",
+      "help"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not has context",
+        "dst": 4
+      }
+    ],
+    "text": "low confidence --[receives action]--> cosmetic surgery --[is a]--> placebo --[not has context]--> help",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      5,
+      4
+    ],
+    "node_attrs": [
+      "person",
+      "low confidence",
+      "psychological treatment",
+      "help"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 4
+      }
+    ],
+    "text": "person --[capable of]--> low confidence --[receives action]--> psychological treatment --[capable of]--> help",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

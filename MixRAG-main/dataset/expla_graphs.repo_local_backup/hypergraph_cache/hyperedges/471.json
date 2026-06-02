@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "politics",
+      "political party",
+      "personal",
+      "allowed to support"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "made of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "receives action",
+        "dst": 3
+      }
+    ],
+    "text": "politics --[made of]--> political party --[has property]--> personal --[receives action]--> allowed to support",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "political party",
+      "personal",
+      "allowed to support",
+      "anyone"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "receives action",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "political party --[has property]--> personal --[receives action]--> allowed to support --[used for]--> anyone",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

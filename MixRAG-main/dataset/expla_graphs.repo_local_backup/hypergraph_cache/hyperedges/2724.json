@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "entrapment",
+      "bad people",
+      "bad things"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "entrapment --[used for]--> bad people --[capable of]--> bad things",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

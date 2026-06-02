@@ -1,0 +1,121 @@
+# 自动生成 — 实验目录索引
+# 运行 prepare_github_upload.sh 更新
+experiments:
+  - name: archive_snapshot
+    local_size: 3.9G
+    csv_files: 7
+    checkpoints: 8
+  - name: expla_graphs
+    local_size: 0
+    csv_files: 0
+    checkpoints: 0
+  - name: explagraphs_b2_tune_20260330
+    local_size: 780K
+    csv_files: 2
+    checkpoints: 0
+    summary: explagraphs_b2_tune_20260330/TUNE_SUMMARY.txt
+  - name: explagraphs_bs5_det_ab12_20260404_160718
+    local_size: 7.1G
+    csv_files: 8
+    checkpoints: 8
+    summary: explagraphs_bs5_det_ab12_20260404_160718/DETERMINISM_REUSE_CHECK.txt
+  - name: explagraphs_bs5_determinism_20260403_191812
+    local_size: 3.1M
+    csv_files: 8
+    checkpoints: 0
+    summary: explagraphs_bs5_determinism_20260403_191812/DETERMINISM_SUMMARY.txt
+  - name: explagraphs_bs5_expert2_repair_20260330
+    local_size: 20K
+    csv_files: 0
+    checkpoints: 0
+  - name: explagraphs_bs5_matrix_20260402_192948
+    local_size: 56K
+    csv_files: 0
+    checkpoints: 0
+    summary: explagraphs_bs5_matrix_20260402_192948/RUN_DIR.txt
+  - name: explagraphs_bs5_matrix_20260402_194517
+    local_size: 952K
+    csv_files: 0
+    checkpoints: 0
+    summary: explagraphs_bs5_matrix_20260402_194517/FINAL_SUMMARY.txt
+  - name: explagraphs_bv2_det_seeds12_20260404
+    local_size: 1.8G
+    csv_files: 2
+    checkpoints: 2
+    summary: explagraphs_bv2_det_seeds12_20260404/BV2_DETERMINISTIC_TABLE_SEEDS0_3.txt
+  - name: explagraphs_e2repair_full_laf_20260330
+    local_size: 912M
+    csv_files: 0
+    checkpoints: 1
+  - name: explagraphs_e2_repair_rank_20260330
+    local_size: 816K
+    csv_files: 2
+    checkpoints: 0
+    summary: explagraphs_e2_repair_rank_20260330/RANKING_AND_FULL.txt
+  - name: explagraphs_e2repair_screen_20260330
+    local_size: 24K
+    csv_files: 0
+    checkpoints: 0
+  - name: explagraphs_expert2_fastscreen_20260330
+    local_size: 16K
+    csv_files: 0
+    checkpoints: 0
+    summary: explagraphs_expert2_fastscreen_20260330/EXPERT2_FAST_SCREEN_SUMMARY.txt
+  - name: explagraphs_expert2_seed3_canary_20260330
+    local_size: 12K
+    csv_files: 0
+    checkpoints: 0
+    summary: explagraphs_expert2_seed3_canary_20260330/SEED3_CANARY_WORKFLOW.txt
+  - name: scene_graphs_e2e_20260215
+    local_size: 12K
+    csv_files: 0
+    checkpoints: 0
+    summary: scene_graphs_e2e_20260215/README_E2E.txt
+  - name: scene_graphs_full_seed0
+    local_size: 60K
+    csv_files: 0
+    checkpoints: 0
+  - name: scene_graphs_hyper_act_gate_20260404
+    local_size: 8.0K
+    csv_files: 0
+    checkpoints: 0
+  - name: scene_graphs_hyperedges_rel_smoke_20260330
+    local_size: 8.0K
+    csv_files: 0
+    checkpoints: 0
+  - name: scene_graphs_mini_e2e
+    local_size: 3.6G
+    csv_files: 12
+    checkpoints: 4
+  - name: scene_graphs_official_lbudget_s0
+    local_size: 83M
+    csv_files: 4
+    checkpoints: 0
+  - name: scene_graphs_official_lbudget_s1
+    local_size: 16K
+    csv_files: 0
+    checkpoints: 0
+  - name: scene_graphs_proxy_3way_20260404
+    local_size: 20K
+    csv_files: 0
+    checkpoints: 0
+  - name: scene_graphs_proxy_3way_extended_20260330
+    local_size: 24K
+    csv_files: 0
+    checkpoints: 0
+  - name: scene_graphs_rel_match_gate_20260330
+    local_size: 16K
+    csv_files: 0
+    checkpoints: 0
+  - name: scene_graphs_rel_proxy_short_20260330
+    local_size: 16K
+    csv_files: 0
+    checkpoints: 0
+  - name: scene_graphs_smoke_gate_20260404
+    local_size: 16K
+    csv_files: 0
+    checkpoints: 0
+  - name: scene_graphs_subtrain_fulltest_s0
+    local_size: 60K
+    csv_files: 0
+    checkpoints: 0

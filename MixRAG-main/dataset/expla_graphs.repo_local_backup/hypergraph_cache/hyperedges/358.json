@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "factory farming",
+      "abuse",
+      "animals",
+      "eating"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "factory farming --[not causes]--> abuse --[used for]--> animals --[used for]--> eating",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "abuse",
+      "animals",
+      "eating",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not receives action",
+        "dst": 4
+      }
+    ],
+    "text": "abuse --[used for]--> animals --[used for]--> eating --[not receives action]--> banned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

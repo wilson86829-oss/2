@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "stem cell research",
+      "dangerous research",
+      "destruction of babies",
+      "helpful"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      }
+    ],
+    "text": "stem cell research --[is a]--> dangerous research --[created by]--> destruction of babies --[not has property]--> helpful",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "stem cell research",
+      "dangerous research",
+      "destruction of babies",
+      "medical fields"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "stem cell research --[is a]--> dangerous research --[created by]--> destruction of babies --[used for]--> medical fields",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

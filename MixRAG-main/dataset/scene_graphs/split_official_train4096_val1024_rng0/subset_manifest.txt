@@ -1,0 +1,6 @@
+source_official_dir=/root/autodl-tmp/MixRAG-main/dataset/scene_graphs/split
+rng_seed=0
+train_n=4096 (from official train, shuffled then first N)
+val_n=1024 (from official val, shuffled then first N)
+test=full copy of official test_indices.txt
+train_lines=4096 val_lines=1024

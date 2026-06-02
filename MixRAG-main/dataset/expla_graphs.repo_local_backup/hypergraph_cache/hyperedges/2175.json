@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "problems",
+      "being solved",
+      "capped the amount",
+      "increased regulation"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      }
+    ],
+    "text": "problems --[capable of]--> being solved --[created by]--> capped the amount --[part of]--> increased regulation",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "payday loans",
+      "problems",
+      "being solved",
+      "capped the amount"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      }
+    ],
+    "text": "payday loans --[has property]--> problems --[capable of]--> being solved --[created by]--> capped the amount",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

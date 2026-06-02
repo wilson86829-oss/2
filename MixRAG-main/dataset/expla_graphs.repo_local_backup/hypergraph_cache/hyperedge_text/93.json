@@ -1,0 +1,4 @@
+{
+  "0": "cannabis --[has property]--> health benefit --[part of]--> medical benefits --[has property]--> good drugs",
+  "1": "health benefit --[part of]--> medical benefits --[has property]--> good drugs --[not part of]--> gateway drug"
+}

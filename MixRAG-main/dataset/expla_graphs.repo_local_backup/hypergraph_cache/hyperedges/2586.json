@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "austerity programs",
+      "cut funding",
+      "hurts business",
+      "terrible"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "austerity programs --[capable of]--> cut funding --[capable of]--> hurts business --[causes]--> terrible",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "cut funding",
+      "hurts business",
+      "terrible",
+      "for economy"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "cut funding --[capable of]--> hurts business --[causes]--> terrible --[has context]--> for economy",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

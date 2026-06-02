@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "use",
+      "cannabis",
+      "in approved ways",
+      "legalized"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "use --[has context]--> cannabis --[has context]--> in approved ways --[synonym of]--> legalized",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "cancer",
+      "alleviate pain",
+      "use",
+      "cannabis"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "cancer --[desires]--> alleviate pain --[created by]--> use --[has context]--> cannabis",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "alleviate pain",
+      "use",
+      "cannabis",
+      "in approved ways"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "alleviate pain --[created by]--> use --[has context]--> cannabis --[has context]--> in approved ways",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "most people",
+      "cancer",
+      "alleviate pain",
+      "use"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "most people --[has property]--> cancer --[desires]--> alleviate pain --[created by]--> use",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

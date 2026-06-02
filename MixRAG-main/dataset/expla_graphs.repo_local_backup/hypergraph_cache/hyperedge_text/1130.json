@@ -1,0 +1,6 @@
+{
+  "0": "sanctions --[is a]--> challenge the government --[capable of]--> help punish --[has context]--> bad actors",
+  "1": "bad actors --[at location]--> government --[causes]--> stop bad policies --[not desires]--> banned",
+  "2": "challenge the government --[capable of]--> help punish --[has context]--> bad actors --[at location]--> government",
+  "3": "help punish --[has context]--> bad actors --[at location]--> government --[causes]--> stop bad policies"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "intelligence tests --[used for]--> determining weaknesses --[capable of]--> identify --[causes]--> extra help",
+  "1": "identify --[causes]--> extra help --[used for]--> school --[part of]--> education",
+  "2": "extra help --[used for]--> school --[part of]--> education --[used for]--> children",
+  "3": "school --[part of]--> education --[used for]--> children --[part of]--> everyone",
+  "4": "determining weaknesses --[capable of]--> identify --[causes]--> extra help --[used for]--> school"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "people",
+      "smart",
+      "research"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "people --[capable of]--> smart --[capable of]--> research",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "natural medicines",
+      "information",
+      "research"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 2
+      }
+    ],
+    "text": "natural medicines --[has property]--> information --[used for]--> research",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

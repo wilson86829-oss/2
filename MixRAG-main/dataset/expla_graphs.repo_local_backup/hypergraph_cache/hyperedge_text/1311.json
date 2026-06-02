@@ -1,0 +1,6 @@
+{
+  "0": "homeopathy --[is a]--> alternative medicine --[has property]--> not regulated --[has property]--> not prescribed",
+  "1": "not regulated --[has property]--> not prescribed --[capable of]--> harm --[not part of]--> efficient",
+  "2": "not regulated --[has property]--> not prescribed --[capable of]--> harm --[not causes]--> trusted",
+  "3": "alternative medicine --[has property]--> not regulated --[has property]--> not prescribed --[capable of]--> harm"
+}

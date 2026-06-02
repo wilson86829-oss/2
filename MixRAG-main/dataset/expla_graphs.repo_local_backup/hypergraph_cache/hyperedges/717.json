@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "middle class people",
+      "average person",
+      "payday loans",
+      "same standards"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 1
+      }
+    ],
+    "text": "middle class people --[synonym of]--> average person --[not desires]--> payday loans --[not capable of]--> same standards",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "middle class people",
+      "average person",
+      "payday loans",
+      "predatory lending"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "middle class people --[synonym of]--> average person --[not desires]--> payday loans --[capable of]--> predatory lending",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "average person",
+      "payday loans",
+      "predatory lending",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "average person --[not desires]--> payday loans --[capable of]--> predatory lending --[desires]--> banned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

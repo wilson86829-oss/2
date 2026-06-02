@@ -1,0 +1,6 @@
+{
+  "0": "marriage --[capable of]--> divorce --[has property]--> very common --[causes]--> marriage irrelevant",
+  "1": "divorce --[has property]--> very common --[causes]--> marriage irrelevant --[desires]--> abandoned",
+  "2": "marriage --[has context]--> existed for centuries --[has property]--> not relevant today --[desires]--> abandoned",
+  "3": "marriage --[has context]--> existed for centuries --[has property]--> not relevant today --[synonym of]--> out of date"
+}

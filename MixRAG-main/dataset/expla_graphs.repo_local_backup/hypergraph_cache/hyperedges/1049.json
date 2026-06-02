@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "confederate flag",
+      "hurtful historical significance",
+      "importance"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "antonym of",
+        "dst": 3
+      }
+    ],
+    "text": "confederate flag --[has context]--> hurtful historical significance --[antonym of]--> importance",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

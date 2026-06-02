@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "factory farming",
+      "animals",
+      "food",
+      "growing population"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "factory farming --[has property]--> animals --[used for]--> food --[used for]--> growing population",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "factory farming",
+      "animals",
+      "food",
+      "necessary"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "factory farming --[has property]--> animals --[used for]--> food --[has property]--> necessary",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "animals",
+      "food",
+      "necessary",
+      "abuses"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has context",
+        "dst": 5
+      }
+    ],
+    "text": "animals --[used for]--> food --[has property]--> necessary --[not has context]--> abuses",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

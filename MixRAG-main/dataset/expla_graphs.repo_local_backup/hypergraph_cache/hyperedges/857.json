@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "private military companies",
+      "place value",
+      "shareholders first",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "private military companies --[capable of]--> place value --[has context]--> shareholders first --[capable of]--> banned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

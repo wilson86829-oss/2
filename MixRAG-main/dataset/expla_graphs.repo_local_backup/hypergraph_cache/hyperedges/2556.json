@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "embryonic stem cell",
+      "harmful to babies",
+      "bad for families",
+      "supported"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "embryonic stem cell --[capable of]--> harmful to babies --[causes]--> bad for families --[not desires]--> supported",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "research",
+      "embryonic stem cell",
+      "harmful to babies",
+      "bad for families"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "research --[used for]--> embryonic stem cell --[capable of]--> harmful to babies --[causes]--> bad for families",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

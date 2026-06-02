@@ -1,0 +1,6 @@
+{
+  "0": "multi-party system --[capable of]--> provides diverse candidates --[causes]--> voter options --[capable of]--> good candidate",
+  "1": "multi-party system --[capable of]--> provides diverse candidates --[causes]--> voter options --[capable of]--> bad candidate",
+  "2": "multi-party system --[capable of]--> provides diverse candidates --[causes]--> voter options --[has property]--> individual candidates",
+  "3": "provides diverse candidates --[causes]--> voter options --[capable of]--> good candidate --[receives action]--> large number votes"
+}

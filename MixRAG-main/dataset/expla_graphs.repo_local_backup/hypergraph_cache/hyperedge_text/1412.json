@@ -1,0 +1,6 @@
+{
+  "0": "their preferred services --[causes]--> telemarketing --[is a]--> useful --[not desires]--> banned",
+  "1": "some people --[receives action]--> rely on telemarketing --[used for]--> get information --[has subevent]--> their preferred services",
+  "2": "rely on telemarketing --[used for]--> get information --[has subevent]--> their preferred services --[causes]--> telemarketing",
+  "3": "get information --[has subevent]--> their preferred services --[causes]--> telemarketing --[is a]--> useful"
+}

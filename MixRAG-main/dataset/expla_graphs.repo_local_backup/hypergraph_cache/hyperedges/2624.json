@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "people join together",
+      "stable families",
+      "backbone of society",
+      "not mean much"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "antonym of",
+        "dst": 5
+      }
+    ],
+    "text": "people join together --[causes]--> stable families --[causes]--> backbone of society --[antonym of]--> not mean much",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "marriage",
+      "legal union",
+      "people join together",
+      "stable families"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "marriage --[is a]--> legal union --[used for]--> people join together --[causes]--> stable families",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "legal union",
+      "people join together",
+      "stable families",
+      "backbone of society"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "legal union --[used for]--> people join together --[causes]--> stable families --[causes]--> backbone of society",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

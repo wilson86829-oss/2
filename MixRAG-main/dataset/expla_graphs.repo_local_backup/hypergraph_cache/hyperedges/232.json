@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "blockade",
+      "response to terrorism",
+      "needs to stay",
+      "area worse"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      }
+    ],
+    "text": "blockade --[used for]--> response to terrorism --[desires]--> needs to stay --[not has subevent]--> area worse",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "response to terrorism",
+      "needs to stay",
+      "area worse",
+      "blockade on gaza"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not created by",
+        "dst": 4
+      }
+    ],
+    "text": "response to terrorism --[desires]--> needs to stay --[not has subevent]--> area worse --[not created by]--> blockade on gaza",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

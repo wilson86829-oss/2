@@ -1,0 +1,6 @@
+{
+  "0": "acting --[has property]--> child actors --[receives action]--> tutors --[causes]--> good education",
+  "1": "tutors --[has property]--> efficient --[causes]--> spare time --[used for]--> normal activities",
+  "2": "acting --[has property]--> child actors --[receives action]--> tutors --[has property]--> efficient",
+  "3": "child actors --[receives action]--> tutors --[has property]--> efficient --[causes]--> spare time"
+}

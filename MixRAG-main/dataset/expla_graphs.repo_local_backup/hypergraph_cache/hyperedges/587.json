@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "individual",
+      "chooses to worship",
+      "freedom of religion",
+      "part of democracy"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      }
+    ],
+    "text": "individual --[capable of]--> chooses to worship --[synonym of]--> freedom of religion --[is a]--> part of democracy",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "chooses to worship",
+      "freedom of religion",
+      "part of democracy",
+      "who we are"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 4
+      }
+    ],
+    "text": "chooses to worship --[synonym of]--> freedom of religion --[is a]--> part of democracy --[is a]--> who we are",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

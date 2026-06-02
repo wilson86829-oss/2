@@ -1,0 +1,5 @@
+{
+  "0": "look for relief --[has property]--> best options --[has subevent]--> alternative treatments --[is not a]--> assisted suicide",
+  "1": "suffering --[causes]--> look for relief --[has property]--> best options --[has subevent]--> alternative treatments",
+  "2": "terminal patients --[capable of]--> suffering --[causes]--> look for relief --[has property]--> best options"
+}

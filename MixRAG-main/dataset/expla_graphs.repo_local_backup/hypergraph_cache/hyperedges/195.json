@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "geared toward men",
+      "hostile environment",
+      "women suffer",
+      "should be allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not desires",
+        "dst": 7
+      }
+    ],
+    "text": "geared toward men --[causes]--> hostile environment --[causes]--> women suffer --[not desires]--> should be allowed",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "combat roles",
+      "extreme physical demands",
+      "difficulty for women",
+      "intolerant infrastructure"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      }
+    ],
+    "text": "combat roles --[not has property]--> extreme physical demands --[causes]--> difficulty for women --[part of]--> intolerant infrastructure",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "extreme physical demands",
+      "difficulty for women",
+      "intolerant infrastructure",
+      "geared toward men"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "extreme physical demands --[causes]--> difficulty for women --[part of]--> intolerant infrastructure --[has property]--> geared toward men",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "difficulty for women",
+      "intolerant infrastructure",
+      "geared toward men",
+      "hostile environment"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      }
+    ],
+    "text": "difficulty for women --[part of]--> intolerant infrastructure --[has property]--> geared toward men --[causes]--> hostile environment",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "intolerant infrastructure",
+      "geared toward men",
+      "hostile environment",
+      "women suffer"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      }
+    ],
+    "text": "intolerant infrastructure --[has property]--> geared toward men --[causes]--> hostile environment --[causes]--> women suffer",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

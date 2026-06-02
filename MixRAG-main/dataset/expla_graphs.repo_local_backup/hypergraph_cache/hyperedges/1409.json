@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      7,
+      2
+    ],
+    "node_attrs": [
+      "whaling",
+      "killing whales",
+      "reduction of",
+      "whale population"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "whaling --[is a]--> killing whales --[causes]--> reduction of --[has context]--> whale population",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "whale population",
+      "disturbs",
+      "natural economical balance",
+      "the oceans"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "at location",
+        "dst": 5
+      }
+    ],
+    "text": "whale population --[capable of]--> disturbs --[has context]--> natural economical balance --[at location]--> the oceans",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      7,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "reduction of",
+      "whale population",
+      "disturbs",
+      "natural economical balance"
+    ],
+    "edge_records": [
+      {
+        "src": 7,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "reduction of --[has context]--> whale population --[capable of]--> disturbs --[has context]--> natural economical balance",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "disturbs",
+      "natural economical balance",
+      "the oceans",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "at location",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      }
+    ],
+    "text": "disturbs --[has context]--> natural economical balance --[at location]--> the oceans --[desires]--> banned",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      7,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "killing whales",
+      "reduction of",
+      "whale population",
+      "disturbs"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "killing whales --[causes]--> reduction of --[has context]--> whale population --[capable of]--> disturbs",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

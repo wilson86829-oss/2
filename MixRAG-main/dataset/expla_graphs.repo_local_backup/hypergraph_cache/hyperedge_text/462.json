@@ -1,0 +1,5 @@
+{
+  "0": "large portion --[used for]--> food supply --[is a]--> positive --[not desires]--> banned",
+  "1": "factory farming --[capable of]--> maximize food production --[causes]--> large portion --[used for]--> food supply",
+  "2": "maximize food production --[causes]--> large portion --[used for]--> food supply --[is a]--> positive"
+}

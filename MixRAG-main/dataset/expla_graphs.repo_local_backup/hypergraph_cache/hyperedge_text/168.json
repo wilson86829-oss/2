@@ -1,0 +1,7 @@
+{
+  "0": "rights --[used for]--> all people --[has context]--> civilian lives --[desires]--> protection",
+  "1": "criminals --[part of]--> all people --[has context]--> civilian lives --[desires]--> protection",
+  "2": "all people --[has context]--> civilian lives --[desires]--> protection --[desires]--> targeted killing",
+  "3": "civilian lives --[desires]--> protection --[desires]--> targeted killing --[is not a]--> ethical",
+  "4": "targeted killing --[is not a]--> ethical --[desires]--> due process --[desires]--> banned"
+}

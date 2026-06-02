@@ -1,0 +1,92 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "telemarketing",
+      "people",
+      "nuisance"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 2
+      }
+    ],
+    "text": "telemarketing --[used for]--> people --[not part of]--> nuisance",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "telemarketing",
+      "people",
+      "telemarketers"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "telemarketing --[used for]--> people --[part of]--> telemarketers",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "telemarketing",
+      "people",
+      "making a living"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "telemarketing --[used for]--> people --[desires]--> making a living",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

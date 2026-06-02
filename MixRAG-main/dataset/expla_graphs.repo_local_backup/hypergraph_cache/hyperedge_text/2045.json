@@ -1,0 +1,4 @@
+{
+  "0": "child actors --[has context]--> susceptible --[desires]--> banned",
+  "1": "child actors --[has context]--> susceptible --[not has context]--> own decisions"
+}

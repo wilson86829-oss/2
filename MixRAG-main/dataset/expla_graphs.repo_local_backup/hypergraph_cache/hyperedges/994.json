@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "capital punishment",
+      "criminals",
+      "prisoners",
+      "human rights"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "made of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      }
+    ],
+    "text": "capital punishment --[used for]--> criminals --[made of]--> prisoners --[not has property]--> human rights",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

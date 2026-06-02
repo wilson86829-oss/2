@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "bodily autonomy",
+      "sell our organs",
+      "choice",
+      "legally"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      }
+    ],
+    "text": "bodily autonomy --[desires]--> sell our organs --[desires]--> choice --[desires]--> legally",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

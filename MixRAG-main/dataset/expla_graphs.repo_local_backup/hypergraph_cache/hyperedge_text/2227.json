@@ -1,0 +1,6 @@
+{
+  "0": "military --[synonym of]--> armed services --[is a]--> well trained",
+  "1": "mercenaries --[antonym of]--> armed services --[is a]--> well trained",
+  "2": "military --[synonym of]--> armed services --[part of]--> united states --[not desires]--> professional soldiers",
+  "3": "mercenaries --[antonym of]--> armed services --[part of]--> united states --[not desires]--> professional soldiers"
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "artists and creators",
+      "be compensated",
+      "earning more money",
+      "earn more funds"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "artists and creators --[desires]--> be compensated --[has context]--> earning more money --[synonym of]--> earn more funds",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "artists and creators",
+      "trying",
+      "works a lot"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 5
+      }
+    ],
+    "text": "artists and creators --[capable of]--> trying --[capable of]--> works a lot",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

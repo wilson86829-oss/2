@@ -1,0 +1,7 @@
+{
+  "0": "armed services integration --[is a]--> act --[created by]--> united states congress --[not part of]--> military",
+  "1": "act --[created by]--> united states congress --[not part of]--> military --[not has property]--> female members",
+  "2": "female members --[desires]--> let women serve --[created by]--> legislation --[has subevent]--> join all branches",
+  "3": "let women serve --[created by]--> legislation --[has subevent]--> join all branches --[desires]--> should join",
+  "4": "united states congress --[not part of]--> military --[not has property]--> female members --[desires]--> let women serve"
+}

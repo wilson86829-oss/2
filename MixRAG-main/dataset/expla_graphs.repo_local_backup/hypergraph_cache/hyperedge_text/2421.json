@@ -1,0 +1,6 @@
+{
+  "0": "entrapment --[is a]--> coercive --[capable of]--> catch people --[has property]--> not otherwise offended",
+  "1": "coercive --[capable of]--> catch people --[has property]--> not otherwise offended --[causes]--> uncontrolled way",
+  "2": "catch people --[has property]--> not otherwise offended --[causes]--> uncontrolled way --[antonym of]--> controlled way",
+  "3": "not otherwise offended --[causes]--> uncontrolled way --[antonym of]--> controlled way --[used for]--> catch criminals"
+}

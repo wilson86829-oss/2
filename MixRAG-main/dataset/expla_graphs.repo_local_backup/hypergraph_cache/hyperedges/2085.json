@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "low level lawyer",
+      "rich people",
+      "like everyone else",
+      "person"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 3
+      }
+    ],
+    "text": "low level lawyer --[used for]--> rich people --[has context]--> like everyone else --[has property]--> person",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

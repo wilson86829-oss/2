@@ -1,0 +1,5 @@
+{
+  "0": "harboring terrorists --[has context]--> israel's security --[desires]--> control of region --[has subevent]--> blockaded",
+  "1": "israel's security --[desires]--> control of region --[has subevent]--> blockaded --[has subevent]--> protect themselves",
+  "2": "gaza strip --[has property]--> harboring terrorists --[has context]--> israel's security --[desires]--> control of region"
+}

@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "patient",
+      "organ transplant",
+      "make person healthy",
+      "important"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 4
+      }
+    ],
+    "text": "patient --[receives action]--> organ transplant --[used for]--> make person healthy --[is a]--> important",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "kidneys",
+      "organ transplant",
+      "make person healthy",
+      "important"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 4
+      }
+    ],
+    "text": "kidneys --[capable of]--> organ transplant --[used for]--> make person healthy --[is a]--> important",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "patient",
+      "organ transplant",
+      "make person healthy",
+      "death"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not causes",
+        "dst": 3
+      }
+    ],
+    "text": "patient --[receives action]--> organ transplant --[used for]--> make person healthy --[not causes]--> death",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      5,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "kidneys",
+      "organ transplant",
+      "make person healthy",
+      "death"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not causes",
+        "dst": 3
+      }
+    ],
+    "text": "kidneys --[capable of]--> organ transplant --[used for]--> make person healthy --[not causes]--> death",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

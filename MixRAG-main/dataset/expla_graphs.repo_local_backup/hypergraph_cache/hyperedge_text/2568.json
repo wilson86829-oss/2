@@ -1,0 +1,5 @@
+{
+  "0": "hurt --[has context]--> tax payers --[causes]--> spend less --[causes]--> hurt the economy",
+  "1": "austerity --[causes]--> tax increase --[capable of]--> hurt --[has context]--> tax payers",
+  "2": "tax increase --[capable of]--> hurt --[has context]--> tax payers --[causes]--> spend less"
+}

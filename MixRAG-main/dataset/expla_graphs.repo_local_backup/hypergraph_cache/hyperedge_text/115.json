@@ -1,0 +1,6 @@
+{
+  "0": "every game --[receives action]--> watched by millions --[desires]--> continuation of olympics --[has subevent]--> world unity",
+  "1": "festival --[has subevent]--> showcases --[has subevent]--> every game --[receives action]--> watched by millions",
+  "2": "society --[desires]--> festival --[has subevent]--> showcases --[has subevent]--> every game",
+  "3": "showcases --[has subevent]--> every game --[receives action]--> watched by millions --[desires]--> continuation of olympics"
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "people",
+      "motivated by money",
+      "level of compensation",
+      "people want job"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      }
+    ],
+    "text": "people --[has context]--> motivated by money --[part of]--> level of compensation --[causes]--> people want job",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "motivated by money",
+      "level of compensation",
+      "people want job",
+      "qualified candidates"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      }
+    ],
+    "text": "motivated by money --[part of]--> level of compensation --[causes]--> people want job --[created by]--> qualified candidates",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      5,
+      2,
+      3,
+      1
+    ],
+    "node_attrs": [
+      "activists",
+      "activism",
+      "unfairly influence",
+      "judicial system"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 1
+      }
+    ],
+    "text": "activists --[part of]--> activism --[capable of]--> unfairly influence --[has context]--> judicial system",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "activists",
+      "activism",
+      "unfairly influence",
+      "corruption"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "activists --[part of]--> activism --[capable of]--> unfairly influence --[synonym of]--> corruption",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

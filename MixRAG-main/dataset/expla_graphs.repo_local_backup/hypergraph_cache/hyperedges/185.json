@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "from all backgrounds",
+      "equitable",
+      "competing athletes",
+      "many people"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "from all backgrounds --[desires]--> equitable --[part of]--> competing athletes --[desires]--> many people",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "equitable",
+      "competing athletes",
+      "many people",
+      "many countries"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "equitable --[part of]--> competing athletes --[desires]--> many people --[has context]--> many countries",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "competing athletes",
+      "many people",
+      "many countries",
+      "the olympics"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 5
+      }
+    ],
+    "text": "competing athletes --[desires]--> many people --[has context]--> many countries --[part of]--> the olympics",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

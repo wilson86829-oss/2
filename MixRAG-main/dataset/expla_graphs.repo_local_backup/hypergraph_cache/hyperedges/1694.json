@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "social media",
+      "communication",
+      "friendly",
+      "bullying"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 4
+      }
+    ],
+    "text": "social media --[capable of]--> communication --[has property]--> friendly --[antonym of]--> bullying",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "distant friends",
+      "communication",
+      "friendly",
+      "bullying"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 4
+      }
+    ],
+    "text": "distant friends --[desires]--> communication --[has property]--> friendly --[antonym of]--> bullying",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

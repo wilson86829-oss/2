@@ -1,0 +1,6 @@
+{
+  "0": "embryonic stem cell --[used for]--> medical treatments --[created by]--> research",
+  "1": "embryonic stem cell --[used for]--> medical treatments --[used for]--> help people --[desires]--> continue",
+  "2": "embryonic stem cell --[used for]--> medical treatments --[used for]--> help people --[has property]--> patients",
+  "3": "medical treatments --[used for]--> help people --[desires]--> continue --[created by]--> subsidized"
+}

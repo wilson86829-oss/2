@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "female soldiers",
+      "stronger sex",
+      "gendered stereotypes",
+      "men"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "female soldiers --[capable of]--> stronger sex --[has property]--> gendered stereotypes --[used for]--> men",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "stronger sex",
+      "gendered stereotypes",
+      "men",
+      "soldiers"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "stronger sex --[has property]--> gendered stereotypes --[used for]--> men --[has context]--> soldiers",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "men",
+      "soldiers",
+      "women in combat",
+      "more powerful"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 6
+      }
+    ],
+    "text": "men --[has context]--> soldiers --[has context]--> women in combat --[capable of]--> more powerful",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "gendered stereotypes",
+      "men",
+      "soldiers",
+      "women in combat"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "gendered stereotypes --[used for]--> men --[has context]--> soldiers --[has context]--> women in combat",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

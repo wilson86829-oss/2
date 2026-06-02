@@ -1,0 +1,7 @@
+{
+  "0": "police --[used for]--> crime prevention --[desires]--> evidence --[created by]--> entrapment",
+  "1": "evidence --[created by]--> entrapment --[is a]--> beneficial to society --[desires]--> legalized",
+  "2": "police --[used for]--> crime prevention --[desires]--> criminals caught --[created by]--> entrapment",
+  "3": "criminals caught --[created by]--> entrapment --[is a]--> beneficial to society --[desires]--> legalized",
+  "4": "crime prevention --[desires]--> criminals caught --[created by]--> entrapment --[is a]--> beneficial to society"
+}

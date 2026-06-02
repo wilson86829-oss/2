@@ -1,0 +1,41 @@
+Scene Graphs — relation-aware expert2: promotion gate (hard-case first)
+======================================================================
+
+Context
+-------
+- Full train contains ~5% of samples with parallel (src,dst) edges and distinct
+  relation labels; random short proxy/smoke is a poor judge for relation-aware
+  matching changes.
+- Use a fixed dev subset and the regression script before any broader proxy.
+
+Gate rule (for future relation-aware / expert2 matching changes)
+-----------------------------------------------------------------
+1. Run:
+     python scripts/scene_graphs_hard_case_regression.py
+       --id_file <path>/scene_graphs_hard_case_dev_ids_64.txt
+       (same flags as documented in that script; keep batch_size=8, seed=0
+        unless intentionally changing the protocol.)
+
+2. Compare paper_track + B_v2 + topology vs paper_track + B_v2 + relation_aware.
+
+3. PASS to broader evaluation (e.g. longer proxy, multi-seed) only if the change
+   improves or preserves ALL of the following vs the prior baseline on the SAME
+   dev id file:
+     - hyperedge_alignment_hits_sum  (non-decreasing preferred; increases mean
+       more edges aligned when relation signal helps)
+     - edge_mask_sum_sum              (consistent with hits_sum for this stack)
+     - hyperedge_relation_disambiguations_sum (for relation-aware mode: should
+       be > 0 on this subset when the implementation uses edge_attr)
+   AND does not regress loss_mean by more than a small tolerance (e.g. +0.02)
+   unless hits/mask clearly justify it.
+
+4. If the change fails the hard-case gate, do NOT run larger scene_graphs
+   proxies or training for that hypothesis — iterate locally until the
+   hard-case regression passes.
+
+Artifacts
+---------
+- Dev subset: MixRAG-experiment-runs/scene_graphs_hard_case_dev_ids_64.txt
+- Full hard-case train list: scene_graphs_hard_case_train_ids_full.txt
+- Builder: MixRAG-main/scripts/build_scene_graphs_hard_case_dev_subset.py
+- Regression: MixRAG-main/scripts/scene_graphs_hard_case_regression.py

@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "voting",
+      "personal decision",
+      "lack of options",
+      "mandated"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "voting --[has property]--> personal decision --[not desires]--> lack of options --[created by]--> mandated",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "personal decision",
+      "lack of options",
+      "mandated",
+      "citizens choice"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not used for",
+        "dst": 4
+      }
+    ],
+    "text": "personal decision --[not desires]--> lack of options --[created by]--> mandated --[not used for]--> citizens choice",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

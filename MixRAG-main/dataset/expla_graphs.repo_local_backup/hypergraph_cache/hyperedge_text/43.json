@@ -1,0 +1,7 @@
+{
+  "0": "brain --[not desires]--> drug use --[not desires]--> freely available --[causes]--> cannabis use",
+  "1": "drug use --[not desires]--> freely available --[causes]--> cannabis use --[capable of]--> long term use",
+  "2": "freely available --[causes]--> cannabis use --[capable of]--> long term use --[has property]--> harmful",
+  "3": "cannabis use --[capable of]--> long term use --[has property]--> harmful --[has context]--> studies",
+  "4": "long term use --[has property]--> harmful --[has context]--> studies --[has context]--> cannabis"
+}

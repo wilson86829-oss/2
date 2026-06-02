@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "libertarianism",
+      "freedom",
+      "beliefs",
+      "positive thing"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "libertarianism --[capable of]--> freedom --[used for]--> beliefs --[is a]--> positive thing",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "freedom",
+      "beliefs",
+      "positive thing",
+      "should adopt it"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 4
+      }
+    ],
+    "text": "freedom --[used for]--> beliefs --[is a]--> positive thing --[receives action]--> should adopt it",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

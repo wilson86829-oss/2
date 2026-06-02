@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "the poor",
+      "high interest rates",
+      "hard"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "the poor --[not desires]--> high interest rates --[capable of]--> hard",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "payday loans",
+      "high interest rates",
+      "hard"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "payday loans --[capable of]--> high interest rates --[capable of]--> hard",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

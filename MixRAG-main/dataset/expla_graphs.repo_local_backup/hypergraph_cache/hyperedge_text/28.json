@@ -1,0 +1,5 @@
+{
+  "0": "algorithmic trading --[causes]--> high frequency trading --[capable of]--> messes up --[has context]--> trading systems",
+  "1": "high frequency trading --[capable of]--> messes up --[has context]--> trading systems --[causes]--> losses to traders",
+  "2": "messes up --[has context]--> trading systems --[causes]--> losses to traders --[not capable of]--> benefits traders"
+}

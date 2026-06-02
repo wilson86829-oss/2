@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "stem cell research",
+      "babies",
+      "religious beliefs",
+      "personal ethics"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "stem cell research --[not part of]--> babies --[part of]--> religious beliefs --[used for]--> personal ethics",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

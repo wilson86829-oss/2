@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "many religions",
+      "stem cell research",
+      "controversial",
+      "not be subsidized"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "many religions --[not desires]--> stem cell research --[has context]--> controversial --[has context]--> not be subsidized",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

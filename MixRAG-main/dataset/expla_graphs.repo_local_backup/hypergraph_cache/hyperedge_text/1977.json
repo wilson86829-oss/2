@@ -1,0 +1,6 @@
+{
+  "0": "prostitution --[has context]--> forced into it --[desires]--> illegal",
+  "1": "prostitution --[not has context]--> long standing --[desires]--> illegal",
+  "2": "prostitution --[not has context]--> long standing --[synonym of]--> existence for long",
+  "3": "prostitution --[has context]--> forced into it --[synonym of]--> harmful"
+}

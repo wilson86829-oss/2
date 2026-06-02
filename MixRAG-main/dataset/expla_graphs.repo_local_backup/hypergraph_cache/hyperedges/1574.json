@@ -1,0 +1,180 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "lots of testosterone",
+      "greater strength",
+      "men are stronger",
+      "women are weaker"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "lots of testosterone --[causes]--> greater strength --[causes]--> men are stronger --[synonym of]--> women are weaker",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      7,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "different hormones",
+      "lots of testosterone",
+      "greater strength",
+      "men are stronger"
+    ],
+    "edge_records": [
+      {
+        "src": 7,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "different hormones --[capable of]--> lots of testosterone --[causes]--> greater strength --[causes]--> men are stronger",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      8,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "men",
+      "lots of testosterone",
+      "greater strength",
+      "men are stronger"
+    ],
+    "edge_records": [
+      {
+        "src": 8,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "men --[has property]--> lots of testosterone --[causes]--> greater strength --[causes]--> men are stronger",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      6
+    ],
+    "node_attrs": [
+      "women and men",
+      "different physical characteristics",
+      "suited different things"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 6
+      }
+    ],
+    "text": "women and men --[has property]--> different physical characteristics --[causes]--> suited different things",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      0,
+      1,
+      7,
+      2
+    ],
+    "node_attrs": [
+      "women and men",
+      "different physical characteristics",
+      "different hormones",
+      "lots of testosterone"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "women and men --[has property]--> different physical characteristics --[created by]--> different hormones --[capable of]--> lots of testosterone",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

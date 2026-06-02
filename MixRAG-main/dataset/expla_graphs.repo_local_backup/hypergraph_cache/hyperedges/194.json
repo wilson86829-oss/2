@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "keep out bad",
+      "unwanted goods",
+      "regulations",
+      "black market"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      }
+    ],
+    "text": "keep out bad --[has context]--> unwanted goods --[desires]--> regulations --[not part of]--> black market",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "black market",
+      "sanctions and blockades",
+      "good way",
+      "should be continued"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "not has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "desires",
+        "dst": 7
+      }
+    ],
+    "text": "black market --[not has subevent]--> sanctions and blockades --[is a]--> good way --[desires]--> should be continued",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "unwanted goods",
+      "regulations",
+      "black market",
+      "sanctions and blockades"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has subevent",
+        "dst": 5
+      }
+    ],
+    "text": "unwanted goods --[desires]--> regulations --[not part of]--> black market --[not has subevent]--> sanctions and blockades",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "economic sanctions",
+      "keep out bad",
+      "unwanted goods",
+      "regulations"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "economic sanctions --[causes]--> keep out bad --[has context]--> unwanted goods --[desires]--> regulations",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "regulations",
+      "black market",
+      "sanctions and blockades",
+      "good way"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 6
+      }
+    ],
+    "text": "regulations --[not part of]--> black market --[not has subevent]--> sanctions and blockades --[is a]--> good way",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

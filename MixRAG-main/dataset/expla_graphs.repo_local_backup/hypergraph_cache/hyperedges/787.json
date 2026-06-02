@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "payday loans",
+      "poor people",
+      "low income",
+      "exploitation"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "payday loans --[used for]--> poor people --[capable of]--> low income --[created by]--> exploitation",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "poor people",
+      "low income",
+      "exploitation",
+      "should not exist"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 4
+      }
+    ],
+    "text": "poor people --[capable of]--> low income --[created by]--> exploitation --[receives action]--> should not exist",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

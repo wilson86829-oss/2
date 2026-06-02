@@ -1,0 +1,152 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "people",
+      "freedom of religion",
+      "schools"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 2
+      }
+    ],
+    "text": "people --[has property]--> freedom of religion --[at location]--> schools",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "people",
+      "freedom of religion",
+      "be allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "people --[has property]--> freedom of religion --[desires]--> be allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "prayer",
+      "freedom of religion",
+      "be allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "prayer --[part of]--> freedom of religion --[desires]--> be allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "pray",
+      "freedom of religion",
+      "schools"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 2
+      }
+    ],
+    "text": "pray --[part of]--> freedom of religion --[at location]--> schools",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "pray",
+      "freedom of religion",
+      "be allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "pray --[part of]--> freedom of religion --[desires]--> be allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

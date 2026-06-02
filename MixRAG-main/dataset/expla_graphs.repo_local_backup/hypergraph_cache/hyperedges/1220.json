@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "the right",
+      "bear arms",
+      "legal",
+      "helps people"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      }
+    ],
+    "text": "the right --[used for]--> bear arms --[is a]--> legal --[causes]--> helps people",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "keep arms",
+      "the constitution",
+      "legal",
+      "helps people"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      }
+    ],
+    "text": "keep arms --[at location]--> the constitution --[is a]--> legal --[causes]--> helps people",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "bear arms",
+      "the constitution",
+      "legal",
+      "helps people"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      }
+    ],
+    "text": "bear arms --[at location]--> the constitution --[is a]--> legal --[causes]--> helps people",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "bear arms",
+      "legal",
+      "helps people",
+      "defend themselves"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 6
+      }
+    ],
+    "text": "bear arms --[is a]--> legal --[causes]--> helps people --[capable of]--> defend themselves",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "the constitution",
+      "legal",
+      "helps people",
+      "defend themselves"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 6
+      }
+    ],
+    "text": "the constitution --[is a]--> legal --[causes]--> helps people --[capable of]--> defend themselves",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "first time offenders",
+      "redeem themselves",
+      "punished too harshly"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "first time offenders --[desires]--> redeem themselves --[not desires]--> punished too harshly",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

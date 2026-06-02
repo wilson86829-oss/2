@@ -1,0 +1,5 @@
+{
+  "0": "blockades --[is a]--> barrier --[created by]--> a country --[desires]--> prevention",
+  "1": "barrier --[created by]--> a country --[desires]--> prevention --[has property]--> important",
+  "2": "barrier --[created by]--> a country --[desires]--> prevention --[used for]--> people or goods"
+}

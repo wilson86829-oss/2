@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "killing innocent people",
+      "unsafe",
+      "targeted killing",
+      "saves lives"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      }
+    ],
+    "text": "killing innocent people --[part of]--> unsafe --[desires]--> targeted killing --[capable of]--> saves lives",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "terrorists",
+      "killing innocent people",
+      "unsafe",
+      "targeted killing"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "terrorists --[part of]--> killing innocent people --[part of]--> unsafe --[desires]--> targeted killing",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "unsafe",
+      "targeted killing",
+      "saves lives",
+      "necessary"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "unsafe --[desires]--> targeted killing --[capable of]--> saves lives --[has context]--> necessary",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

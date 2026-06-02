@@ -1,0 +1,7 @@
+{
+  "0": "austerity --[has property]--> reduced govt spending --[at location]--> country",
+  "1": "stimulate economy --[capable of]--> back on track --[is a]--> positive --[created by]--> implemented",
+  "2": "austerity --[has property]--> reduced govt spending --[causes]--> lowering taxes --[causes]--> people spending money",
+  "3": "lowering taxes --[causes]--> people spending money --[causes]--> stimulate economy --[capable of]--> back on track",
+  "4": "people spending money --[causes]--> stimulate economy --[capable of]--> back on track --[is a]--> positive"
+}

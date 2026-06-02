@@ -1,0 +1,99 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "node_attrs": [
+      "free speech",
+      "restriction",
+      "limited",
+      "limiting freedom"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "free speech --[not desires]--> restriction --[synonym of]--> limited --[has context]--> limiting freedom",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "free speech",
+      "restriction",
+      "government"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "free speech --[not desires]--> restriction --[created by]--> government",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "free speech",
+      "restriction",
+      "dangerous places"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 4
+      }
+    ],
+    "text": "free speech --[not desires]--> restriction --[capable of]--> dangerous places",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "students",
+      "some people",
+      "prayer",
+      "express themselves"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "students --[part of]--> some people --[desires]--> prayer --[is a]--> express themselves",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "telemarketers",
+      "telemarketing",
+      "employment",
+      "net gain"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not causes",
+        "dst": 2
+      }
+    ],
+    "text": "telemarketers --[part of]--> telemarketing --[capable of]--> employment --[not causes]--> net gain",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "telemarketers",
+      "nuisance",
+      "net gain"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not capable of",
+        "dst": 2
+      }
+    ],
+    "text": "telemarketers --[is a]--> nuisance --[not capable of]--> net gain",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

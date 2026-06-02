@@ -1,0 +1,5 @@
+{
+  "0": "learn about people --[at location]--> distance --[has property]--> someone --[has subevent]--> you've never met",
+  "1": "learn about people --[at location]--> distance --[has property]--> someone --[receives action]--> bonds",
+  "2": "social media --[used for]--> learn about people --[at location]--> distance --[has property]--> someone"
+}

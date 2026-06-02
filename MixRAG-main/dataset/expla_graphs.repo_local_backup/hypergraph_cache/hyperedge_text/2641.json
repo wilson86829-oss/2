@@ -1,0 +1,7 @@
+{
+  "0": "cosmetic surgery --[used for]--> change appearance --[capable of]--> addiction --[is not a]--> positive",
+  "1": "cosmetic surgery --[used for]--> change appearance --[capable of]--> addiction --[not capable of]--> stop",
+  "2": "women --[part of]--> human --[receives action]--> cosmetic surgery --[used for]--> change appearance",
+  "3": "human --[receives action]--> cosmetic surgery --[used for]--> change appearance --[capable of]--> addiction",
+  "4": "cosmetic surgery --[used for]--> change appearance --[capable of]--> addiction --[created by]--> searching for perfection"
+}

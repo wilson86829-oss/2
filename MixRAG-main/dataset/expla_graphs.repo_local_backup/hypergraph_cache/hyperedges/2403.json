@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "marriage",
+      "security and privileges",
+      "protection"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 3
+      }
+    ],
+    "text": "marriage --[capable of]--> security and privileges --[synonym of]--> protection",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "dating",
+      "security and privileges",
+      "protection"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 3
+      }
+    ],
+    "text": "dating --[not capable of]--> security and privileges --[synonym of]--> protection",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

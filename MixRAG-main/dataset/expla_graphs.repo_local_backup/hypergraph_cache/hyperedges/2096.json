@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "religions",
+      "freedom of religion",
+      "worth it",
+      "paramount"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is not a",
+        "dst": 3
+      }
+    ],
+    "text": "religions --[part of]--> freedom of religion --[is not a]--> worth it --[is not a]--> paramount",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

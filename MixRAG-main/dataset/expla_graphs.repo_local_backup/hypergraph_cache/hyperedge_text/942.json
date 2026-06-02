@@ -1,0 +1,6 @@
+{
+  "0": "relief --[created by]--> legalizing something --[has context]--> alternative medications --[part of]--> anything that helps",
+  "1": "legalizing something --[has context]--> alternative medications --[part of]--> anything that helps --[used for]--> people suffer",
+  "2": "suffering --[desires]--> relief --[created by]--> legalizing something --[has context]--> alternative medications",
+  "3": "alternative medications --[part of]--> anything that helps --[used for]--> people suffer --[desires]--> should be legal"
+}

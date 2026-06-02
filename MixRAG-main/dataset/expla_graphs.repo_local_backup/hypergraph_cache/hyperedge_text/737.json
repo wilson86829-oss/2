@@ -1,0 +1,5 @@
+{
+  "0": "punishment --[desires]--> harsh enough --[causes]--> learn from mistakes --[not part of]--> repeat offenders",
+  "1": "harsh enough --[causes]--> learn from mistakes --[not part of]--> repeat offenders --[has subevent]--> commit crime again",
+  "2": "learn from mistakes --[not part of]--> repeat offenders --[has subevent]--> commit crime again --[desires]--> harsh punishment"
+}

@@ -1,0 +1,6 @@
+{
+  "0": "guns --[capable of]--> being taken --[synonym of]--> stolen --[capable of]--> dangerous",
+  "1": "guns --[capable of]--> dangerous --[has context]--> wrong hands",
+  "2": "crimes --[capable of]--> dangerous --[has context]--> wrong hands",
+  "3": "being taken --[synonym of]--> stolen --[capable of]--> dangerous --[has context]--> wrong hands"
+}

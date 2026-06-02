@@ -1,0 +1,152 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "subsidizing wikipedia",
+      "unverified information",
+      "nonsense exercise"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "subsidizing wikipedia --[capable of]--> unverified information --[capable of]--> nonsense exercise",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "subsidizing wikipedia",
+      "unverified information",
+      "preserving facts"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 2
+      }
+    ],
+    "text": "subsidizing wikipedia --[capable of]--> unverified information --[not capable of]--> preserving facts",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "anyone may edit",
+      "unverified information",
+      "nonsense exercise"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "anyone may edit --[capable of]--> unverified information --[capable of]--> nonsense exercise",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      0,
+      5
+    ],
+    "node_attrs": [
+      "subsidizing wikipedia",
+      "unverified information",
+      "valued resource"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 5
+      }
+    ],
+    "text": "subsidizing wikipedia --[capable of]--> unverified information --[not capable of]--> valued resource",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "anyone may edit",
+      "unverified information",
+      "preserving facts"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 2
+      }
+    ],
+    "text": "anyone may edit --[capable of]--> unverified information --[not capable of]--> preserving facts",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

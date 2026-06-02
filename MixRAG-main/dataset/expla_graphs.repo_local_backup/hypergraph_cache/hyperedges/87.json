@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "firms",
+      "brokerage",
+      "stock market",
+      "algorithmic trading"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "firms --[has context]--> brokerage --[used for]--> stock market --[has context]--> algorithmic trading",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "algorithmic trading",
+      "great specificity",
+      "stable market",
+      "should be banned"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 6
+      }
+    ],
+    "text": "algorithmic trading --[has property]--> great specificity --[has subevent]--> stable market --[not desires]--> should be banned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      7,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "rely",
+      "algorithmic trading",
+      "great specificity",
+      "stable market"
+    ],
+    "edge_records": [
+      {
+        "src": 7,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      }
+    ],
+    "text": "rely --[has context]--> algorithmic trading --[has property]--> great specificity --[has subevent]--> stable market",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      7,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "firms",
+      "rely",
+      "algorithmic trading",
+      "great specificity"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has subevent",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "firms --[has subevent]--> rely --[has context]--> algorithmic trading --[has property]--> great specificity",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "brokerage",
+      "stock market",
+      "algorithmic trading",
+      "great specificity"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "brokerage --[used for]--> stock market --[has context]--> algorithmic trading --[has property]--> great specificity",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

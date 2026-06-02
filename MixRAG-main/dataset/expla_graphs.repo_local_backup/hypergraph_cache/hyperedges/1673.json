@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "people",
+      "citizens",
+      "special needs"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "people --[synonym of]--> citizens --[capable of]--> special needs",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      0
+    ],
+    "node_attrs": [
+      "libertarianism",
+      "limited government",
+      "help",
+      "citizens"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 0
+      }
+    ],
+    "text": "libertarianism --[capable of]--> limited government --[capable of]--> help --[has context]--> citizens",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "limited government",
+      "help",
+      "citizens",
+      "special needs"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "limited government --[capable of]--> help --[has context]--> citizens --[capable of]--> special needs",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

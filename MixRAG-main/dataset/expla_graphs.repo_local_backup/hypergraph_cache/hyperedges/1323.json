@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "pride parades",
+      "groups on street",
+      "vital for visibility",
+      "legal rights demonstration"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "pride parades --[causes]--> groups on street --[is a]--> vital for visibility --[created by]--> legal rights demonstration",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "vital for visibility",
+      "legal rights demonstration",
+      "crucial",
+      "spreading acceptance"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      }
+    ],
+    "text": "vital for visibility --[created by]--> legal rights demonstration --[is a]--> crucial --[used for]--> spreading acceptance",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "groups on street",
+      "vital for visibility",
+      "legal rights demonstration",
+      "crucial"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      }
+    ],
+    "text": "groups on street --[is a]--> vital for visibility --[created by]--> legal rights demonstration --[is a]--> crucial",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

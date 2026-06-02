@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      5,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "doesn't deserve money",
+      "financial support",
+      "resources",
+      "help the quality"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "not has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "doesn't deserve money --[not has subevent]--> financial support --[not causes]--> resources --[capable of]--> help the quality",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      6,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "money to run",
+      "financial support",
+      "resources",
+      "help the quality"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "money to run --[synonym of]--> financial support --[not causes]--> resources --[capable of]--> help the quality",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      0
+    ],
+    "node_attrs": [
+      "wikipedia",
+      "unregulated",
+      "doesn't deserve money",
+      "financial support"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has subevent",
+        "dst": 0
+      }
+    ],
+    "text": "wikipedia --[is a]--> unregulated --[has context]--> doesn't deserve money --[not has subevent]--> financial support",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      6,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "wikipedia",
+      "money to run",
+      "financial support",
+      "resources"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      }
+    ],
+    "text": "wikipedia --[not desires]--> money to run --[synonym of]--> financial support --[not causes]--> resources",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "unregulated",
+      "doesn't deserve money",
+      "financial support",
+      "resources"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      }
+    ],
+    "text": "unregulated --[has context]--> doesn't deserve money --[not has subevent]--> financial support --[not causes]--> resources",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

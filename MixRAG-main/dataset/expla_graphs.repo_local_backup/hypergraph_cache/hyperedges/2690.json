@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "research",
+      "curing serious diseases",
+      "benefit society",
+      "subsidized"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "research --[capable of]--> curing serious diseases --[is a]--> benefit society --[desires]--> subsidized",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "embryonic sten cell",
+      "embryonic stem cell",
+      "research",
+      "curing serious diseases"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "embryonic sten cell --[is a]--> embryonic stem cell --[used for]--> research --[capable of]--> curing serious diseases",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "embryonic stem cell",
+      "research",
+      "curing serious diseases",
+      "benefit society"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      }
+    ],
+    "text": "embryonic stem cell --[used for]--> research --[capable of]--> curing serious diseases --[is a]--> benefit society",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

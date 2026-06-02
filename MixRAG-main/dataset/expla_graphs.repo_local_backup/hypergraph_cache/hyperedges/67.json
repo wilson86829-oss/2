@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "marijuana",
+      "damage to lungs",
+      "lung cancer",
+      "pain"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "causes",
+        "dst": 7
+      }
+    ],
+    "text": "marijuana --[has subevent]--> damage to lungs --[causes]--> lung cancer --[causes]--> pain",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "node_attrs": [
+      "damage to lungs",
+      "lung cancer",
+      "pain",
+      "marijuana legally permissible"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "causes",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "not desires",
+        "dst": 8
+      }
+    ],
+    "text": "damage to lungs --[causes]--> lung cancer --[causes]--> pain --[not desires]--> marijuana legally permissible",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "allowing smoke into",
+      "illness",
+      "un regulated treatment",
+      "marijuana"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "allowing smoke into --[causes]--> illness --[not desires]--> un regulated treatment --[has context]--> marijuana",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "illness",
+      "un regulated treatment",
+      "marijuana",
+      "damage to lungs"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      }
+    ],
+    "text": "illness --[not desires]--> un regulated treatment --[has context]--> marijuana --[has subevent]--> damage to lungs",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "un regulated treatment",
+      "marijuana",
+      "damage to lungs",
+      "lung cancer"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      }
+    ],
+    "text": "un regulated treatment --[has context]--> marijuana --[has subevent]--> damage to lungs --[causes]--> lung cancer",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

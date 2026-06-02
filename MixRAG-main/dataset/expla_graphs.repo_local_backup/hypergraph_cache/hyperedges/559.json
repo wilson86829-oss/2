@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "scientologists",
+      "cult like practices",
+      "psychological harm",
+      "mind control"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      }
+    ],
+    "text": "scientologists --[has context]--> cult like practices --[causes]--> psychological harm --[part of]--> mind control",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "mind control",
+      "isolation",
+      "church of scientology",
+      "organization"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 6
+      }
+    ],
+    "text": "mind control --[created by]--> isolation --[has context]--> church of scientology --[is a]--> organization",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "psychological harm",
+      "mind control",
+      "isolation",
+      "church of scientology"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "psychological harm --[part of]--> mind control --[created by]--> isolation --[has context]--> church of scientology",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "cult like practices",
+      "psychological harm",
+      "mind control",
+      "isolation"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      }
+    ],
+    "text": "cult like practices --[causes]--> psychological harm --[part of]--> mind control --[created by]--> isolation",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

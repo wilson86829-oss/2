@@ -1,0 +1,6 @@
+{
+  "0": "school uniforms --[causes]--> extra education costs --[has context]--> families --[capable of]--> lower income",
+  "1": "families --[capable of]--> lower income --[causes]--> can't afford uniforms --[is not a]--> good option",
+  "2": "lower income --[causes]--> can't afford uniforms --[is not a]--> good option --[not desires]--> impractical",
+  "3": "extra education costs --[has context]--> families --[capable of]--> lower income --[causes]--> can't afford uniforms"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "surrogacy --[is a]--> rented womb --[has subevent]--> implanted embryo --[capable of]--> no biological link",
+  "1": "rented womb --[has subevent]--> implanted embryo --[capable of]--> no biological link --[antonym of]--> biological connection",
+  "2": "rented womb --[has subevent]--> implanted embryo --[capable of]--> no biological link --[not causes]--> one biological parent",
+  "3": "implanted embryo --[capable of]--> no biological link --[antonym of]--> biological connection --[has property]--> not important",
+  "4": "surrogacy --[is a]--> rented womb --[has subevent]--> implanted embryo --[capable of]--> donated sperm egg"
+}

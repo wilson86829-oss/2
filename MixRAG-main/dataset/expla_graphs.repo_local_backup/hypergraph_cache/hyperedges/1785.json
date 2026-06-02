@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "doctrine",
+      "what's right",
+      "need to know"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      }
+    ],
+    "text": "doctrine --[has context]--> what's right --[has context]--> need to know",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      0,
+      3
+    ],
+    "node_attrs": [
+      "doctrine",
+      "what's right",
+      "follow"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "doctrine --[has context]--> what's right --[used for]--> follow",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

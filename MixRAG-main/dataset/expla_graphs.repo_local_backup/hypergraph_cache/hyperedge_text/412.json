@@ -1,0 +1,5 @@
+{
+  "0": "intelligence tests --[has context]--> jobs --[has property]--> proctors --[used for]--> testing",
+  "1": "proctors --[used for]--> testing --[desires]--> supervision --[not desires]--> should be banned",
+  "2": "jobs --[has property]--> proctors --[used for]--> testing --[desires]--> supervision"
+}

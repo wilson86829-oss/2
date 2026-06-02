@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "iq tests",
+      "measure",
+      "ability",
+      "true intelligence"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "iq tests --[capable of]--> measure --[has context]--> ability --[synonym of]--> true intelligence",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "intelligence tests",
+      "iq tests",
+      "narrow in scope"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is not a",
+        "dst": 2
+      }
+    ],
+    "text": "intelligence tests --[synonym of]--> iq tests --[is not a]--> narrow in scope",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "intelligence tests",
+      "iq tests",
+      "measure",
+      "ability"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "intelligence tests --[synonym of]--> iq tests --[capable of]--> measure --[has context]--> ability",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

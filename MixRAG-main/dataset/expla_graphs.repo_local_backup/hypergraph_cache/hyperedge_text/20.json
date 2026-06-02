@@ -1,0 +1,6 @@
+{
+  "0": "cannabis --[used for]--> sick patients --[has context]--> expensive prescriptions --[causes]--> financial troubles",
+  "1": "financial troubles --[has context]--> cancer treatments --[desires]--> less painful --[not desires]--> illegal",
+  "2": "sick patients --[has context]--> expensive prescriptions --[causes]--> financial troubles --[has context]--> cancer treatments",
+  "3": "expensive prescriptions --[causes]--> financial troubles --[has context]--> cancer treatments --[desires]--> less painful"
+}

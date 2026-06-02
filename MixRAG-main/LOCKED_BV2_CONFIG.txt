@@ -1,0 +1,55 @@
+================================================================================
+LOCKED PRODUCTION CONFIG — Hyper-MixRAG Expert2 Repair "B_v2" (Scheme 1)
+================================================================================
+Effective: locked as the main repaired expert2 path for Hyper-MixRAG.
+Scope: ExplaGraphs tuning CLOSED; flags remain valid for any dataset (see note).
+
+--------------------------------------------------------------------------------
+EXACT CLI FLAGS (append to train.py / screening when using paper_track + repair)
+--------------------------------------------------------------------------------
+
+  --hypermixrag_preset paper_track
+  --expert2_repair_mode e2_low_align_fallback
+  --expert2_fallback_max_beta 0.38
+  --expert2_fallback_h_ref 12
+  --expert2_fallback_m_ref 12
+
+Optional disambiguation in artifact names:
+
+  --run_artifact_suffix bv2_locked
+
+Do NOT change for production B_v2 unless opening a new config revision.
+
+--------------------------------------------------------------------------------
+WHAT B_v2 CHANGES VS. "CURRENT PAPER_TRACK" (repair_mode=none, same preset)
+--------------------------------------------------------------------------------
+
+  In DifferentiableEdgeSampler, when the hyperedge branch is active (cached
+  hyperedges align to graph edges), the output blends:
+    out = (1 - beta_eff) * out_hyper + beta_eff * out_baseline
+  where out_baseline is the original differentiable edge-scorer + TopK + GNN
+  path, and beta_eff depends on alignment strength:
+    trust = min(1, hits/h_ref) * min(1, mask_sum/m_ref)
+    beta_eff = max_beta * (1 - trust)
+
+  Locked numbers: max_beta=0.38, h_ref=12, m_ref=12.
+
+--------------------------------------------------------------------------------
+VERIFIED ON EXPLAGRAPHS (deterministic seeds 0–3, bs=5, gnn_k=2, frozen 7b)
+--------------------------------------------------------------------------------
+
+  Improved vs. paper_track (none): higher mean Test Acc, lower cross-seed std.
+  Limitation: mean Test Acc still below baseline (no hyperedges) on ExplaGraphs.
+  Seed-level: e.g. seed 1 under B_v2 can trail paper_track on that seed.
+
+--------------------------------------------------------------------------------
+DATASETS WITHOUT HYPEREDGE CACHE (e.g. WebQSP / Scene Graphs as shipped)
+--------------------------------------------------------------------------------
+
+  With paper_track, samples typically have no hyperedges payload → expert2
+  stays on the baseline edge path; B_v2 flags are inert on that path.
+  Safe to pass the same CLI for a unified launcher.
+
+================================================================================
+Path to this file: MixRAG-main/LOCKED_BV2_CONFIG.txt
+================================================================================

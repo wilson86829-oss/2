@@ -1,0 +1,4 @@
+{
+  "0": "school uniforms --[has context]--> offensive --[created by]--> inappropriate clothing --[not part of]--> clothing worn",
+  "1": "offensive --[created by]--> inappropriate clothing --[not part of]--> clothing worn --[at location]--> schools"
+}

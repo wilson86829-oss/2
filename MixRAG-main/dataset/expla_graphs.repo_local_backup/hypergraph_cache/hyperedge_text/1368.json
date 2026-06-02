@@ -1,0 +1,6 @@
+{
+  "0": "assisted suicide --[is a]--> killing a person --[causes]--> negates the possibility --[has subevent]--> any future treatment",
+  "1": "negates the possibility --[has subevent]--> any future treatment --[causes]--> hopeless to recover --[is not a]--> act of mercy",
+  "2": "assisted suicide --[is a]--> killing a person --[is not a]--> act of mercy",
+  "3": "killing a person --[causes]--> negates the possibility --[has subevent]--> any future treatment --[causes]--> hopeless to recover"
+}

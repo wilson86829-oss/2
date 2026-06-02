@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "holds terrorists",
+      "community safety",
+      "good thing",
+      "shut down"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 6
+      }
+    ],
+    "text": "holds terrorists --[causes]--> community safety --[is a]--> good thing --[not desires]--> shut down",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "guantanamo",
+      "prison",
+      "holds terrorists",
+      "community safety"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      }
+    ],
+    "text": "guantanamo --[is a]--> prison --[has property]--> holds terrorists --[causes]--> community safety",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "prison",
+      "holds terrorists",
+      "community safety",
+      "safety"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "prison --[has property]--> holds terrorists --[causes]--> community safety --[part of]--> safety",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "prison",
+      "holds terrorists",
+      "community safety",
+      "good thing"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "prison --[has property]--> holds terrorists --[causes]--> community safety --[is a]--> good thing",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

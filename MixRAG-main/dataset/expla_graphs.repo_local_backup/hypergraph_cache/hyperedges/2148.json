@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "no warning",
+      "not allow mistakes",
+      "punishes children",
+      "not be implemented"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "no warning --[has property]--> not allow mistakes --[has property]--> punishes children --[desires]--> not be implemented",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "zero tolerance policy",
+      "punished first time",
+      "no warning",
+      "not allow mistakes"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      }
+    ],
+    "text": "zero tolerance policy --[has property]--> punished first time --[has context]--> no warning --[has property]--> not allow mistakes",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "punished first time",
+      "no warning",
+      "not allow mistakes",
+      "punishes children"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "punished first time --[has context]--> no warning --[has property]--> not allow mistakes --[has property]--> punishes children",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

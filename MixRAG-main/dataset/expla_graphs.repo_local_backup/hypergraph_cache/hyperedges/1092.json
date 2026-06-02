@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "sex selection",
+      "reduction",
+      "population"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      }
+    ],
+    "text": "sex selection --[capable of]--> reduction --[used for]--> population",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "sex selection",
+      "reduction",
+      "great idea",
+      "people"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "sex selection --[capable of]--> reduction --[is a]--> great idea --[used for]--> people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

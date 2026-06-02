@@ -1,0 +1,6 @@
+{
+  "0": "war --[created by]--> economic factors --[part of]--> political upheaval --[not created by]--> social factors",
+  "1": "economic factors --[part of]--> political upheaval --[not created by]--> social factors --[has context]--> abolishing marriage",
+  "2": "social factors --[has context]--> abolishing marriage --[part of]--> reconsider common norm --[not causes]--> chance of war",
+  "3": "political upheaval --[not created by]--> social factors --[has context]--> abolishing marriage --[part of]--> reconsider common norm"
+}

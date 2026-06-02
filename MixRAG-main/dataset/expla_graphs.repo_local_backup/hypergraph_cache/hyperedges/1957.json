@@ -1,0 +1,92 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "naturopathy",
+      "alternative medicine",
+      "right"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "naturopathy --[is a]--> alternative medicine --[is a]--> right",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "naturopathy",
+      "alternative medicine",
+      "harm anyone"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not capable of",
+        "dst": 4
+      }
+    ],
+    "text": "naturopathy --[is a]--> alternative medicine --[not capable of]--> harm anyone",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "naturopathy",
+      "alternative medicine",
+      "be banned"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "naturopathy --[is a]--> alternative medicine --[not desires]--> be banned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

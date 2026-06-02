@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "natural things",
+      "aren't always good",
+      "should be regulated",
+      "good idea"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 4
+      }
+    ],
+    "text": "natural things --[has property]--> aren't always good --[has context]--> should be regulated --[is a]--> good idea",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "naturopathic methods",
+      "natural things",
+      "aren't always good",
+      "should be regulated"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "made of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "naturopathic methods --[made of]--> natural things --[has property]--> aren't always good --[has context]--> should be regulated",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

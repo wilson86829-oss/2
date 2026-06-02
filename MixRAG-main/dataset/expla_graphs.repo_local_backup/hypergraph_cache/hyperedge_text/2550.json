@@ -1,0 +1,7 @@
+{
+  "0": "anywhere --[made of]--> urbanization --[capable of]--> combats crimes --[not causes]--> increases crime rates",
+  "1": "anywhere --[made of]--> urbanization --[capable of]--> plants trees --[not causes]--> pollution",
+  "2": "criminals --[at location]--> anywhere --[made of]--> urbanization --[capable of]--> combats crimes",
+  "3": "criminals --[at location]--> anywhere --[made of]--> urbanization --[capable of]--> plants trees",
+  "4": "criminals --[at location]--> anywhere --[made of]--> rural areas"
+}

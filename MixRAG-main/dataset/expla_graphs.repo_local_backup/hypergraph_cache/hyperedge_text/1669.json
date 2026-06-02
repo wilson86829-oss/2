@@ -1,0 +1,6 @@
+{
+  "0": "intelligence tests --[not capable of]--> people an idea --[has context]--> skills --[synonym of]--> abilities",
+  "1": "intelligence tests --[is a]--> demeaning to people --[causes]--> people feel bad --[has context]--> abilities",
+  "2": "iq tests --[synonym of]--> intelligence tests --[is a]--> demeaning to people --[causes]--> people feel bad",
+  "3": "iq tests --[synonym of]--> intelligence tests --[not capable of]--> people an idea --[has context]--> skills"
+}

@@ -1,0 +1,4 @@
+{
+  "0": "alternative medicines --[has property]--> not regulated --[has property]--> not studied --[capable of]--> side effects",
+  "1": "not regulated --[has property]--> not studied --[capable of]--> side effects --[capable of]--> harmful"
+}

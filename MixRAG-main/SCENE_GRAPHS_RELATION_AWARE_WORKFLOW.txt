@@ -1,0 +1,89 @@
+Scene Graphs — relation-aware expert2: REQUIRED hard-case gate workflow
+=========================================================================
+
+Scope
+-----
+This is the standard front gate for ANY future change to relation-aware hyperedge
+matching or other expert2-only relation logic on scene_graphs. It does not replace
+ExplaGraphs or other datasets’ procedures.
+
+Do NOT promote a change to broader scene_graphs proxy or training until this gate
+passes (unless the change is unrelated to relation-aware expert2).
+
+Locked assets (do not rename casually; version explicitly if you fork)
+------------------------------------------------------------------------
+1) Fixed hard-case dev subset (64 indices, ranked by parallel-edge ambiguity):
+   /root/autodl-tmp/MixRAG-experiment-runs/scene_graphs_hard_case_dev_ids_64.txt
+
+2) Hard-case regression script (no training; forward-only aggregation):
+   MixRAG-main/scripts/scene_graphs_hard_case_regression.py
+
+3) Extended gate rationale / history:
+   /root/autodl-tmp/MixRAG-experiment-runs/SCENE_GRAPHS_RELATION_AWARE_GATE.txt
+
+Required command (baseline protocol)
+------------------------------------
+From repo root MixRAG-main, with CUDA alloc config as you use elsewhere.
+
+Scene_graphs hard-case gate preference (explicit; NOT a global default in config.py):
+  pass --expert2_fallback_d_ref 16 when running the regression for this gate.
+  See SCENE_GRAPHS_RELATION_AWARE_STATUS.txt (frozen sweep showed tiny gain vs 8).
+
+  export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+  python scripts/scene_graphs_hard_case_regression.py \
+    --id_file /root/autodl-tmp/MixRAG-experiment-runs/scene_graphs_hard_case_dev_ids_64.txt \
+    --batch_size 8 \
+    --seed 0 \
+    --expert2_fallback_d_ref 16 \
+    --modes topology,relation_aware \
+    --output_json <your_run>.json
+
+Default script settings: paper_track + B_v2 (e2_low_align_fallback + locked betas).
+Copy-paste template: SCENE_GRAPHS_HARD_CASE_GATE_COMMAND.txt
+
+Metrics to record (from JSON: report["modes"][mode])
+----------------------------------------------------
+For EACH mode (topology and relation_aware), capture:
+
+  - hyperedge_alignment_hits_sum
+  - edge_mask_sum_sum
+  - hyperedge_relation_disambiguations_sum
+  - hyperedge_relation_attr_uses_sum
+  - loss_mean
+
+(Optional diagnostic: expert2_out_norm_sum, per_batch_hooks.)
+
+Promotion rule
+--------------
+Let “baseline” = your previous accepted commit/settings on the SAME id file.
+
+A new relation-aware / expert2 matching change may proceed to broader scene_graphs
+proxy or training ONLY IF, on the locked 64-id file with the same batch_size and seed:
+
+  1) hyperedge_alignment_hits_sum  is >= baseline (prefer strictly better when the
+     change is meant to improve matching).
+  2) edge_mask_sum_sum              is >= baseline and consistent with (1).
+  3) hyperedge_relation_disambiguations_sum (relation_aware mode) is > 0 on this
+     subset if the change is supposed to use edge_attr for disambiguation; and
+     should not collapse vs baseline unless intentionally redesigning semantics.
+  4) hyperedge_relation_attr_uses_sum (relation_aware) should not collapse to zero
+     if (3) is required.
+  5) loss_mean must not regress vs baseline by more than +0.02 unless (1)–(4)
+     show a clear intended alignment improvement and the regression is understood.
+
+If ANY required metric regresses without justification, STOP: do not run larger
+proxies or train.py for this hypothesis; fix the change and re-run this script.
+
+Evidence snapshot (why this subset exists)
+------------------------------------------
+On this 64-id dev set, verified once: relation_aware vs topology moved
+hits_sum 24→62, mask_sum 24→62, disambiguations 0→38, relation_attr_uses 0→472;
+loss_mean changed only slightly. Random short proxy is insensitive (~5% train
+samples carry parallel-edge ambiguity).
+
+Related tooling
+---------------
+- Rebuild dev subset from full hard-case list:
+    scripts/build_scene_graphs_hard_case_dev_subset.py
+- Full train hard-case index list (3043 ids):
+    MixRAG-experiment-runs/scene_graphs_hard_case_train_ids_full.txt

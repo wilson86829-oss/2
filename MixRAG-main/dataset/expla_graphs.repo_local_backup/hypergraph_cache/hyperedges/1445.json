@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "celibacy",
+      "no sex",
+      "action",
+      "expression of belief"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      }
+    ],
+    "text": "celibacy --[synonym of]--> no sex --[has property]--> action --[created by]--> expression of belief",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "celibacy",
+      "no sex",
+      "devotion to god",
+      "religious"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      }
+    ],
+    "text": "celibacy --[synonym of]--> no sex --[part of]--> devotion to god --[part of]--> religious",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      4,
+      5,
+      3
+    ],
+    "node_attrs": [
+      "no sex",
+      "action",
+      "expression of belief",
+      "religious"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "part of",
+        "dst": 3
+      }
+    ],
+    "text": "no sex --[has property]--> action --[created by]--> expression of belief --[part of]--> religious",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "node_attrs": [
+      "no sex",
+      "devotion to god",
+      "religious",
+      "respected"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 6
+      }
+    ],
+    "text": "no sex --[part of]--> devotion to god --[part of]--> religious --[receives action]--> respected",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      5,
+      3,
+      6
+    ],
+    "node_attrs": [
+      "action",
+      "expression of belief",
+      "religious",
+      "respected"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 6
+      }
+    ],
+    "text": "action --[created by]--> expression of belief --[part of]--> religious --[receives action]--> respected",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

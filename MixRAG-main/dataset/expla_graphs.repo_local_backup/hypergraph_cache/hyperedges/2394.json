@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "entrapment",
+      "deception",
+      "commit a crime",
+      "harms others"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      }
+    ],
+    "text": "entrapment --[has property]--> deception --[used for]--> commit a crime --[has property]--> harms others",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "deception",
+      "commit a crime",
+      "harms others",
+      "arbitrary"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 4
+      }
+    ],
+    "text": "deception --[used for]--> commit a crime --[has property]--> harms others --[is not a]--> arbitrary",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "harms others",
+      "arbitrary",
+      "already in use",
+      "banning entrapment"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "receives action",
+        "dst": 6
+      }
+    ],
+    "text": "harms others --[is not a]--> arbitrary --[created by]--> already in use --[receives action]--> banning entrapment",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "commit a crime",
+      "harms others",
+      "arbitrary",
+      "already in use"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      }
+    ],
+    "text": "commit a crime --[has property]--> harms others --[is not a]--> arbitrary --[created by]--> already in use",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

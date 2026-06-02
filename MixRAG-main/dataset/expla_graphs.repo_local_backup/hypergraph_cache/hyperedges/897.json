@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "protest loudly",
+      "few people",
+      "get their way",
+      "louder than others"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not created by",
+        "dst": 3
+      }
+    ],
+    "text": "protest loudly --[created by]--> few people --[not receives action]--> get their way --[not created by]--> louder than others",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

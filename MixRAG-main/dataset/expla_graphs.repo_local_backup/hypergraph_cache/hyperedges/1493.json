@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "dangerous people",
+      "escape",
+      "evade capture",
+      "not applicable"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "dangerous people --[capable of]--> escape --[synonym of]--> evade capture --[has context]--> not applicable",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "enemy",
+      "dangerous people",
+      "escape",
+      "caught"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "antonym of",
+        "dst": 3
+      }
+    ],
+    "text": "enemy --[synonym of]--> dangerous people --[capable of]--> escape --[antonym of]--> caught",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "enemy",
+      "dangerous people",
+      "escape",
+      "evade capture"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "enemy --[synonym of]--> dangerous people --[capable of]--> escape --[synonym of]--> evade capture",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

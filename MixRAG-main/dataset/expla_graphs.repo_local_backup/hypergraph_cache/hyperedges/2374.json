@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "marriage",
+      "sacred institutions",
+      "cultures",
+      "religions"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      }
+    ],
+    "text": "marriage --[part of]--> sacred institutions --[part of]--> cultures --[made of]--> religions",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "sacred institutions",
+      "cultures",
+      "religions",
+      "god"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "sacred institutions --[part of]--> cultures --[made of]--> religions --[used for]--> god",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "cultures",
+      "religions",
+      "god",
+      "abandoned"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "cultures --[made of]--> religions --[used for]--> god --[not desires]--> abandoned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "targeting killing",
+      "kill people",
+      "innocent",
+      "not the target"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "targeting killing --[capable of]--> kill people --[has context]--> innocent --[has context]--> not the target",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "innocent",
+      "not the target",
+      "collateral damage",
+      "world less dangerous"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not capable of",
+        "dst": 5
+      }
+    ],
+    "text": "innocent --[has context]--> not the target --[synonym of]--> collateral damage --[not capable of]--> world less dangerous",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "innocent",
+      "not the target",
+      "collateral damage",
+      "continue"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 6
+      }
+    ],
+    "text": "innocent --[has context]--> not the target --[synonym of]--> collateral damage --[not desires]--> continue",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "kill people",
+      "innocent",
+      "not the target",
+      "collateral damage"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "kill people --[has context]--> innocent --[has context]--> not the target --[synonym of]--> collateral damage",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

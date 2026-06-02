@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "social media",
+      "negative",
+      "real change"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not capable of",
+        "dst": 4
+      }
+    ],
+    "text": "social media --[is a]--> negative --[not capable of]--> real change",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

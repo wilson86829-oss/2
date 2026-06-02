@@ -1,0 +1,7 @@
+{
+  "0": "research --[used for]--> stem cell research --[created by]--> fetuses --[part of]--> babies",
+  "1": "stem cell research --[created by]--> fetuses --[part of]--> babies --[receives action]--> abortion",
+  "2": "subsidize --[used for]--> research --[used for]--> stem cell research --[created by]--> fetuses",
+  "3": "fetuses --[part of]--> babies --[receives action]--> abortion --[synonym of]--> kill",
+  "4": "babies --[receives action]--> abortion --[synonym of]--> kill --[has context]--> unethical"
+}

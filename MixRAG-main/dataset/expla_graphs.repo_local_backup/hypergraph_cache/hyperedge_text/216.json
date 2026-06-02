@@ -1,0 +1,6 @@
+{
+  "0": "women --[has property]--> less physical strength --[part of]--> less demanding jobs --[receives action]--> should be allowed",
+  "1": "women --[has property]--> less physical strength --[not used for]--> combat --[desires]--> men",
+  "2": "less physical strength --[not used for]--> combat --[desires]--> men --[not has subevent]--> free of combat",
+  "3": "less physical strength --[part of]--> less demanding jobs --[receives action]--> should be allowed --[has context]--> free of combat"
+}

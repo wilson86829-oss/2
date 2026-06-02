@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "people learn",
+      "like to dress",
+      "freedom to choose"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 3
+      }
+    ],
+    "text": "people learn --[not created by]--> like to dress --[part of]--> freedom to choose",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

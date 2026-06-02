@@ -1,0 +1,5 @@
+{
+  "0": "marriage --[is a]--> traditional --[part of]--> culture --[is a]--> good thing",
+  "1": "traditional --[part of]--> culture --[is a]--> good thing --[is a]--> needed",
+  "2": "society --[desires]--> culture --[is a]--> good thing --[is a]--> needed"
+}

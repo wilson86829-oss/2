@@ -1,0 +1,6 @@
+{
+  "0": "religion --[desires]--> worship --[at location]--> church",
+  "1": "religion --[desires]--> worship --[has context]--> prayer",
+  "2": "practice --[synonym of]--> worship --[at location]--> church",
+  "3": "practice --[synonym of]--> worship --[has context]--> prayer"
+}

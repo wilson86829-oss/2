@@ -1,0 +1,5 @@
+{
+  "0": "countries --[capable of]--> hosting olympic --[causes]--> tourists --[capable of]--> spending money",
+  "1": "tourists --[capable of]--> spending money --[used for]--> resources --[created by]--> money",
+  "2": "hosting olympic --[causes]--> tourists --[capable of]--> spending money --[used for]--> resources"
+}

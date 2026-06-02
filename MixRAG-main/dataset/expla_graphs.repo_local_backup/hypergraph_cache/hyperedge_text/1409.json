@@ -1,0 +1,7 @@
+{
+  "0": "whaling --[is a]--> killing whales --[causes]--> reduction of --[has context]--> whale population",
+  "1": "whale population --[capable of]--> disturbs --[has context]--> natural economical balance --[at location]--> the oceans",
+  "2": "reduction of --[has context]--> whale population --[capable of]--> disturbs --[has context]--> natural economical balance",
+  "3": "disturbs --[has context]--> natural economical balance --[at location]--> the oceans --[desires]--> banned",
+  "4": "killing whales --[causes]--> reduction of --[has context]--> whale population --[capable of]--> disturbs"
+}

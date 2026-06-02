@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "used wisely",
+      "crashes",
+      "avoided",
+      "market prospers"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      }
+    ],
+    "text": "used wisely --[not causes]--> crashes --[desires]--> avoided --[causes]--> market prospers",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "avoided",
+      "market prospers",
+      "banned",
+      "all trading"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not part of",
+        "dst": 7
+      }
+    ],
+    "text": "avoided --[causes]--> market prospers --[not desires]--> banned --[not part of]--> all trading",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "financial automation",
+      "algorithmic trading",
+      "used wisely",
+      "crashes"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not causes",
+        "dst": 3
+      }
+    ],
+    "text": "financial automation --[has context]--> algorithmic trading --[capable of]--> used wisely --[not causes]--> crashes",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "algorithmic trading",
+      "used wisely",
+      "crashes",
+      "avoided"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "algorithmic trading --[capable of]--> used wisely --[not causes]--> crashes --[desires]--> avoided",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "crashes",
+      "avoided",
+      "market prospers",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 6
+      }
+    ],
+    "text": "crashes --[desires]--> avoided --[causes]--> market prospers --[not desires]--> banned",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

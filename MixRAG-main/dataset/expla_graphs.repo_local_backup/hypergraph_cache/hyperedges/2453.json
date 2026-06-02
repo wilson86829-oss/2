@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "atheism",
+      "churches",
+      "brainwashing",
+      "think more critically"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      }
+    ],
+    "text": "atheism --[not created by]--> churches --[capable of]--> brainwashing --[not capable of]--> think more critically",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "brainwashing",
+      "think more critically",
+      "atheists",
+      "default religion"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "brainwashing --[not capable of]--> think more critically --[part of]--> atheists --[desires]--> default religion",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "think more critically",
+      "atheists",
+      "default religion",
+      "thinking for yourself"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 6
+      }
+    ],
+    "text": "think more critically --[part of]--> atheists --[desires]--> default religion --[capable of]--> thinking for yourself",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "churches",
+      "brainwashing",
+      "think more critically",
+      "atheists"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "churches --[capable of]--> brainwashing --[not capable of]--> think more critically --[part of]--> atheists",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

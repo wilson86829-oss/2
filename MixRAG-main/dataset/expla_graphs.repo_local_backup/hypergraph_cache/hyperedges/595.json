@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "represent themselves",
+      "public defender",
+      "required",
+      "mandatory"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "represent themselves --[antonym of]--> public defender --[is not a]--> required --[synonym of]--> mandatory",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "some people",
+      "represent themselves",
+      "public defender",
+      "required"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 4
+      }
+    ],
+    "text": "some people --[capable of]--> represent themselves --[antonym of]--> public defender --[is not a]--> required",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "some people",
+      "represent themselves",
+      "right"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "some people --[capable of]--> represent themselves --[is a]--> right",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

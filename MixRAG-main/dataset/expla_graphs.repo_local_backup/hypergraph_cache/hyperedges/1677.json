@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "factory farming",
+      "commercial farming",
+      "benefits food production"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      }
+    ],
+    "text": "factory farming --[synonym of]--> commercial farming --[not capable of]--> benefits food production",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

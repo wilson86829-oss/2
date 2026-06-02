@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "multi-party system",
+      "many opinions",
+      "not represent majority",
+      "more representative"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is not a",
+        "dst": 3
+      }
+    ],
+    "text": "multi-party system --[capable of]--> many opinions --[capable of]--> not represent majority --[is not a]--> more representative",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "populace",
+      "votes in government",
+      "multi-party system",
+      "many opinions"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "populace --[has property]--> votes in government --[capable of]--> multi-party system --[capable of]--> many opinions",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "votes in government",
+      "multi-party system",
+      "many opinions",
+      "not represent majority"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "votes in government --[capable of]--> multi-party system --[capable of]--> many opinions --[capable of]--> not represent majority",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

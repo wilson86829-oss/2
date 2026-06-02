@@ -1,0 +1,4 @@
+{
+  "0": "politics --[made of]--> political party --[has property]--> personal --[receives action]--> allowed to support",
+  "1": "political party --[has property]--> personal --[receives action]--> allowed to support --[used for]--> anyone"
+}

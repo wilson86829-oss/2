@@ -1,0 +1,6 @@
+{
+  "0": "church of scientology --[has property]--> cult --[has property]--> members --[desires]--> therapy",
+  "1": "scientologists --[is a]--> members --[desires]--> therapy",
+  "2": "church of scientology --[has property]--> cult --[capable of]--> enslave",
+  "3": "church of scientology --[has property]--> cult --[causes]--> control"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "judicial activism",
+      "banned",
+      "not be allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      }
+    ],
+    "text": "judicial activism --[receives action]--> banned --[synonym of]--> not be allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

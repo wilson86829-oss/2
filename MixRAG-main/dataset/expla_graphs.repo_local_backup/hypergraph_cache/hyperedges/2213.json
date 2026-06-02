@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "money",
+      "choose their lawyer",
+      "best lawyers"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      }
+    ],
+    "text": "money --[used for]--> choose their lawyer --[used for]--> best lawyers",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

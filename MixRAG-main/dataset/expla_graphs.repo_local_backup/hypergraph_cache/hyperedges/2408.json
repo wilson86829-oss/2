@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "natural habitats",
+      "plentiful enough",
+      "urbanization",
+      "not destroy many"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "natural habitats --[has property]--> plentiful enough --[causes]--> urbanization --[capable of]--> not destroy many",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "plentiful enough",
+      "urbanization",
+      "not destroy many",
+      "bad"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 4
+      }
+    ],
+    "text": "plentiful enough --[causes]--> urbanization --[capable of]--> not destroy many --[antonym of]--> bad",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

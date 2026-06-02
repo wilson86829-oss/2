@@ -1,0 +1,7 @@
+{
+  "0": "free speech --[is a]--> law --[synonym of]--> right --[capable of]--> protect people",
+  "1": "protect people --[has context]--> hate speech --[has context]--> damaging --[not desires]--> covered",
+  "2": "law --[synonym of]--> right --[capable of]--> protect people --[has context]--> hate speech",
+  "3": "law --[synonym of]--> right --[capable of]--> protect people --[has context]--> from harm",
+  "4": "right --[capable of]--> protect people --[has context]--> hate speech --[has context]--> damaging"
+}

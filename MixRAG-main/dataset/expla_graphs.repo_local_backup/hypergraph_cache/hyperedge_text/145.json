@@ -1,0 +1,7 @@
+{
+  "0": "tourism --[causes]--> influx of people --[causes]--> biggest challenge --[has context]--> benefit economically",
+  "1": "biggest challenge --[has context]--> benefit economically --[not has property]--> lasting beyond games --[has context]--> countries and cities",
+  "2": "olympic games --[has subevent]--> tourism --[causes]--> influx of people --[causes]--> biggest challenge",
+  "3": "benefit economically --[not has property]--> lasting beyond games --[has context]--> countries and cities --[has context]--> olympics' costly planning",
+  "4": "influx of people --[causes]--> biggest challenge --[has context]--> benefit economically --[not has property]--> lasting beyond games"
+}

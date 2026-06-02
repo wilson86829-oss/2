@@ -1,0 +1,6 @@
+{
+  "0": "blockade --[at location]--> gaza strip --[causes]--> block goods entry --[capable of]--> helps israel",
+  "1": "gaza strip --[causes]--> block goods entry --[capable of]--> helps israel --[receives action]--> control the region",
+  "2": "helps israel --[receives action]--> control the region --[capable of]--> fight terrorism --[not desires]--> end",
+  "3": "block goods entry --[capable of]--> helps israel --[receives action]--> control the region --[capable of]--> fight terrorism"
+}

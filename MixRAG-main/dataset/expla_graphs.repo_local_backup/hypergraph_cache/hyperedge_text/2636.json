@@ -1,0 +1,6 @@
+{
+  "0": "married --[has subevent]--> commitment --[is a]--> good thing --[desires]--> continue",
+  "1": "married --[has subevent]--> love --[is a]--> good thing --[desires]--> continue",
+  "2": "young people --[desires]--> married --[has subevent]--> commitment --[is a]--> good thing",
+  "3": "young people --[desires]--> married --[has subevent]--> love --[is a]--> good thing"
+}

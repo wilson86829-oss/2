@@ -1,0 +1,5 @@
+{
+  "0": "commodify animals --[causes]--> ignore consequences --[causes]--> animals are tortured --[part of]--> harm to animals",
+  "1": "factory farming --[used for]--> maximizing profits --[causes]--> commodify animals --[causes]--> ignore consequences",
+  "2": "maximizing profits --[causes]--> commodify animals --[causes]--> ignore consequences --[causes]--> animals are tortured"
+}

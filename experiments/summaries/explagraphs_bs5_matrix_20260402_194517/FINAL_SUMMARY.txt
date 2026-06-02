@@ -1,0 +1,24 @@
+Matrix explagraphs_bs5_matrix_20260402_194517 — ExplaGraphs, graph_llm, 7b frozen, batch_size=5, gnn_k=2, num_epochs=10, patience=2.
+
+Semantics in this repo snapshot:
+- A baseline: hypermixrag_preset=baseline (default) — hyperedges NOT passed into MOE expert2; full 3-expert MOE + gate.
+- B paper_track: --hypermixrag_preset paper_track — pass dataset hyperedge cache into expert2 (deterministic mask path when alignment matches).
+- C expert2-only: paper_track + --moe_expert_only 2 — forward only expert2 (+ shared output_proj); gate/expert1/expert3 unused in forward (those submodule params receive no grad from GNN path).
+
+Engineering notes (not archive_snapshot):
+- Single-GPU training required graph_llm max_memory built from visible CUDA devices + args.max_memory (fix invalid ordinal on 4-GPU hardcode).
+- Frozen 7B + bs5 required LLM gradient checkpointing + use_cache=False to avoid OOM on ~24GB.
+- Checkpoints/CSV names include _hypermixrag_*_moeonly*_gnnk* so A/B/C do not overwrite in one output_dir.
+- Last job (C seed 3) first failed saving checkpoint when /root/autodl-tmp was full; freed space, removed corrupt partial .pth, re-ran only that job (see run_matrix_resume.log).
+
+checkpoint_latest: train/ckpt only write *_checkpoint_best.pth (and numeric epoch in code path only for is_best=False — not used here). No *_checkpoint_latest produced.
+
+Per-seed Test Acc (eval metric printed by train.py):
+A baseline       s0 0.805054  s1 0.772564  s2 0.723827  s3 0.848375
+B paper_track    s0 0.907942  s1 0.875451  s2 0.877256  s3 0.705776
+C expert2_only   s0 0.754513  s1 0.889892  s2 0.723827  s3 0.689531
+
+Group mean ± sample std (n=4):
+A 0.787455 ± 0.052572
+B 0.841606 ± 0.091773
+C 0.764440 ± 0.087745

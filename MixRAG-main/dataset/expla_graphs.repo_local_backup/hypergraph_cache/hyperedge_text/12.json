@@ -1,0 +1,6 @@
+{
+  "0": "women and men --[has context]--> biological sex --[has context]--> different --[not has subevent]--> combat",
+  "1": "different --[not has subevent]--> combat --[desires]--> physical strength --[not has context]--> women",
+  "2": "combat --[desires]--> physical strength --[not has context]--> women --[receives action]--> protect from violence",
+  "3": "biological sex --[has context]--> different --[not has subevent]--> combat --[desires]--> physical strength"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "soldier --[desires]--> same opportunities --[at location]--> military --[not made of]--> a soldier",
+  "1": "same opportunities --[at location]--> military --[not made of]--> a soldier --[antonym of]--> many soldiers",
+  "2": "a soldier --[antonym of]--> many soldiers --[desires]--> diverse applicants --[capable of]--> combat",
+  "3": "women and men --[used for]--> soldier --[desires]--> same opportunities --[at location]--> military",
+  "4": "military --[not made of]--> a soldier --[antonym of]--> many soldiers --[desires]--> diverse applicants"
+}

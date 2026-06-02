@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "marijuana",
+      "commonly used",
+      "safer"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "marijuana --[has property]--> commonly used --[has context]--> safer",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "cannabis",
+      "better than alcohol",
+      "safer"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      }
+    ],
+    "text": "cannabis --[capable of]--> better than alcohol --[has property]--> safer",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

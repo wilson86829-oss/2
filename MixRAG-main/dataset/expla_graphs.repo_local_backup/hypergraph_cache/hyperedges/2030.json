@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "minors",
+      "underestimated",
+      "decision making abilities"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      }
+    ],
+    "text": "minors --[receives action]--> underestimated --[used for]--> decision making abilities",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

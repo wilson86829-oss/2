@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "right",
+      "bear arms",
+      "second amendment"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      }
+    ],
+    "text": "right --[has context]--> bear arms --[is a]--> second amendment",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      0,
+      3
+    ],
+    "node_attrs": [
+      "right",
+      "bear arms",
+      "protected"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 3
+      }
+    ],
+    "text": "right --[has context]--> bear arms --[not capable of]--> protected",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

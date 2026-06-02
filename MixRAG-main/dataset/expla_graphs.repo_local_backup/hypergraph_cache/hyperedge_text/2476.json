@@ -1,0 +1,4 @@
+{
+  "0": "cosmetic surgery --[part of]--> surgery --[has property]--> medical risks --[capable of]--> defects",
+  "1": "surgery --[has property]--> medical risks --[capable of]--> defects --[capable of]--> dangerous"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "private militaries --[has property]--> operates in obscurity --[not part of]--> theater of war --[has property]--> burden",
+  "1": "national militaries --[not made of]--> mercenaries --[has context]--> private militaries --[has property]--> operates in obscurity",
+  "2": "mercenaries --[has context]--> private militaries --[has property]--> operates in obscurity --[not part of]--> theater of war",
+  "3": "operates in obscurity --[not part of]--> theater of war --[has property]--> burden --[desires]--> working alone",
+  "4": "theater of war --[has property]--> burden --[desires]--> working alone --[not desires]--> independent contractors involvement"
+}

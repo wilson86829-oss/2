@@ -1,0 +1,6 @@
+{
+  "0": "the military --[made of]--> women --[desires]--> equal opportunity --[desires]--> against gender discrimination",
+  "1": "women --[desires]--> equal opportunity --[desires]--> against gender discrimination --[has subevent]--> women in combat",
+  "2": "gender --[has context]--> combat roles --[part of]--> the military --[made of]--> women",
+  "3": "combat roles --[part of]--> the military --[made of]--> women --[desires]--> equal opportunity"
+}

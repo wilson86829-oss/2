@@ -1,0 +1,7 @@
+{
+  "0": "minor legal infractions --[not desires]--> severe punishments --[not used for]--> multiple minor offenses --[has context]--> three minor offenses",
+  "1": "severe punishments --[not used for]--> multiple minor offenses --[has context]--> three minor offenses --[has context]--> three strike rule",
+  "2": "severe punishments --[not used for]--> multiple minor offenses --[has context]--> three minor offenses --[has property]--> still minor",
+  "3": "multiple minor offenses --[has context]--> three minor offenses --[has context]--> three strike rule --[not has context]--> adverse environmental causes",
+  "4": "multiple minor offenses --[has context]--> three minor offenses --[has property]--> still minor --[used for]--> adverse environmental causes"
+}

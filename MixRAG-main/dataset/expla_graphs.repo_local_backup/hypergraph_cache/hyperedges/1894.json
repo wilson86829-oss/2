@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "country",
+      "nation",
+      "freedom of expression"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 2
+      }
+    ],
+    "text": "country --[synonym of]--> nation --[has property]--> freedom of expression",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "country",
+      "nation",
+      "freedom of speech"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "country --[synonym of]--> nation --[has property]--> freedom of speech",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

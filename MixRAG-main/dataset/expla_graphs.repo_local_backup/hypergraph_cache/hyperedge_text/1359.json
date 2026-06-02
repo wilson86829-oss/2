@@ -1,0 +1,5 @@
+{
+  "0": "assisted suicide --[receives action]--> help to die --[created by]--> kill patient --[is a]--> cruel",
+  "1": "assisted suicide --[receives action]--> help to die --[receives action]--> doctor",
+  "2": "help to die --[created by]--> kill patient --[is a]--> cruel --[antonym of]--> compassionate"
+}

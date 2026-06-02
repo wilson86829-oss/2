@@ -1,0 +1,6 @@
+{
+  "0": "parental homes --[capable of]--> abusive --[causes]--> lack of stability",
+  "1": "parental homes --[capable of]--> abusive --[has context]--> bad for children",
+  "2": "foster care --[is not a]--> abusive --[causes]--> lack of stability",
+  "3": "foster care --[is not a]--> abusive --[has context]--> bad for children"
+}

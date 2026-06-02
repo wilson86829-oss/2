@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "node_attrs": [
+      "assisted suicide",
+      "murder",
+      "immoral",
+      "wrong"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 1
+      }
+    ],
+    "text": "assisted suicide --[has context]--> murder --[is a]--> immoral --[part of]--> wrong",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

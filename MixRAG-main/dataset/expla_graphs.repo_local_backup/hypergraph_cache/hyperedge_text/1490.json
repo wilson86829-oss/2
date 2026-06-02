@@ -1,0 +1,6 @@
+{
+  "0": "cannabis --[has property]--> anti nausea drug --[used for]--> people feel better --[synonym of]--> people shouldn't suffer",
+  "1": "people --[desires]--> cannabis --[has property]--> anti nausea drug --[used for]--> people feel better",
+  "2": "people feel better --[synonym of]--> people shouldn't suffer --[part of]--> help people --[desires]--> legal",
+  "3": "anti nausea drug --[used for]--> people feel better --[synonym of]--> people shouldn't suffer --[part of]--> help people"
+}

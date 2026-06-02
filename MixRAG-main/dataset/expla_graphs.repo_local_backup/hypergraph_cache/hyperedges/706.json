@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "school uniforms",
+      "offensive",
+      "inappropriate clothing",
+      "clothing worn"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      }
+    ],
+    "text": "school uniforms --[has context]--> offensive --[created by]--> inappropriate clothing --[not part of]--> clothing worn",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "offensive",
+      "inappropriate clothing",
+      "clothing worn",
+      "schools"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "at location",
+        "dst": 4
+      }
+    ],
+    "text": "offensive --[created by]--> inappropriate clothing --[not part of]--> clothing worn --[at location]--> schools",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

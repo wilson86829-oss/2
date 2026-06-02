@@ -1,0 +1,7 @@
+{
+  "0": "use of --[has context]--> recreational weeds --[causes]--> addiction --[capable of]--> use before driving",
+  "1": "use before driving --[causes]--> accidents --[causes]--> increase dui deaths --[causes]--> mortality rate",
+  "2": "recreational weeds --[causes]--> addiction --[capable of]--> use before driving --[causes]--> accidents",
+  "3": "addiction --[capable of]--> use before driving --[causes]--> accidents --[causes]--> increase dui deaths",
+  "4": "accidents --[causes]--> increase dui deaths --[causes]--> mortality rate --[receives action]--> increase"
+}

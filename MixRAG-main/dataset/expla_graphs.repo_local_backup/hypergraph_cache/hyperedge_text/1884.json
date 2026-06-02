@@ -1,0 +1,6 @@
+{
+  "0": "organ donors --[part of]--> open organ market --[capable of]--> cost go up --[causes]--> harder to afford",
+  "1": "open organ market --[capable of]--> cost go up --[causes]--> harder to afford --[has context]--> the poor",
+  "2": "cost go up --[causes]--> harder to afford --[has context]--> the poor --[is not a]--> protected",
+  "3": "cost go up --[causes]--> harder to afford --[has context]--> the poor --[not receives action]--> organs"
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "kept in lockdown",
+      "american laws apply",
+      "terrorism",
+      "u.s. soil"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "kept in lockdown --[not desires]--> american laws apply --[not part of]--> terrorism --[has context]--> u.s. soil",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "american laws apply",
+      "terrorism",
+      "u.s. soil",
+      "guantanamo bay"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not at location",
+        "dst": 5
+      }
+    ],
+    "text": "american laws apply --[not part of]--> terrorism --[has context]--> u.s. soil --[not at location]--> guantanamo bay",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "u.s. soil",
+      "guantanamo bay",
+      "security breach",
+      "prisoners transferred"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "not at location",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 7
+      }
+    ],
+    "text": "u.s. soil --[not at location]--> guantanamo bay --[not desires]--> security breach --[created by]--> prisoners transferred",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "prisoners",
+      "kept in lockdown",
+      "american laws apply",
+      "terrorism"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      }
+    ],
+    "text": "prisoners --[has property]--> kept in lockdown --[not desires]--> american laws apply --[not part of]--> terrorism",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "terrorism",
+      "u.s. soil",
+      "guantanamo bay",
+      "security breach"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not at location",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 6
+      }
+    ],
+    "text": "terrorism --[has context]--> u.s. soil --[not at location]--> guantanamo bay --[not desires]--> security breach",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

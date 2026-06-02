@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "subsidies",
+      "financial assistance",
+      "providing structure",
+      "helping support"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "subsidies --[part of]--> financial assistance --[capable of]--> providing structure --[used for]--> helping support",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "helping support",
+      "make success possible",
+      "pave the way",
+      "allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "receives action",
+        "dst": 6
+      }
+    ],
+    "text": "helping support --[part of]--> make success possible --[synonym of]--> pave the way --[receives action]--> allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "providing structure",
+      "helping support",
+      "make success possible",
+      "pave the way"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "providing structure --[used for]--> helping support --[part of]--> make success possible --[synonym of]--> pave the way",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "financial assistance",
+      "providing structure",
+      "helping support",
+      "make success possible"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "financial assistance --[capable of]--> providing structure --[used for]--> helping support --[part of]--> make success possible",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

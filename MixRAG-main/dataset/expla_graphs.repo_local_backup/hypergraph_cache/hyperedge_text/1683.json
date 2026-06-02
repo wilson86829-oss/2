@@ -1,0 +1,5 @@
+{
+  "0": "people --[capable of]--> rebuy --[has context]--> this product",
+  "1": "people --[capable of]--> rebuy --[has context]--> a lot",
+  "2": "people --[capable of]--> rebuy --[not capable of]--> save money"
+}

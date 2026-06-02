@@ -1,0 +1,5 @@
+{
+  "0": "resources --[causes]--> entertainment --[capable of]--> good distraction --[used for]--> short time",
+  "1": "olympic games --[created by]--> resources --[causes]--> entertainment --[capable of]--> good distraction",
+  "2": "entertainment --[capable of]--> good distraction --[used for]--> short time --[not desires]--> political pressures"
+}

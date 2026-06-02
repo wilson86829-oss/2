@@ -1,0 +1,7 @@
+{
+  "0": "people --[has property]--> freedom of religion --[at location]--> schools",
+  "1": "people --[has property]--> freedom of religion --[desires]--> be allowed",
+  "2": "prayer --[part of]--> freedom of religion --[desires]--> be allowed",
+  "3": "pray --[part of]--> freedom of religion --[at location]--> schools",
+  "4": "pray --[part of]--> freedom of religion --[desires]--> be allowed"
+}

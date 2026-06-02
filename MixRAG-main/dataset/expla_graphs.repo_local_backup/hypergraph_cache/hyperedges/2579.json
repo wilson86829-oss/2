@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      6,
+      7,
+      8
+    ],
+    "node_attrs": [
+      "research",
+      "stem cell research",
+      "fetuses",
+      "babies"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "part of",
+        "dst": 8
+      }
+    ],
+    "text": "research --[used for]--> stem cell research --[created by]--> fetuses --[part of]--> babies",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      6,
+      7,
+      8,
+      2
+    ],
+    "node_attrs": [
+      "stem cell research",
+      "fetuses",
+      "babies",
+      "abortion"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "part of",
+        "dst": 8
+      },
+      {
+        "src": 8,
+        "edge_attr": "receives action",
+        "dst": 2
+      }
+    ],
+    "text": "stem cell research --[created by]--> fetuses --[part of]--> babies --[receives action]--> abortion",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "subsidize",
+      "research",
+      "stem cell research",
+      "fetuses"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 7
+      }
+    ],
+    "text": "subsidize --[used for]--> research --[used for]--> stem cell research --[created by]--> fetuses",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      7,
+      8,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "fetuses",
+      "babies",
+      "abortion",
+      "kill"
+    ],
+    "edge_records": [
+      {
+        "src": 7,
+        "edge_attr": "part of",
+        "dst": 8
+      },
+      {
+        "src": 8,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      }
+    ],
+    "text": "fetuses --[part of]--> babies --[receives action]--> abortion --[synonym of]--> kill",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      8,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "babies",
+      "abortion",
+      "kill",
+      "unethical"
+    ],
+    "edge_records": [
+      {
+        "src": 8,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "babies --[receives action]--> abortion --[synonym of]--> kill --[has context]--> unethical",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

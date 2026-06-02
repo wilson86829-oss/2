@@ -1,0 +1,5 @@
+{
+  "0": "companies --[capable of]--> abused wage autonomy --[causes]--> wages too low --[receives action]--> federal minimum wage",
+  "1": "wages too low --[receives action]--> federal minimum wage --[not causes]--> company wage autonomy --[synonym of]--> decide workers' pay",
+  "2": "abused wage autonomy --[causes]--> wages too low --[receives action]--> federal minimum wage --[not causes]--> company wage autonomy"
+}

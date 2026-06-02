@@ -1,0 +1,6 @@
+{
+  "0": "scientologists --[has context]--> cult like practices --[causes]--> psychological harm --[part of]--> mind control",
+  "1": "mind control --[created by]--> isolation --[has context]--> church of scientology --[is a]--> organization",
+  "2": "psychological harm --[part of]--> mind control --[created by]--> isolation --[has context]--> church of scientology",
+  "3": "cult like practices --[causes]--> psychological harm --[part of]--> mind control --[created by]--> isolation"
+}

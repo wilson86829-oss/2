@@ -1,0 +1,5 @@
+{
+  "0": "shoot guns --[has context]--> women --[desires]--> fair treatment --[desires]--> should be included",
+  "1": "both sexes --[desires]--> military combat roles --[has subevent]--> shoot guns --[has context]--> women",
+  "2": "military combat roles --[has subevent]--> shoot guns --[has context]--> women --[desires]--> fair treatment"
+}

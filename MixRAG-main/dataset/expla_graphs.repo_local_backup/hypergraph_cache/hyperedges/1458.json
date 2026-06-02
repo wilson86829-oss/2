@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "women",
+      "nurturing",
+      "can't kill",
+      "combat"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 3
+      }
+    ],
+    "text": "women --[has property]--> nurturing --[has context]--> can't kill --[not desires]--> combat",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

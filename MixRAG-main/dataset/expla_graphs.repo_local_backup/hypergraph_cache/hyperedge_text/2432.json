@@ -1,0 +1,6 @@
+{
+  "0": "severe birth defects --[capable of]--> low confidence --[part of]--> quality of life --[capable of]--> improvement",
+  "1": "low confidence --[part of]--> quality of life --[capable of]--> improvement --[created by]--> cosmetic surgery",
+  "2": "quality of life --[capable of]--> improvement --[created by]--> cosmetic surgery --[used for]--> boosting confidence",
+  "3": "improvement --[created by]--> cosmetic surgery --[used for]--> boosting confidence --[capable of]--> better life"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "surgery --[has property]--> risks --[antonym of]--> stop risks --[is a]--> safe",
+  "1": "surgery --[has property]--> risks --[antonym of]--> stop risks --[is a]--> protect children",
+  "2": "cosmetic surgery --[part of]--> surgery --[has property]--> risks --[antonym of]--> stop risks",
+  "3": "parental consent --[not capable of]--> stop risks --[is a]--> safe",
+  "4": "parental consent --[not capable of]--> stop risks --[is a]--> protect children"
+}

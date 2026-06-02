@@ -1,0 +1,4 @@
+{
+  "0": "whaling --[has context]--> kill whales --[has context]--> no need",
+  "1": "whaling --[has context]--> kill whales --[not has subevent]--> balance the ecosystem"
+}

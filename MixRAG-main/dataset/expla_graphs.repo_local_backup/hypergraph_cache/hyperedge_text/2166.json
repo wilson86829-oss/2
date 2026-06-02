@@ -1,0 +1,6 @@
+{
+  "0": "severe punishment --[capable of]--> deterring others --[not causes]--> committing criminal acts --[synonym of]--> crime",
+  "1": "death penalty --[causes]--> criminal killed --[synonym of]--> die",
+  "2": "death penalty --[causes]--> criminal killed --[has context]--> severe punishment --[capable of]--> deterring others",
+  "3": "criminal killed --[has context]--> severe punishment --[capable of]--> deterring others --[not causes]--> committing criminal acts"
+}

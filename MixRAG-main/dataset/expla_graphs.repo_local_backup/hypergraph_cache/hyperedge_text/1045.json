@@ -1,0 +1,6 @@
+{
+  "0": "loans --[used for]--> obtaining an education --[has property]--> expensive --[desires]--> subsidized loans",
+  "1": "subsidized loans --[capable of]--> economic relief --[used for]--> support students --[has subevent]--> subsidized education",
+  "2": "obtaining an education --[has property]--> expensive --[desires]--> subsidized loans --[capable of]--> economic relief",
+  "3": "expensive --[desires]--> subsidized loans --[capable of]--> economic relief --[used for]--> support students"
+}

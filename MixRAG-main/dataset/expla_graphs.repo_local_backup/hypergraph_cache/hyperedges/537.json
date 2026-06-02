@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "not practice religion",
+      "school prayer",
+      "religion",
+      "allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "not practice religion --[not desires]--> school prayer --[has context]--> religion --[not desires]--> allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "not practice religion",
+      "school prayer",
+      "fair"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 1
+      }
+    ],
+    "text": "not practice religion --[not desires]--> school prayer --[is not a]--> fair",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

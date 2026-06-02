@@ -1,0 +1,5 @@
+{
+  "0": "students --[desires]--> attend college --[has context]--> go to college --[has subevent]--> pay for college",
+  "1": "attend college --[has context]--> go to college --[has subevent]--> pay for college --[not part of]--> government's responsibility",
+  "2": "students --[has property]--> pay for college --[not part of]--> government's responsibility"
+}

@@ -1,0 +1,4 @@
+{
+  "0": "loans --[used for]--> students --[capable of]--> pay --[not part of]--> government",
+  "1": "students --[capable of]--> pay --[not part of]--> government --[not desires]--> subsidized"
+}

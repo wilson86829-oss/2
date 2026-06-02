@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "kids",
+      "activity",
+      "sad and angry",
+      "necessary"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is not a",
+        "dst": 5
+      }
+    ],
+    "text": "kids --[part of]--> activity --[causes]--> sad and angry --[is not a]--> necessary",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "kids",
+      "activity",
+      "pleasant"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 1
+      }
+    ],
+    "text": "kids --[part of]--> activity --[is not a]--> pleasant",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

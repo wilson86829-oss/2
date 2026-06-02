@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "school",
+      "protect victims",
+      "protecting victims",
+      "school's responsibility"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not part of",
+        "dst": 1
+      }
+    ],
+    "text": "school --[not used for]--> protect victims --[synonym of]--> protecting victims --[not part of]--> school's responsibility",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

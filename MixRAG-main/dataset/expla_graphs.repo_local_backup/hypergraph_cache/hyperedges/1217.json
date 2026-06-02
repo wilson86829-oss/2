@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "specific races",
+      "crimes",
+      "police",
+      "racial profile"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "specific races --[capable of]--> crimes --[used for]--> police --[capable of]--> racial profile",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "crimes",
+      "police",
+      "racial profile",
+      "catching crimes quicker"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "crimes --[used for]--> police --[capable of]--> racial profile --[used for]--> catching crimes quicker",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "police",
+      "racial profile",
+      "catching crimes quicker",
+      "save time"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      }
+    ],
+    "text": "police --[capable of]--> racial profile --[used for]--> catching crimes quicker --[used for]--> save time",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "racial profile",
+      "catching crimes quicker",
+      "save time",
+      "security"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "part of",
+        "dst": 6
+      }
+    ],
+    "text": "racial profile --[used for]--> catching crimes quicker --[used for]--> save time --[part of]--> security",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

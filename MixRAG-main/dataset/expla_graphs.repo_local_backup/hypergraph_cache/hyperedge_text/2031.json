@@ -1,0 +1,6 @@
+{
+  "0": "gender neutral language --[not capable of]--> positive --[not has context]--> equality",
+  "1": "gender neutral language --[not capable of]--> positive --[synonym of]--> good",
+  "2": "gender neutral language --[not capable of]--> be responsible --[has context]--> their own feelings",
+  "3": "people --[capable of]--> be responsible --[has context]--> their own feelings"
+}

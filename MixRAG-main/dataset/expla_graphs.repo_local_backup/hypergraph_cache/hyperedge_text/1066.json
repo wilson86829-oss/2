@@ -1,0 +1,5 @@
+{
+  "0": "child --[capable of]--> being placed --[at location]--> family --[capable of]--> negative effects",
+  "1": "child --[capable of]--> being placed --[at location]--> family --[made of]--> wrong family",
+  "2": "being placed --[at location]--> family --[capable of]--> negative effects --[used for]--> teen"
+}

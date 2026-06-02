@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "austerity",
+      "reduced government spending",
+      "reduce economic aid",
+      "improve the lives"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has context",
+        "dst": 3
+      }
+    ],
+    "text": "austerity --[synonym of]--> reduced government spending --[has subevent]--> reduce economic aid --[not has context]--> improve the lives",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "reduce economic aid",
+      "improve the lives",
+      "constituents",
+      "poor people"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      }
+    ],
+    "text": "reduce economic aid --[not has context]--> improve the lives --[has context]--> constituents --[has subevent]--> poor people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "reduced government spending",
+      "reduce economic aid",
+      "improve the lives",
+      "constituents"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "reduced government spending --[has subevent]--> reduce economic aid --[not has context]--> improve the lives --[has context]--> constituents",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "0": "when to stop --[has context]--> getting cosmetic surgery --[causes]--> bad at --[has context]--> limiting cosmetic surgery",
+  "1": "some people --[receives action]--> don't know --[has context]--> when to stop --[has context]--> getting cosmetic surgery",
+  "2": "don't know --[has context]--> when to stop --[has context]--> getting cosmetic surgery --[causes]--> bad at"
+}

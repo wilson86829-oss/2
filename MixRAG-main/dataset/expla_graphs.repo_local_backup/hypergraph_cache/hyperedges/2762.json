@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      6,
+      0
+    ],
+    "node_attrs": [
+      "fairy tales",
+      "based on facts",
+      "truth",
+      "believable"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has property",
+        "dst": 0
+      }
+    ],
+    "text": "fairy tales --[capable of]--> based on facts --[has property]--> truth --[has property]--> believable",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      6,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "based on facts",
+      "truth",
+      "believable",
+      "by people"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      }
+    ],
+    "text": "based on facts --[has property]--> truth --[has property]--> believable --[has context]--> by people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      6,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "based on facts",
+      "truth",
+      "believable",
+      "believe"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "based on facts --[has property]--> truth --[has property]--> believable --[synonym of]--> believe",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

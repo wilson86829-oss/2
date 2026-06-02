@@ -1,0 +1,6 @@
+{
+  "0": "female soldiers --[capable of]--> stronger sex --[has property]--> gendered stereotypes --[used for]--> men",
+  "1": "stronger sex --[has property]--> gendered stereotypes --[used for]--> men --[has context]--> soldiers",
+  "2": "men --[has context]--> soldiers --[has context]--> women in combat --[capable of]--> more powerful",
+  "3": "gendered stereotypes --[used for]--> men --[has context]--> soldiers --[has context]--> women in combat"
+}

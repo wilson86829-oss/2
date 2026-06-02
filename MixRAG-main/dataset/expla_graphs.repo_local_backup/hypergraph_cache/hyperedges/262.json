@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "women",
+      "armed services",
+      "protect reproductive ability",
+      "existence of people"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "women --[has context]--> armed services --[not has property]--> protect reproductive ability --[causes]--> existence of people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "armed services",
+      "protect reproductive ability",
+      "existence of people",
+      "children being born"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "armed services --[not has property]--> protect reproductive ability --[causes]--> existence of people --[desires]--> children being born",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "existence of people",
+      "children being born",
+      "families",
+      "woman at home"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      }
+    ],
+    "text": "existence of people --[desires]--> children being born --[has subevent]--> families --[desires]--> woman at home",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "children being born",
+      "families",
+      "woman at home",
+      "can't be born"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not has property",
+        "dst": 7
+      }
+    ],
+    "text": "children being born --[has subevent]--> families --[desires]--> woman at home --[not has property]--> can't be born",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "node_attrs": [
+      "families",
+      "woman at home",
+      "can't be born",
+      "society needs women"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not has property",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "not part of",
+        "dst": 8
+      }
+    ],
+    "text": "families --[desires]--> woman at home --[not has property]--> can't be born --[not part of]--> society needs women",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

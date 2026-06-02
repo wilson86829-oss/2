@@ -1,0 +1,7 @@
+{
+  "0": "executive --[has property]--> senior position --[has property]--> achieved by chance --[is not a]--> from hard work",
+  "1": "senior position --[has property]--> achieved by chance --[is not a]--> from hard work --[synonym of]--> hard working",
+  "2": "executive --[has property]--> senior position --[has property]--> achieved by chance --[is a]--> did nothing special",
+  "3": "senior position --[has property]--> achieved by chance --[is a]--> did nothing special --[causes]--> no special pay",
+  "4": "achieved by chance --[is a]--> did nothing special --[causes]--> no special pay --[has context]--> similar workers' pay"
+}

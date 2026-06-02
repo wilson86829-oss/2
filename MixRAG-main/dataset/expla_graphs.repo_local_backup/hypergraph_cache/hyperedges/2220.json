@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "executives",
+      "hard work",
+      "compensating",
+      "income"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "executives --[has property]--> hard work --[desires]--> compensating --[part of]--> income",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      5,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "responsible for company",
+      "successful company",
+      "compensating",
+      "income"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "responsible for company --[capable of]--> successful company --[desires]--> compensating --[part of]--> income",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "node_attrs": [
+      "executives",
+      "hard work",
+      "compensating",
+      "greatly"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 6
+      }
+    ],
+    "text": "executives --[has property]--> hard work --[desires]--> compensating --[has context]--> greatly",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      3,
+      5,
+      2
+    ],
+    "node_attrs": [
+      "executives",
+      "responsible for company",
+      "successful company",
+      "compensating"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 2
+      }
+    ],
+    "text": "executives --[has property]--> responsible for company --[capable of]--> successful company --[desires]--> compensating",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      5,
+      2,
+      6
+    ],
+    "node_attrs": [
+      "responsible for company",
+      "successful company",
+      "compensating",
+      "greatly"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 6
+      }
+    ],
+    "text": "responsible for company --[capable of]--> successful company --[desires]--> compensating --[has context]--> greatly",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

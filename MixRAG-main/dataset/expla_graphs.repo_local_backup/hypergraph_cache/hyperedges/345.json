@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "kept out",
+      "harmed",
+      "starvation and violence",
+      "women and children"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 6
+      }
+    ],
+    "text": "kept out --[has property]--> harmed --[has context]--> starvation and violence --[has context]--> women and children",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "blockades",
+      "illegal occupation",
+      "provisions",
+      "kept out"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      }
+    ],
+    "text": "blockades --[is a]--> illegal occupation --[has context]--> provisions --[has subevent]--> kept out",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "illegal occupation",
+      "provisions",
+      "kept out",
+      "harmed"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "illegal occupation --[has context]--> provisions --[has subevent]--> kept out --[has property]--> harmed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "provisions",
+      "kept out",
+      "harmed",
+      "starvation and violence"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "provisions --[has subevent]--> kept out --[has property]--> harmed --[has context]--> starvation and violence",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "harmed",
+      "starvation and violence",
+      "women and children",
+      "humane treatment"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "desires",
+        "dst": 7
+      }
+    ],
+    "text": "harmed --[has context]--> starvation and violence --[has context]--> women and children --[desires]--> humane treatment",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

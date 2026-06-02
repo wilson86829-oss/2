@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "leaders",
+      "college",
+      "expensive",
+      "subsidized"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      }
+    ],
+    "text": "leaders --[desires]--> college --[capable of]--> expensive --[desires]--> subsidized",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "leaders",
+      "college",
+      "expensive",
+      "student loans"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "leaders --[desires]--> college --[capable of]--> expensive --[desires]--> student loans",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

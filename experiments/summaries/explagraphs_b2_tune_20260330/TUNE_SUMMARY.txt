@@ -1,0 +1,18 @@
+B-variant definitions (e2_low_align_fallback only):
+  B_ref: max_beta=0.38 h_ref=8 m_ref=8
+  B_v1_weaker_cap: max_beta=0.28 h_ref=8 m_ref=8
+  B_v2_stricter_trust: max_beta=0.38 h_ref=12 m_ref=12  [PROXY WINNER]
+  B_v3_mild_combo: max_beta=0.32 h_ref=10 m_ref=10
+
+Proxy (100 train / 32 val):
+  seed3 val_loss_mean: v2 0.465933 < ref 0.466976 (v1 worse; v3 slightly better than ref)
+  seed0 val_loss_mean: v2 0.381384 < ref 0.381965 (v1,v3 worse)
+
+Full train (B_v2 only):
+  seed3 Test Acc 0.8971119133574007  (B_ref was 0.884477; paper_track 0.821300; baseline 0.886282)
+  seed0 Test Acc 0.8664259927797834  (B_ref was 0.850181; paper_track 0.857401; baseline 0.870036)
+
+CLI for tuned B:
+  --expert2_repair_mode e2_low_align_fallback --expert2_fallback_max_beta 0.38 --expert2_fallback_h_ref 12 --expert2_fallback_m_ref 12
+
+Note: seed0 full run exited non-zero after Test Acc in one environment (disk); Test Acc line captured from log stream.

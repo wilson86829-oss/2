@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "other traits",
+      "connect with people",
+      "isolated",
+      "isolate"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "other traits --[capable of]--> connect with people --[not part of]--> isolated --[synonym of]--> isolate",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      6
+    ],
+    "node_attrs": [
+      "someone",
+      "intelligent as peers",
+      "feel"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 6
+      }
+    ],
+    "text": "someone --[not has property]--> intelligent as peers --[has context]--> feel",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "someone",
+      "other traits",
+      "connect with people",
+      "isolated"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      }
+    ],
+    "text": "someone --[has property]--> other traits --[capable of]--> connect with people --[not part of]--> isolated",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

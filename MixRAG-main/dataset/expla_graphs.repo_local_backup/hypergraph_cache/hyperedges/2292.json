@@ -1,0 +1,143 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      6,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "payday loan",
+      "payday loans",
+      "meet cashflow need",
+      "help people"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      }
+    ],
+    "text": "payday loan --[synonym of]--> payday loans --[capable of]--> meet cashflow need --[has property]--> help people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      6,
+      0,
+      5
+    ],
+    "node_attrs": [
+      "payday loan",
+      "payday loans",
+      "optional"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "payday loan --[synonym of]--> payday loans --[is a]--> optional",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "payday loans",
+      "meet cashflow need",
+      "help people",
+      "good thing"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "payday loans --[capable of]--> meet cashflow need --[has property]--> help people --[is a]--> good thing",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "meet cashflow need",
+      "help people",
+      "good thing",
+      "terrible"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 4
+      }
+    ],
+    "text": "meet cashflow need --[has property]--> help people --[is a]--> good thing --[is not a]--> terrible",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

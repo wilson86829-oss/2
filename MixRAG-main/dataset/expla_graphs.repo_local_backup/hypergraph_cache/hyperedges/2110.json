@@ -1,0 +1,173 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      6,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "charlottesville",
+      "history",
+      "denied"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "charlottesville --[part of]--> history --[not desires]--> denied",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      0,
+      5
+    ],
+    "node_attrs": [
+      "holocaust",
+      "history",
+      "learning from history",
+      "something worse"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 5
+      }
+    ],
+    "text": "holocaust --[part of]--> history --[receives action]--> learning from history --[not causes]--> something worse",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      6,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "charlottesville",
+      "history",
+      "learning from history",
+      "happen again"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      }
+    ],
+    "text": "charlottesville --[part of]--> history --[receives action]--> learning from history --[not causes]--> happen again",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "holocaust",
+      "history",
+      "denied"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "holocaust --[part of]--> history --[not desires]--> denied",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "holocaust",
+      "history",
+      "learning from history",
+      "happen again"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not causes",
+        "dst": 1
+      }
+    ],
+    "text": "holocaust --[part of]--> history --[receives action]--> learning from history --[not causes]--> happen again",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "0": "marijuana --[is a]--> recreational drug --[capable of]--> drug addiction --[is a]--> dangerous for society",
+  "1": "recreational drug --[capable of]--> drug addiction --[is a]--> dangerous for society --[not desires]--> legalized"
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "special education",
+      "special classes",
+      "not challenging enough",
+      "far behind"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "special education --[has property]--> special classes --[has subevent]--> not challenging enough --[causes]--> far behind",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "learning disabilities",
+      "special education",
+      "special classes",
+      "not challenging enough"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      }
+    ],
+    "text": "learning disabilities --[desires]--> special education --[has property]--> special classes --[has subevent]--> not challenging enough",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

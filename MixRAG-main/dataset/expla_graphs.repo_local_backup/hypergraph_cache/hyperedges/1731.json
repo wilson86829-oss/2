@@ -1,0 +1,129 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      3
+    ],
+    "node_attrs": [
+      "school prayer",
+      "praying",
+      "legal"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "school prayer --[synonym of]--> praying --[is a]--> legal",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      0,
+      6
+    ],
+    "node_attrs": [
+      "school prayer",
+      "praying",
+      "in schools"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 6
+      }
+    ],
+    "text": "school prayer --[synonym of]--> praying --[not desires]--> in schools",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "school prayer",
+      "praying",
+      "religion"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      }
+    ],
+    "text": "school prayer --[synonym of]--> praying --[part of]--> religion",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      0,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "school prayer",
+      "praying",
+      "against the law",
+      "illegal"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "school prayer --[synonym of]--> praying --[is not a]--> against the law --[synonym of]--> illegal",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

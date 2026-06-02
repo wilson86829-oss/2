@@ -1,0 +1,25 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1
+    ],
+    "node_attrs": [
+      "being a prostitute",
+      "negative effects"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has subevent",
+        "dst": 1
+      }
+    ],
+    "text": "being a prostitute --[has subevent]--> negative effects",
+    "type": "reasoning_chain",
+    "score": 0.0,
+    "anchor": "neither",
+    "has_bridge": false
+  }
+]

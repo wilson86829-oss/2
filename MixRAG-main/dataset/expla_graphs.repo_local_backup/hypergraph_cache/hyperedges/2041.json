@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "people copying ideas",
+      "discourage sharing ideas",
+      "bad",
+      "good"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "antonym of",
+        "dst": 6
+      }
+    ],
+    "text": "people copying ideas --[causes]--> discourage sharing ideas --[is a]--> bad --[antonym of]--> good",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "abolishing",
+      "people copying ideas",
+      "discourage sharing ideas",
+      "sharing knowledge"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 4
+      }
+    ],
+    "text": "abolishing --[causes]--> people copying ideas --[causes]--> discourage sharing ideas --[antonym of]--> sharing knowledge",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "intellectual property rights",
+      "abolishing",
+      "people copying ideas",
+      "discourage sharing ideas"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "receives action",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "intellectual property rights --[receives action]--> abolishing --[causes]--> people copying ideas --[causes]--> discourage sharing ideas",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "abolishing",
+      "people copying ideas",
+      "discourage sharing ideas",
+      "bad"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "abolishing --[causes]--> people copying ideas --[causes]--> discourage sharing ideas --[is a]--> bad",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

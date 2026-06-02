@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "recreational weeds",
+      "recreational weed",
+      "dui incidents"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not causes",
+        "dst": 3
+      }
+    ],
+    "text": "recreational weeds --[synonym of]--> recreational weed --[not causes]--> dui incidents",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

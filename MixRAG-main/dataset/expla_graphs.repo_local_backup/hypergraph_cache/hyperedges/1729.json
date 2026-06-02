@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "everyone",
+      "prayers",
+      "those who don't"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not used for",
+        "dst": 3
+      }
+    ],
+    "text": "everyone --[not desires]--> prayers --[not used for]--> those who don't",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "everyone",
+      "prayers",
+      "want to pray"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      }
+    ],
+    "text": "everyone --[not desires]--> prayers --[used for]--> want to pray",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "0": "parents --[has property]--> kids --[desires]--> exposed many things --[is not a]--> beliefs of one",
+  "1": "beliefs --[part of]--> different beliefs --[has property]--> different prayers",
+  "2": "parents --[has property]--> kids --[desires]--> exposed many things --[has subevent]--> different prayers"
+}

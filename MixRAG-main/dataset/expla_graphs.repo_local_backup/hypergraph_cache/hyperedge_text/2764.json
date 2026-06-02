@@ -1,0 +1,5 @@
+{
+  "0": "belief systems --[has context]--> atheism --[not has property]--> behaviours --[is a]--> doing stuff",
+  "1": "belief systems --[has context]--> religions --[has property]--> behaviours --[is a]--> doing stuff",
+  "2": "faiths --[is a]--> religions --[has property]--> behaviours --[is a]--> doing stuff"
+}

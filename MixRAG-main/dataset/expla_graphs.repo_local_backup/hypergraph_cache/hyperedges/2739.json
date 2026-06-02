@@ -1,0 +1,122 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "atheism",
+      "belief",
+      "chosen"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "atheism --[is a]--> belief --[capable of]--> chosen",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "religion",
+      "belief",
+      "forced on people"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "religion --[is a]--> belief --[not desires]--> forced on people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "atheism",
+      "belief",
+      "forced on people"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "atheism --[is a]--> belief --[not desires]--> forced on people",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "religion",
+      "belief",
+      "chosen"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "religion --[is a]--> belief --[capable of]--> chosen",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

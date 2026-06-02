@@ -1,0 +1,122 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "religion",
+      "worship",
+      "church"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 3
+      }
+    ],
+    "text": "religion --[desires]--> worship --[at location]--> church",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "religion",
+      "worship",
+      "prayer"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "religion --[desires]--> worship --[has context]--> prayer",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "practice",
+      "worship",
+      "church"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 3
+      }
+    ],
+    "text": "practice --[synonym of]--> worship --[at location]--> church",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "practice",
+      "worship",
+      "prayer"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "practice --[synonym of]--> worship --[has context]--> prayer",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

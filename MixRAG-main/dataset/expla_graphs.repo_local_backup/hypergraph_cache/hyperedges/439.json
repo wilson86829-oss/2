@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "social media",
+      "meeting new people",
+      "make actual friends",
+      "making friends"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      }
+    ],
+    "text": "social media --[capable of]--> meeting new people --[part of]--> make actual friends --[made of]--> making friends",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "meeting new people",
+      "make actual friends",
+      "making friends",
+      "internet"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "at location",
+        "dst": 4
+      }
+    ],
+    "text": "meeting new people --[part of]--> make actual friends --[made of]--> making friends --[at location]--> internet",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

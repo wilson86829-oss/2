@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "different learning",
+      "intelligence test",
+      "inaccurate",
+      "accurate"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "antonym of",
+        "dst": 5
+      }
+    ],
+    "text": "different learning --[not part of]--> intelligence test --[is a]--> inaccurate --[antonym of]--> accurate",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "people",
+      "different learning",
+      "intelligence test",
+      "inaccurate"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      }
+    ],
+    "text": "people --[capable of]--> different learning --[not part of]--> intelligence test --[is a]--> inaccurate",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "people",
+      "different learning",
+      "different ways"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      }
+    ],
+    "text": "people --[capable of]--> different learning --[created by]--> different ways",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

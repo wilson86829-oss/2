@@ -1,0 +1,5 @@
+{
+  "0": "more buildings --[causes]--> less land --[not capable of]--> natural beauty --[synonym of]--> green space",
+  "1": "less land --[not capable of]--> natural beauty --[synonym of]--> green space --[not at location]--> cities",
+  "2": "urbanization --[causes]--> more buildings --[causes]--> less land --[not capable of]--> natural beauty"
+}

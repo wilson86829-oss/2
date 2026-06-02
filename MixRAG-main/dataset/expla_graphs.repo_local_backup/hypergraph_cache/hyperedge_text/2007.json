@@ -1,0 +1,6 @@
+{
+  "0": "bear arms --[receives action]--> abolished --[causes]--> less guns available --[causes]--> harder for criminals",
+  "1": "right --[has subevent]--> bear arms --[receives action]--> abolished --[causes]--> less guns available",
+  "2": "abolished --[causes]--> less guns available --[causes]--> harder for criminals --[has context]--> to get guns",
+  "3": "abolished --[causes]--> less guns available --[causes]--> harder for criminals --[is a]--> good"
+}

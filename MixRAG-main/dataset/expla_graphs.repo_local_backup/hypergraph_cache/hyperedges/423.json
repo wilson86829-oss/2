@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "intelligence",
+      "variability",
+      "types of intelligence",
+      "common sense"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      }
+    ],
+    "text": "intelligence --[has property]--> variability --[has context]--> types of intelligence --[has property]--> common sense",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "types of intelligence",
+      "common sense",
+      "real world experience",
+      "talents"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      }
+    ],
+    "text": "types of intelligence --[has property]--> common sense --[created by]--> real world experience --[causes]--> talents",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "common sense",
+      "real world experience",
+      "talents",
+      "iq"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not part of",
+        "dst": 6
+      }
+    ],
+    "text": "common sense --[created by]--> real world experience --[causes]--> talents --[not part of]--> iq",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "real world experience",
+      "talents",
+      "iq",
+      "intelligence tests"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not part of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      }
+    ],
+    "text": "real world experience --[causes]--> talents --[not part of]--> iq --[has context]--> intelligence tests",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "node_attrs": [
+      "talents",
+      "iq",
+      "intelligence tests",
+      "relative to experience"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "not part of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "is a",
+        "dst": 8
+      }
+    ],
+    "text": "talents --[not part of]--> iq --[has context]--> intelligence tests --[is a]--> relative to experience",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

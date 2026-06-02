@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "learn about people",
+      "distance",
+      "someone",
+      "you've never met"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has subevent",
+        "dst": 4
+      }
+    ],
+    "text": "learn about people --[at location]--> distance --[has property]--> someone --[has subevent]--> you've never met",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "learn about people",
+      "distance",
+      "someone",
+      "bonds"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 5
+      }
+    ],
+    "text": "learn about people --[at location]--> distance --[has property]--> someone --[receives action]--> bonds",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "social media",
+      "learn about people",
+      "distance",
+      "someone"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      }
+    ],
+    "text": "social media --[used for]--> learn about people --[at location]--> distance --[has property]--> someone",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

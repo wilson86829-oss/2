@@ -1,0 +1,21 @@
+Expert2 fast screen — 2026-03-30
+================================
+
+Tooling:
+  MixRAG-main/scripts/expert2_fast_screen.py
+  Modes: --mode smoke | proxy
+  Expert2-only code: DifferentiableEdgeSampler._last_hyperedge_alignment_hits (diagnostic; no forward math change)
+
+Deterministic train parity flags (match determinism pack):
+  expla_graphs, batch_size 5, gnn_k 2, paper_track, moe_expert_only 0, graph_llm, 7b frozen
+
+Artifacts:
+  stage1_smoke_s0.json
+  stage2_proxy_s0.json
+  stage2_proxy_s3.json
+
+Reference paper_track epoch-0 val (historical, explagraphs_bs5_determinism_20260403_191812):
+  seed 0: 0.2470344677567482
+  seed 3: 0.28394045298163956
+
+Proxy run val_loss_end matched these floats exactly (sanity: screening script matches train.py epoch-0 val).

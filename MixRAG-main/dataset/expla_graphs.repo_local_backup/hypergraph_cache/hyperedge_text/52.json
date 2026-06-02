@@ -1,0 +1,6 @@
+{
+  "0": "creates jobs --[synonym of]--> creates employment opportunities --[has subevent]--> improves economy --[causes]--> wealth in society",
+  "1": "creates employment opportunities --[has subevent]--> improves economy --[causes]--> wealth in society --[created by]--> marijuana",
+  "2": "improves economy --[causes]--> wealth in society --[created by]--> marijuana --[synonym of]--> cannabis",
+  "3": "cannabis industry --[capable of]--> creates jobs --[synonym of]--> creates employment opportunities --[has subevent]--> improves economy"
+}

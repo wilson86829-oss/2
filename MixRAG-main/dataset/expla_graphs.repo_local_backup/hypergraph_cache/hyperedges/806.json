@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "three strikes policy",
+      "criminal convictions",
+      "recidivism",
+      "outside factors"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "three strikes policy --[has context]--> criminal convictions --[has context]--> recidivism --[created by]--> outside factors",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "outside factors",
+      "limited personal choices",
+      "ignores",
+      "bad"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 6
+      }
+    ],
+    "text": "outside factors --[causes]--> limited personal choices --[not desires]--> ignores --[is a]--> bad",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "limited personal choices",
+      "ignores",
+      "bad",
+      "fair"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "is not a",
+        "dst": 7
+      }
+    ],
+    "text": "limited personal choices --[not desires]--> ignores --[is a]--> bad --[is not a]--> fair",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "recidivism",
+      "outside factors",
+      "limited personal choices",
+      "ignores"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "recidivism --[created by]--> outside factors --[causes]--> limited personal choices --[not desires]--> ignores",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "criminal convictions",
+      "recidivism",
+      "outside factors",
+      "limited personal choices"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "criminal convictions --[has context]--> recidivism --[created by]--> outside factors --[causes]--> limited personal choices",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

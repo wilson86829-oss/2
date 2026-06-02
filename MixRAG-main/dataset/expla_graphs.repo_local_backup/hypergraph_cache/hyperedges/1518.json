@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "the olympics",
+      "logistical challenge",
+      "too much effort",
+      "no longer exist"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "the olympics --[is a]--> logistical challenge --[capable of]--> too much effort --[desires]--> no longer exist",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

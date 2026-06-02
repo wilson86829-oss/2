@@ -1,0 +1,5 @@
+{
+  "0": "mandatory retirement age --[causes]--> loss of experience --[receives action]--> young workers --[has property]--> less qualified",
+  "1": "mandatory retirement age --[causes]--> loss of experience --[at location]--> workforce",
+  "2": "loss of experience --[receives action]--> young workers --[has property]--> less qualified --[causes]--> poorer quality work"
+}

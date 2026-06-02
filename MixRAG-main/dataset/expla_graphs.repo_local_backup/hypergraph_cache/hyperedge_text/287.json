@@ -1,0 +1,5 @@
+{
+  "0": "religion --[has context]--> society --[made of]--> people --[has property]--> right",
+  "1": "society --[made of]--> people --[has property]--> right --[receives action]--> not be limited",
+  "2": "people --[has property]--> right --[receives action]--> not be limited --[has subevent]--> free to practice"
+}

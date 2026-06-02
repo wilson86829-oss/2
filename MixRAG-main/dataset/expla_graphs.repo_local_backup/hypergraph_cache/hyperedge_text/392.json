@@ -1,0 +1,5 @@
+{
+  "0": "social media --[not part of]--> physical --[not has subevent]--> people can't hug --[part of]--> social networks",
+  "1": "people can't hug --[part of]--> social networks --[not capable of]--> getting people closer --[part of]--> distant friends",
+  "2": "physical --[not has subevent]--> people can't hug --[part of]--> social networks --[not capable of]--> getting people closer"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "stem cell research",
+      "healing",
+      "cure medical conditions"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "stem cell research --[not capable of]--> healing --[synonym of]--> cure medical conditions",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

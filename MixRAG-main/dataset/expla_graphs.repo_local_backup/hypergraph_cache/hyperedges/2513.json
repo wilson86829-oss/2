@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "freedom of religion",
+      "atheism",
+      "right in america",
+      "unamerican"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not causes",
+        "dst": 2
+      }
+    ],
+    "text": "freedom of religion --[has subevent]--> atheism --[created by]--> right in america --[not causes]--> unamerican",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "freedom of religion",
+      "right in america",
+      "unamerican"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not causes",
+        "dst": 2
+      }
+    ],
+    "text": "freedom of religion --[is a]--> right in america --[not causes]--> unamerican",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

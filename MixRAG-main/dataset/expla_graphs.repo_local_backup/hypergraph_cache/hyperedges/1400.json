@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "executives",
+      "more responsibilities",
+      "unfair",
+      "limit the money"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      }
+    ],
+    "text": "executives --[has property]--> more responsibilities --[is a]--> unfair --[has subevent]--> limit the money",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "unfair",
+      "limit the money",
+      "they rightfully earned",
+      "paid less"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "unfair --[has subevent]--> limit the money --[has context]--> they rightfully earned --[not desires]--> paid less",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "more responsibilities",
+      "unfair",
+      "limit the money",
+      "they rightfully earned"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "more responsibilities --[is a]--> unfair --[has subevent]--> limit the money --[has context]--> they rightfully earned",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

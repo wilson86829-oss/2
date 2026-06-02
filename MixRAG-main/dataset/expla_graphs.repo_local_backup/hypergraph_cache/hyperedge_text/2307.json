@@ -1,0 +1,7 @@
+{
+  "0": "additional schooling cost --[capable of]--> not affordable --[has context]--> poor families --[causes]--> kids no school",
+  "1": "school uniforms --[is a]--> additional schooling cost --[capable of]--> not affordable --[has context]--> poor families",
+  "2": "society --[not desires]--> kids no school --[is a]--> concern",
+  "3": "not affordable --[has context]--> poor families --[causes]--> kids no school --[is a]--> concern",
+  "4": "school uniforms --[is a]--> additional schooling cost --[capable of]--> not affordable --[synonym of]--> cost too much"
+}

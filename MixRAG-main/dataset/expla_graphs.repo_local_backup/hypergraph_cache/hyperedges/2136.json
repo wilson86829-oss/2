@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "zero-tolerance",
+      "harsh",
+      "mistakes",
+      "no room"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "zero-tolerance --[capable of]--> harsh --[not capable of]--> mistakes --[has context]--> no room",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "zero-tolerance",
+      "policies",
+      "discipline",
+      "students and teachers"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "used for",
+        "dst": 6
+      }
+    ],
+    "text": "zero-tolerance --[used for]--> policies --[part of]--> discipline --[used for]--> students and teachers",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

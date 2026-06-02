@@ -1,0 +1,7 @@
+{
+  "0": "home --[is a]--> child's place --[desires]--> stability --[not created by]--> workforce",
+  "1": "child's place --[desires]--> stability --[not created by]--> workforce --[has subevent]--> male dominated",
+  "2": "stability --[not created by]--> workforce --[has subevent]--> male dominated --[not has subevent]--> at home interchangeably",
+  "3": "workforce --[has subevent]--> male dominated --[not has subevent]--> at home interchangeably --[not used for]--> time tested tradition",
+  "4": "mother --[at location]--> home --[is a]--> child's place --[desires]--> stability"
+}

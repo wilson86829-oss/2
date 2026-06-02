@@ -1,0 +1,19 @@
+SCENE_GRAPHS MINI — NEXT STEP (AFTER FREEZE)
+=============================================
+This file records what to do *if* stronger attribution evidence is needed later.
+It does not authorize new mini one-off ablations by default.
+
+If we want stronger attribution evidence later, we must either:
+
+  (1) Increase the number of fixed seeds under the *same* mini protocol
+      (pre-register seed list; report mean/std or intervals), or
+
+  (2) Move to a larger and/or official scene_graphs split for end-to-end
+      comparison, with runtime and reporting expectations set accordingly.
+
+Do not continue stacking additional mini single-branch ablations in hopes of
+a clearer story from the same two-seed mini slice — the current freeze exists
+because sign flips already showed instability.
+
+Related: see SCENE_GRAPHS_MINI_ATTRIBUTION_STATUS.txt and
+SCENE_GRAPHS_MINI_ATTRIBUTION_TABLE.txt for frozen numbers and conclusions.

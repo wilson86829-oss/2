@@ -1,0 +1,7 @@
+{
+  "0": "regime --[has context]--> fiscal deficit --[desires]--> government spending --[is not a]--> unfair to poor",
+  "1": "regime --[has context]--> fiscal deficit --[desires]--> government spending --[used for]--> care for sick",
+  "2": "unfair to poor --[not created by]--> responsible budgeting --[desires]--> austerity regime --[has property]--> not bad",
+  "3": "care for sick --[desires]--> responsible budgeting --[desires]--> austerity regime --[has property]--> not bad",
+  "4": "fiscal deficit --[desires]--> government spending --[is not a]--> unfair to poor --[not created by]--> responsible budgeting"
+}

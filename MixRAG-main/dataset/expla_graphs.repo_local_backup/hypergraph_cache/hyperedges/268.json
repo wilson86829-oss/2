@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "animal",
+      "being",
+      "live creatures",
+      "treating badly"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      }
+    ],
+    "text": "animal --[part of]--> being --[synonym of]--> live creatures --[not desires]--> treating badly",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "being",
+      "live creatures",
+      "treating badly",
+      "humane"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      }
+    ],
+    "text": "being --[synonym of]--> live creatures --[not desires]--> treating badly --[not part of]--> humane",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "being",
+      "live creatures",
+      "treating badly",
+      "animals"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 5
+      }
+    ],
+    "text": "being --[synonym of]--> live creatures --[not desires]--> treating badly --[used for]--> animals",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

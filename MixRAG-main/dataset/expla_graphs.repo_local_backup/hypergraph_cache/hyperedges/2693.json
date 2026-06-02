@@ -1,0 +1,180 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "guantanamo bay",
+      "possible criminals",
+      "locked up",
+      "without charges"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 4
+      }
+    ],
+    "text": "guantanamo bay --[used for]--> possible criminals --[receives action]--> locked up --[receives action]--> without charges",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "locked up",
+      "without charges",
+      "bad thing",
+      "should be stopped"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 6
+      }
+    ],
+    "text": "locked up --[receives action]--> without charges --[is a]--> bad thing --[has context]--> should be stopped",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "without charges",
+      "bad thing",
+      "should be stopped",
+      "kept open"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not causes",
+        "dst": 7
+      }
+    ],
+    "text": "without charges --[is a]--> bad thing --[has context]--> should be stopped --[not causes]--> kept open",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "guantanamo bay",
+      "possible criminals",
+      "people"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      }
+    ],
+    "text": "guantanamo bay --[used for]--> possible criminals --[has property]--> people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "possible criminals",
+      "locked up",
+      "without charges",
+      "bad thing"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "possible criminals --[receives action]--> locked up --[receives action]--> without charges --[is a]--> bad thing",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

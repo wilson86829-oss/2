@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "alternative medicines",
+      "isn't enough evidence",
+      "can't determine benefits",
+      "many people benefit"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is not a",
+        "dst": 4
+      }
+    ],
+    "text": "alternative medicines --[has context]--> isn't enough evidence --[causes]--> can't determine benefits --[is not a]--> many people benefit",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "people",
+      "alternative medicines",
+      "isn't enough evidence",
+      "can't determine benefits"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      }
+    ],
+    "text": "people --[receives action]--> alternative medicines --[has context]--> isn't enough evidence --[causes]--> can't determine benefits",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

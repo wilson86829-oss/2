@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "naturopathy",
+      "benefits",
+      "science"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not created by",
+        "dst": 4
+      }
+    ],
+    "text": "naturopathy --[has property]--> benefits --[not created by]--> science",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "naturopathy",
+      "harm",
+      "side effects"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not created by",
+        "dst": 2
+      }
+    ],
+    "text": "naturopathy --[not capable of]--> harm --[not created by]--> side effects",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

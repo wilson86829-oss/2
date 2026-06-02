@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "competition",
+      "economy",
+      "military industrial complex",
+      "fewer regulations"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      }
+    ],
+    "text": "competition --[has context]--> economy --[has context]--> military industrial complex --[desires]--> fewer regulations",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      7,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "government",
+      "private military companies",
+      "advancement",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "is not a",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      }
+    ],
+    "text": "government --[is not a]--> private military companies --[causes]--> advancement --[not desires]--> banned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      6,
+      4,
+      7
+    ],
+    "node_attrs": [
+      "military industrial complex",
+      "fewer regulations",
+      "government",
+      "private military companies"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is not a",
+        "dst": 7
+      }
+    ],
+    "text": "military industrial complex --[desires]--> fewer regulations --[not created by]--> government --[is not a]--> private military companies",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      5,
+      6,
+      4
+    ],
+    "node_attrs": [
+      "economy",
+      "military industrial complex",
+      "fewer regulations",
+      "government"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not created by",
+        "dst": 4
+      }
+    ],
+    "text": "economy --[has context]--> military industrial complex --[desires]--> fewer regulations --[not created by]--> government",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      5,
+      6,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "military industrial complex",
+      "fewer regulations",
+      "government",
+      "advancement"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not causes",
+        "dst": 2
+      }
+    ],
+    "text": "military industrial complex --[desires]--> fewer regulations --[not created by]--> government --[not causes]--> advancement",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

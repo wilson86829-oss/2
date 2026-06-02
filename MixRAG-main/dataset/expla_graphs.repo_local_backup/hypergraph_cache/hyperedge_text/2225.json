@@ -1,0 +1,7 @@
+{
+  "0": "harder --[created by]--> illegal --[synonym of]--> war on drugs --[receives action]--> end",
+  "1": "access drugs --[has property]--> harder --[created by]--> illegal --[synonym of]--> war on drugs",
+  "2": "illegal --[synonym of]--> war on drugs --[receives action]--> end --[causes]--> easier",
+  "3": "war on drugs --[receives action]--> end --[causes]--> easier --[causes]--> more harm",
+  "4": "access drugs --[has property]--> easier --[causes]--> more harm"
+}

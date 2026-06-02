@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "banning",
+      "deter future wrongdoings",
+      "ineffective"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has subevent",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has context",
+        "dst": 2
+      }
+    ],
+    "text": "banning --[has subevent]--> deter future wrongdoings --[not has context]--> ineffective",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

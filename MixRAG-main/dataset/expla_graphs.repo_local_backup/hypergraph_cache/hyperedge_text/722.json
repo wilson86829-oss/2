@@ -1,0 +1,7 @@
+{
+  "0": "school uniforms --[has property]--> effective on surface --[not capable of]--> prevent bullying --[desires]--> closer evaluation",
+  "1": "effective on surface --[not capable of]--> prevent bullying --[desires]--> closer evaluation --[used for]--> bullies",
+  "2": "prevent bullying --[desires]--> closer evaluation --[used for]--> bullies --[has subevent]--> troubled past",
+  "3": "troubled past --[capable of]--> change --[created by]--> counciling --[not part of]--> uniforms",
+  "4": "closer evaluation --[used for]--> bullies --[has subevent]--> troubled past --[capable of]--> change"
+}

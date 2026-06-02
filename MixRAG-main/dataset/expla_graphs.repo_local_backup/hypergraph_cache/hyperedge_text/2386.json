@@ -1,0 +1,5 @@
+{
+  "0": "entrapment --[used for]--> set-ups --[created by]--> police --[desires]--> creating criminals",
+  "1": "police --[desires]--> creating criminals --[synonym of]--> unethical --[not desires]--> allowed",
+  "2": "set-ups --[created by]--> police --[desires]--> creating criminals --[synonym of]--> unethical"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "making prostitution legal",
+      "negative effects",
+      "benefits sex workers"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not causes",
+        "dst": 2
+      }
+    ],
+    "text": "making prostitution legal --[capable of]--> negative effects --[not causes]--> benefits sex workers",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "falling into prostitution",
+      "negative effects",
+      "benefits sex workers"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not causes",
+        "dst": 2
+      }
+    ],
+    "text": "falling into prostitution --[not capable of]--> negative effects --[not causes]--> benefits sex workers",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

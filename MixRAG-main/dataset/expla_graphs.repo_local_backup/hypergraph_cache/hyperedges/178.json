@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "supporting",
+      "restricted",
+      "illegal actions",
+      "restricted or outlawed"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "antonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "supporting --[antonym of]--> restricted --[has context]--> illegal actions --[desires]--> restricted or outlawed",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "activities",
+      "immoral",
+      "supporting",
+      "restricted"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "antonym of",
+        "dst": 3
+      }
+    ],
+    "text": "activities --[has property]--> immoral --[not receives action]--> supporting --[antonym of]--> restricted",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "immoral",
+      "supporting",
+      "restricted",
+      "illegal actions"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "antonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "immoral --[not receives action]--> supporting --[antonym of]--> restricted --[has context]--> illegal actions",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "restricted",
+      "illegal actions",
+      "restricted or outlawed",
+      "ethically problematic"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 6
+      }
+    ],
+    "text": "restricted --[has context]--> illegal actions --[desires]--> restricted or outlawed --[has context]--> ethically problematic",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

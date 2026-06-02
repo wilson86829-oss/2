@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      5,
+      6,
+      4
+    ],
+    "node_attrs": [
+      "school prayer",
+      "church and state",
+      "separation",
+      "legal backing"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "school prayer --[has context]--> church and state --[desires]--> separation --[has property]--> legal backing",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "school prayer",
+      "religious communities",
+      "autonomy from constitution",
+      "united states"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      }
+    ],
+    "text": "school prayer --[used for]--> religious communities --[not has property]--> autonomy from constitution --[not part of]--> united states",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "religious communities",
+      "autonomy from constitution",
+      "united states",
+      "legal backing"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "religious communities --[not has property]--> autonomy from constitution --[not part of]--> united states --[desires]--> legal backing",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      7
+    ],
+    "node_attrs": [
+      "autonomy from constitution",
+      "united states",
+      "legal backing",
+      "should be allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 7
+      }
+    ],
+    "text": "autonomy from constitution --[not part of]--> united states --[desires]--> legal backing --[not desires]--> should be allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      5,
+      6,
+      4,
+      7
+    ],
+    "node_attrs": [
+      "church and state",
+      "separation",
+      "legal backing",
+      "should be allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 7
+      }
+    ],
+    "text": "church and state --[desires]--> separation --[has property]--> legal backing --[not desires]--> should be allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

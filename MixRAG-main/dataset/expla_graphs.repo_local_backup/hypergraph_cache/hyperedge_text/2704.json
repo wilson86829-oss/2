@@ -1,0 +1,4 @@
+{
+  "0": "cosmetic surgery --[capable of]--> expensive --[not capable of]--> help",
+  "1": "cosmetic surgery --[capable of]--> expensive --[not has context]--> people can afford"
+}

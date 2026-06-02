@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "social media",
+      "replacement",
+      "being together",
+      "long distance"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not used for",
+        "dst": 4
+      }
+    ],
+    "text": "social media --[is not a]--> replacement --[has context]--> being together --[not used for]--> long distance",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "social media",
+      "replacement",
+      "stay connected"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not capable of",
+        "dst": 5
+      }
+    ],
+    "text": "social media --[is not a]--> replacement --[not capable of]--> stay connected",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "social media",
+      "replacement",
+      "being together",
+      "important"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "social media --[is not a]--> replacement --[has context]--> being together --[is a]--> important",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

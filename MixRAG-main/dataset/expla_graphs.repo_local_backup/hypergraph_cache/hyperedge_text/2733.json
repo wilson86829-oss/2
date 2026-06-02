@@ -1,0 +1,5 @@
+{
+  "0": "cosmetic surgery --[capable of]--> negative --[synonym of]--> bad",
+  "1": "cosmetic surgery --[has context]--> self esteem --[has context]--> image of oneself",
+  "2": "cosmetic surgery --[not capable of]--> positive --[synonym of]--> good"
+}

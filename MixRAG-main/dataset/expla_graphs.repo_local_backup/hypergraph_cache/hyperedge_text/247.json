@@ -1,0 +1,6 @@
+{
+  "0": "women --[has subevent]--> can do --[has context]--> anything --[has context]--> serve in combat",
+  "1": "women --[desires]--> military --[desires]--> equal gender treatment",
+  "2": "can do --[has context]--> anything --[has context]--> serve in combat --[desires]--> equal gender treatment",
+  "3": "men --[has subevent]--> can do --[has context]--> anything --[has context]--> serve in combat"
+}

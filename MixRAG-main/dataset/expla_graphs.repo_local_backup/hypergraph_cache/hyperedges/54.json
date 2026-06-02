@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "bad financial decisions",
+      "people go broke",
+      "destroy life",
+      "allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "bad financial decisions --[causes]--> people go broke --[capable of]--> destroy life --[not desires]--> allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "algorithmic trading",
+      "not educated",
+      "bad financial decisions",
+      "people go broke"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "algorithmic trading --[not used for]--> not educated --[has subevent]--> bad financial decisions --[causes]--> people go broke",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "not educated",
+      "bad financial decisions",
+      "people go broke",
+      "destroy life"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      }
+    ],
+    "text": "not educated --[has subevent]--> bad financial decisions --[causes]--> people go broke --[capable of]--> destroy life",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

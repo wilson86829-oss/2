@@ -1,0 +1,7 @@
+{
+  "0": "meaningful --[not has property]--> no purpose --[synonym of]--> meaningless --[not part of]--> commitment",
+  "1": "no purpose --[synonym of]--> meaningless --[not part of]--> commitment --[created by]--> weddings",
+  "2": "commitment --[created by]--> weddings --[synonym of]--> marriage --[desires]--> participants",
+  "3": "weddings --[synonym of]--> marriage --[desires]--> participants --[desires]--> purposivness",
+  "4": "meaningless --[not part of]--> commitment --[created by]--> weddings --[synonym of]--> marriage"
+}

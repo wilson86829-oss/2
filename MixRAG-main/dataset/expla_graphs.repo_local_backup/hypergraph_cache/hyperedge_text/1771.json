@@ -1,0 +1,5 @@
+{
+  "0": "students --[capable of]--> grown up --[capable of]--> punished --[synonym of]--> held accountable",
+  "1": "students --[capable of]--> grown up --[synonym of]--> mature enough",
+  "2": "grown up --[capable of]--> punished --[synonym of]--> held accountable --[has context]--> actions"
+}

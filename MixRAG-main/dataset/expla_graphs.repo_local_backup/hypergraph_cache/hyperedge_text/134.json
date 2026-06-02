@@ -1,0 +1,7 @@
+{
+  "0": "targeting killings --[has property]--> precision --[has property]--> effective --[used for]--> certain circumstances",
+  "1": "targeting killings --[desires]--> certain circumstances --[has property]--> ethical grey area --[part of]--> war",
+  "2": "effective --[used for]--> certain circumstances --[has property]--> ethical grey area --[part of]--> war",
+  "3": "precision --[has property]--> effective --[used for]--> certain circumstances --[has property]--> ethical grey area",
+  "4": "certain circumstances --[has property]--> ethical grey area --[part of]--> war --[desires]--> stop threats"
+}

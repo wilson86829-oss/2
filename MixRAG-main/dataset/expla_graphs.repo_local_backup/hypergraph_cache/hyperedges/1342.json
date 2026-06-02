@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      6,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "any age person",
+      "repairs damage",
+      "reconstructive surgery",
+      "cosmetic surgery"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      }
+    ],
+    "text": "any age person --[desires]--> repairs damage --[created by]--> reconstructive surgery --[part of]--> cosmetic surgery",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      6,
+      2
+    ],
+    "node_attrs": [
+      "traumatic accidents",
+      "significant facial disfiguration",
+      "repairs damage",
+      "reconstructive surgery"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 2
+      }
+    ],
+    "text": "traumatic accidents --[capable of]--> significant facial disfiguration --[desires]--> repairs damage --[created by]--> reconstructive surgery",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      6,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "significant facial disfiguration",
+      "repairs damage",
+      "reconstructive surgery",
+      "cosmetic surgery"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      }
+    ],
+    "text": "significant facial disfiguration --[desires]--> repairs damage --[created by]--> reconstructive surgery --[part of]--> cosmetic surgery",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

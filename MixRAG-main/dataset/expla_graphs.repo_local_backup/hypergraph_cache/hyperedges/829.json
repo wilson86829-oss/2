@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "private military companies",
+      "mercenaries",
+      "stay around",
+      "unsavory war acts"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "made of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      }
+    ],
+    "text": "private military companies --[made of]--> mercenaries --[desires]--> stay around --[has subevent]--> unsavory war acts",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "mercenaries",
+      "stay around",
+      "unsavory war acts",
+      "necessary in war"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "mercenaries --[desires]--> stay around --[has subevent]--> unsavory war acts --[has property]--> necessary in war",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "stay around",
+      "unsavory war acts",
+      "necessary in war",
+      "death"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "stay around --[has subevent]--> unsavory war acts --[has property]--> necessary in war --[has context]--> death",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "stay around",
+      "unsavory war acts",
+      "necessary in war",
+      "moral grey area"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 6
+      }
+    ],
+    "text": "stay around --[has subevent]--> unsavory war acts --[has property]--> necessary in war --[has subevent]--> moral grey area",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "unsavory war acts",
+      "necessary in war",
+      "moral grey area",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not desires",
+        "dst": 7
+      }
+    ],
+    "text": "unsavory war acts --[has property]--> necessary in war --[has subevent]--> moral grey area --[not desires]--> banned",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

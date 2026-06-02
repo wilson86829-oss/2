@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "surrogate",
+      "makes money",
+      "working",
+      "carry a child"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "made of",
+        "dst": 2
+      }
+    ],
+    "text": "surrogate --[capable of]--> makes money --[has context]--> working --[made of]--> carry a child",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "surrogate",
+      "working",
+      "carry a child"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "made of",
+        "dst": 2
+      }
+    ],
+    "text": "surrogate --[not capable of]--> working --[made of]--> carry a child",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,22 @@
+Fastest expert2 path (seed 3 canary)
+====================================
+
+Stage 1: Code review only (no GPU).
+
+Stage 2 smoke (seed 3, 2 batches):
+  python scripts/expert2_fast_screen.py --mode smoke --seed 3 --smoke_batches 2 \
+    --hypermixrag_preset paper_track --batch_size 5 --gnn_k 2 --candidate_id <id>
+
+Stage 3 ultra-short proxy (seed 3, train batch cap, no test):
+  python scripts/expert2_fast_screen.py --mode proxy --seed 3 \
+    --proxy_max_train_batches 100 \
+    [--proxy_max_val_batches N]  # 0 = full val
+    --hypermixrag_preset paper_track --batch_size 5 --gnn_k 2 --candidate_id <id>
+
+Ranking: same proxy_max_train_batches and val cap for all candidates; pick lowest val_loss_mean.
+
+Reference (different budget — do not compare numerically to cap-100 proxy):
+  paper_track seed 3, full first-epoch val ≈ 0.28394045298163956
+  (explagraphs_bs5_determinism_20260403_191812 determinism_pack.log)
+
+Stage 4+: full train.py seed 3 only for the single best candidate; then seed 0 only if seed 3 Test Acc beats current paper_track seed 3.

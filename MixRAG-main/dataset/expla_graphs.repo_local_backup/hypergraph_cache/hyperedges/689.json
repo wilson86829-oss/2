@@ -1,0 +1,25 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1
+    ],
+    "node_attrs": [
+      "these shows",
+      "preventing criminals"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 1
+      }
+    ],
+    "text": "these shows --[not capable of]--> preventing criminals",
+    "type": "reasoning_chain",
+    "score": 0.0,
+    "anchor": "neither",
+    "has_bridge": false
+  }
+]

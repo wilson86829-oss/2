@@ -1,0 +1,7 @@
+{
+  "0": "executive --[has property]--> very well paid --[has context]--> more than needed --[antonym of]--> needs to survive",
+  "1": "executive --[has property]--> very well paid --[has context]--> more than needed --[receives action]--> more money",
+  "2": "executive --[has property]--> very well paid --[has subevent]--> amount of money",
+  "3": "more than needed --[receives action]--> more money --[not capable of]--> providing incentive --[capable of]--> better quality leadership",
+  "4": "very well paid --[has context]--> more than needed --[receives action]--> more money --[not capable of]--> providing incentive"
+}

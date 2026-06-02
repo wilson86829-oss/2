@@ -1,0 +1,6 @@
+{
+  "0": "citizens --[desires]--> safety --[synonym of]--> protected --[created by]--> targeted killing",
+  "1": "protected --[created by]--> targeted killing --[causes]--> minimize war casualties --[is a]--> need",
+  "2": "targeted killing --[causes]--> minimize war casualties --[is a]--> need --[desires]--> should not ban",
+  "3": "safety --[synonym of]--> protected --[created by]--> targeted killing --[causes]--> minimize war casualties"
+}

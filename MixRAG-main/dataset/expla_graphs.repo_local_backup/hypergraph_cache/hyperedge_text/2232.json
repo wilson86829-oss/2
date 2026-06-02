@@ -1,0 +1,6 @@
+{
+  "0": "company --[has property]--> executives --[has property]--> already high pay --[not has property]--> be paid more",
+  "1": "executives --[has property]--> already high pay --[not has property]--> be paid more --[synonym of]--> be compensated more",
+  "2": "company --[has property]--> workers --[has property]--> do most work --[has context]--> be paid more",
+  "3": "workers --[has property]--> do most work --[has context]--> be paid more --[synonym of]--> be compensated more"
+}

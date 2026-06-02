@@ -1,0 +1,99 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      5,
+      4
+    ],
+    "node_attrs": [
+      "women",
+      "females",
+      "discriminated against"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "women --[synonym of]--> females --[desires]--> discriminated against",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "node_attrs": [
+      "women",
+      "fighting in combat",
+      "military combat",
+      "leave her family"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 1
+      }
+    ],
+    "text": "women --[not used for]--> fighting in combat --[synonym of]--> military combat --[desires]--> leave her family",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "women",
+      "fighting in combat",
+      "discriminated against"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "women --[not used for]--> fighting in combat --[has context]--> discriminated against",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

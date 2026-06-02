@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "freedom of religion",
+      "united states constitution",
+      "people",
+      "any religion"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "freedom of religion --[has context]--> united states constitution --[used for]--> people --[desires]--> any religion",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "any religion",
+      "whatever religion",
+      "choices",
+      "able to be"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "created by",
+        "dst": 6
+      }
+    ],
+    "text": "any religion --[synonym of]--> whatever religion --[desires]--> choices --[created by]--> able to be",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "whatever religion",
+      "choices",
+      "able to be",
+      "freedom"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "created by",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "desires",
+        "dst": 7
+      }
+    ],
+    "text": "whatever religion --[desires]--> choices --[created by]--> able to be --[desires]--> freedom",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "united states constitution",
+      "people",
+      "any religion",
+      "whatever religion"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "united states constitution --[used for]--> people --[desires]--> any religion --[synonym of]--> whatever religion",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "people",
+      "any religion",
+      "whatever religion",
+      "choices"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "people --[desires]--> any religion --[synonym of]--> whatever religion --[desires]--> choices",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

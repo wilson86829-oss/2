@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "already die",
+      "our prison system",
+      "killing criminals",
+      "bad"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "already die --[at location]--> our prison system --[causes]--> killing criminals --[is a]--> bad",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "many innocent people",
+      "already die",
+      "our prison system",
+      "killing criminals"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "at location",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "many innocent people --[receives action]--> already die --[at location]--> our prison system --[causes]--> killing criminals",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "capital punishment",
+      "killing criminals",
+      "bad"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "capital punishment --[is a]--> killing criminals --[is a]--> bad",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

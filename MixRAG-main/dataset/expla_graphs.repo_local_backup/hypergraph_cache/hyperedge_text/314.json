@@ -1,0 +1,4 @@
+{
+  "0": "factory farming --[has property]--> unhealthy --[not created by]--> good treatment --[not used for]--> animals",
+  "1": "unhealthy --[not created by]--> good treatment --[not used for]--> animals --[receives action]--> abusive farming condition"
+}

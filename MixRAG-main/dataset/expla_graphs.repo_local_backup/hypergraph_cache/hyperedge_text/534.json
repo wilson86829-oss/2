@@ -1,0 +1,7 @@
+{
+  "0": "behave better --[has context]--> schools --[desires]--> discipline --[created by]--> zero tolerance",
+  "1": "zero tolerance --[used for]--> poor behavior --[has context]--> children --[has property]--> need consequences",
+  "2": "schools --[desires]--> discipline --[created by]--> zero tolerance --[used for]--> poor behavior",
+  "3": "discipline --[created by]--> zero tolerance --[used for]--> poor behavior --[has context]--> children",
+  "4": "poor behavior --[has context]--> children --[has property]--> need consequences --[has context]--> boundaries"
+}

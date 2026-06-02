@@ -1,0 +1,6 @@
+{
+  "0": "whaling --[synonym of]--> hunt whales --[part of]--> most hunting --[desires]--> sport",
+  "1": "whaling --[synonym of]--> hunt whales --[part of]--> most hunting --[not desires]--> meat",
+  "2": "whaling --[synonym of]--> hunt whales --[is a]--> necessary",
+  "3": "hunt whales --[part of]--> most hunting --[desires]--> sport --[not part of]--> killing for fun"
+}

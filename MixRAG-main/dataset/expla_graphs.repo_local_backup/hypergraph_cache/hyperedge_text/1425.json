@@ -1,0 +1,5 @@
+{
+  "0": "assisted suicide --[used for]--> the dying party --[receives action]--> has chosen --[receives action]--> has consented",
+  "1": "the dying party --[receives action]--> has chosen --[receives action]--> has consented --[causes]--> ruling out murder",
+  "2": "has chosen --[receives action]--> has consented --[causes]--> ruling out murder --[antonym of]--> murder"
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "kids",
+      "foster care",
+      "destroy family"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "kids --[not desires]--> foster care --[capable of]--> destroy family",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "kids",
+      "foster care",
+      "harm"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      }
+    ],
+    "text": "kids --[not desires]--> foster care --[causes]--> harm",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      0,
+      4
+    ],
+    "node_attrs": [
+      "kids",
+      "foster care",
+      "family experience"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "kids --[not desires]--> foster care --[not desires]--> family experience",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

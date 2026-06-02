@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      4,
+      3,
+      2
+    ],
+    "node_attrs": [
+      "military",
+      "equal opportunity employer",
+      "women",
+      "advantages"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 2
+      }
+    ],
+    "text": "military --[has context]--> equal opportunity employer --[desires]--> women --[has property]--> advantages",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "node_attrs": [
+      "military",
+      "diverse efforts",
+      "advantages",
+      "many areas"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "military --[has property]--> diverse efforts --[causes]--> advantages --[has context]--> many areas",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      2,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "women",
+      "advantages",
+      "many areas",
+      "men"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not used for",
+        "dst": 6
+      }
+    ],
+    "text": "women --[has property]--> advantages --[has context]--> many areas --[not used for]--> men",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      3,
+      2,
+      5
+    ],
+    "node_attrs": [
+      "equal opportunity employer",
+      "women",
+      "advantages",
+      "many areas"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "equal opportunity employer --[desires]--> women --[has property]--> advantages --[has context]--> many areas",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "diverse efforts",
+      "advantages",
+      "many areas",
+      "men"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not used for",
+        "dst": 6
+      }
+    ],
+    "text": "diverse efforts --[causes]--> advantages --[has context]--> many areas --[not used for]--> men",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

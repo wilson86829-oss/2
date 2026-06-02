@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "foster parent",
+      "foster home",
+      "abuse",
+      "good homes"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "at location",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has context",
+        "dst": 2
+      }
+    ],
+    "text": "foster parent --[at location]--> foster home --[capable of]--> abuse --[not has context]--> good homes",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "child",
+      "abuse",
+      "good homes"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has context",
+        "dst": 2
+      }
+    ],
+    "text": "child --[receives action]--> abuse --[not has context]--> good homes",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

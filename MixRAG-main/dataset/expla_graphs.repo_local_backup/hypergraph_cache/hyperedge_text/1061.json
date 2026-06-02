@@ -1,0 +1,4 @@
+{
+  "0": "telemarketing --[causes]--> scamming --[receives action]--> banned --[not used for]--> other source",
+  "1": "scamming --[receives action]--> banned --[not used for]--> other source --[not capable of]--> limits peoples say"
+}

@@ -1,0 +1,6 @@
+{
+  "0": "jail --[created by]--> sentencing --[capable of]--> mistakes --[used for]--> innocent people",
+  "1": "sentencing --[capable of]--> mistakes --[used for]--> innocent people --[receives action]--> sent to jail",
+  "2": "jail --[made of]--> people --[part of]--> inhumane conditions",
+  "3": "mistakes --[used for]--> innocent people --[receives action]--> sent to jail --[capable of]--> inhumane conditions"
+}

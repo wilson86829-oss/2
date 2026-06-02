@@ -1,0 +1,6 @@
+{
+  "0": "cosmetic surgery --[capable of]--> altering looks --[capable of]--> addiction --[capable of]--> ruined self esteem",
+  "1": "ruined self esteem --[causes]--> depression --[desires]--> prevention --[created by]--> banned",
+  "2": "altering looks --[capable of]--> addiction --[capable of]--> ruined self esteem --[causes]--> depression",
+  "3": "addiction --[capable of]--> ruined self esteem --[causes]--> depression --[desires]--> prevention"
+}

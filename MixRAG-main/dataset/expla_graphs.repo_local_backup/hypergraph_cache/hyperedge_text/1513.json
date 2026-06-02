@@ -1,0 +1,5 @@
+{
+  "0": "targeted killing --[part of]--> all killing --[has property]--> take a life --[is a]--> murder",
+  "1": "all killing --[has property]--> take a life --[is a]--> murder --[is a]--> wrong",
+  "2": "take a life --[is a]--> murder --[is a]--> wrong --[not desires]--> allowed"
+}

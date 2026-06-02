@@ -1,0 +1,5 @@
+{
+  "0": "cannabis --[not has context]--> addiction --[has context]--> health --[desires]--> medical care",
+  "1": "addiction --[has context]--> health --[desires]--> medical care --[desires]--> legalizing cannabis",
+  "2": "health --[desires]--> medical care --[desires]--> legalizing cannabis --[causes]--> innovations in treatment"
+}

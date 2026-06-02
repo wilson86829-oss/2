@@ -1,0 +1,4 @@
+{
+  "0": "child actors --[capable of]--> misbehave --[has context]--> well monitored",
+  "1": "child actors --[capable of]--> misbehave --[not capable of]--> well educated"
+}

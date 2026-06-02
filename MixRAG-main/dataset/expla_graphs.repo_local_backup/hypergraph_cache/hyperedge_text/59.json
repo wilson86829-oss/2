@@ -1,0 +1,6 @@
+{
+  "0": "allowance --[has subevent]--> cause problems --[has subevent]--> loss of resources --[not desires]--> should make allowance",
+  "1": "glitches --[causes]--> delay progress --[not desires]--> allowance --[has subevent]--> cause problems",
+  "2": "computers --[has property]--> glitches --[causes]--> delay progress --[not desires]--> allowance",
+  "3": "delay progress --[not desires]--> allowance --[has subevent]--> cause problems --[has subevent]--> loss of resources"
+}

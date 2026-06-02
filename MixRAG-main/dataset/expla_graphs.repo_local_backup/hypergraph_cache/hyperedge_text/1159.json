@@ -1,0 +1,5 @@
+{
+  "0": "some roles --[has context]--> designed for children --[desires]--> played by children --[has context]--> should be allowed",
+  "1": "designed for children --[desires]--> played by children --[has context]--> should be allowed --[causes]--> continue to allow",
+  "2": "child actors --[capable of]--> happy --[desires]--> continue to allow"
+}

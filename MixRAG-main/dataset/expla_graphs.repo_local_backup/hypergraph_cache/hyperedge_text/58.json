@@ -1,0 +1,7 @@
+{
+  "0": "autonomous cars --[capable of]--> programming error --[synonym of]--> malfunction --[causes]--> global problems",
+  "1": "malfunction --[causes]--> global problems --[created by]--> simple glitch --[is a]--> dangerous",
+  "2": "global problems --[created by]--> simple glitch --[is a]--> dangerous --[desires]--> no autonomous cars",
+  "3": "autonomous cars --[made of]--> automated computer systems --[has subevent]--> simple glitch --[is a]--> dangerous",
+  "4": "automated computer systems --[has subevent]--> simple glitch --[is a]--> dangerous --[desires]--> no autonomous cars"
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "peace and order",
+      "maintain society",
+      "peaceful"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 5
+      }
+    ],
+    "text": "peace and order --[capable of]--> maintain society --[part of]--> peaceful",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "government",
+      "anarchy",
+      "peaceful"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "antonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is not a",
+        "dst": 5
+      }
+    ],
+    "text": "government --[antonym of]--> anarchy --[is not a]--> peaceful",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      6
+    ],
+    "node_attrs": [
+      "government",
+      "required",
+      "necessary"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "government --[is a]--> required --[synonym of]--> necessary",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "0": "changed by dialogue --[used for]--> government --[capable of]--> improvement --[not desires]--> ignored",
+  "1": "bad government --[causes]--> bad policies --[capable of]--> changed by dialogue --[used for]--> government",
+  "2": "changed by dialogue --[used for]--> government --[capable of]--> improvement --[desires]--> dealt with",
+  "3": "bad policies --[capable of]--> changed by dialogue --[used for]--> government --[capable of]--> improvement"
+}

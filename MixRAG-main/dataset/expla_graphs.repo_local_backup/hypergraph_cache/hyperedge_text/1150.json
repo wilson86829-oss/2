@@ -1,0 +1,4 @@
+{
+  "0": "child actors --[capable of]--> make decisions --[capable of]--> allowed to work",
+  "1": "child actors --[has context]--> guardians managing contracts --[has property]--> allowed to work"
+}

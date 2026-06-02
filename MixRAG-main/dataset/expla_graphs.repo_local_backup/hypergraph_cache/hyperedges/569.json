@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "null policy",
+      "void strategy",
+      "secure environment",
+      "young to evolve"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "null policy --[synonym of]--> void strategy --[capable of]--> secure environment --[capable of]--> young to evolve",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      0,
+      3
+    ],
+    "node_attrs": [
+      "null policy",
+      "void strategy",
+      "educational institutions"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "null policy --[synonym of]--> void strategy --[has context]--> educational institutions",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

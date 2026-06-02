@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      4,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "intellectual property",
+      "important for development",
+      "should be encouraged",
+      "protected from theft"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "intellectual property --[has property]--> important for development --[has property]--> should be encouraged --[created by]--> protected from theft",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "important for development",
+      "should be encouraged",
+      "protected from theft",
+      "protected"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "important for development --[has property]--> should be encouraged --[created by]--> protected from theft --[is a]--> protected",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

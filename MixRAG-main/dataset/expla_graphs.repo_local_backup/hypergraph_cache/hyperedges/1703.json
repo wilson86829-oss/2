@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "controlling",
+      "church of scientology",
+      "good religion"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      }
+    ],
+    "text": "controlling --[not part of]--> church of scientology --[has context]--> good religion",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "scientology",
+      "church of scientology",
+      "good religion"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      }
+    ],
+    "text": "scientology --[synonym of]--> church of scientology --[has context]--> good religion",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

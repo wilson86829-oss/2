@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "algorithmic trading",
+      "advanced technology",
+      "everyone has access",
+      "fair"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "made of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      }
+    ],
+    "text": "algorithmic trading --[made of]--> advanced technology --[not has property]--> everyone has access --[not part of]--> fair",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

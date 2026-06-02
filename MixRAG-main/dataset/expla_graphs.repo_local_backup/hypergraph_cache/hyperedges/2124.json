@@ -1,0 +1,25 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1
+    ],
+    "node_attrs": [
+      "zero-tolerance policies",
+      "no second chances"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      }
+    ],
+    "text": "zero-tolerance policies --[has property]--> no second chances",
+    "type": "reasoning_chain",
+    "score": 0.0,
+    "anchor": "neither",
+    "has_bridge": false
+  }
+]

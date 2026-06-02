@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "olympics",
+      "boring",
+      "waning in popularity",
+      "low viewer attention"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      }
+    ],
+    "text": "olympics --[is a]--> boring --[causes]--> waning in popularity --[causes]--> low viewer attention",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      2,
+      3,
+      6
+    ],
+    "node_attrs": [
+      "low viewer attention",
+      "no money",
+      "not being held",
+      "done"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "low viewer attention --[causes]--> no money --[capable of]--> not being held --[synonym of]--> done",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      4,
+      5,
+      2
+    ],
+    "node_attrs": [
+      "boring",
+      "waning in popularity",
+      "low viewer attention",
+      "no money"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 2
+      }
+    ],
+    "text": "boring --[causes]--> waning in popularity --[causes]--> low viewer attention --[causes]--> no money",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "waning in popularity",
+      "low viewer attention",
+      "no money",
+      "not being held"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "waning in popularity --[causes]--> low viewer attention --[causes]--> no money --[capable of]--> not being held",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

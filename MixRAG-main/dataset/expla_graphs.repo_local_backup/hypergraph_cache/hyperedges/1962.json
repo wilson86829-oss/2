@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "private schools",
+      "businesses",
+      "profit",
+      "lowered"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "private schools --[has context]--> businesses --[desires]--> profit --[not desires]--> lowered",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "tuition",
+      "profit",
+      "lowered"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "tuition --[used for]--> profit --[not desires]--> lowered",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

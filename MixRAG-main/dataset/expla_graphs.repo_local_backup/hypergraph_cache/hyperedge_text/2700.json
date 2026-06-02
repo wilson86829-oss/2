@@ -1,0 +1,7 @@
+{
+  "0": "cosmetic surgery --[capable of]--> looking more normal --[causes]--> better self image --[is not a]--> bad",
+  "1": "cosmetic surgery --[capable of]--> looking more normal --[causes]--> better self image --[part of]--> self image health",
+  "2": "disfigured people --[receives action]--> cosmetic surgery --[capable of]--> looking more normal --[causes]--> better self image",
+  "3": "cosmetic surgery --[capable of]--> looking more normal --[causes]--> better self image --[has property]--> better thoughts",
+  "4": "looking more normal --[causes]--> better self image --[has property]--> better thoughts --[has context]--> brain"
+}

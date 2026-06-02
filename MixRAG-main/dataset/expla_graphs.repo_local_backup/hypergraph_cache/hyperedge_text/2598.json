@@ -1,0 +1,6 @@
+{
+  "0": "need help --[created by]--> certain programs --[has context]--> government assistance --[not created by]--> certain regimes",
+  "1": "government assistance --[not created by]--> certain regimes --[capable of]--> oppression --[used for]--> the poor",
+  "2": "vulnerable --[has property]--> need help --[created by]--> certain programs --[has context]--> government assistance",
+  "3": "certain programs --[has context]--> government assistance --[not created by]--> certain regimes --[capable of]--> oppression"
+}

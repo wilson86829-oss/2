@@ -1,0 +1,7 @@
+{
+  "0": "sex --[has property]--> female --[capable of]--> bearing children --[synonym of]--> harbingers of life",
+  "1": "bearing children --[synonym of]--> harbingers of life --[has property]--> essential society --[has property]--> more value",
+  "2": "sex --[has property]--> male --[not capable of]--> bearing children --[synonym of]--> harbingers of life",
+  "3": "female --[capable of]--> bearing children --[synonym of]--> harbingers of life --[has property]--> essential society",
+  "4": "male --[not capable of]--> bearing children --[synonym of]--> harbingers of life --[has property]--> essential society"
+}

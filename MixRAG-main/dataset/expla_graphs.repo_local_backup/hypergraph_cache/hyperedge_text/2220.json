@@ -1,0 +1,7 @@
+{
+  "0": "executives --[has property]--> hard work --[desires]--> compensating --[part of]--> income",
+  "1": "responsible for company --[capable of]--> successful company --[desires]--> compensating --[part of]--> income",
+  "2": "executives --[has property]--> hard work --[desires]--> compensating --[has context]--> greatly",
+  "3": "executives --[has property]--> responsible for company --[capable of]--> successful company --[desires]--> compensating",
+  "4": "responsible for company --[capable of]--> successful company --[desires]--> compensating --[has context]--> greatly"
+}

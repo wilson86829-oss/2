@@ -1,0 +1,25 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1
+    ],
+    "node_attrs": [
+      "uniforms",
+      "variety of situations"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      }
+    ],
+    "text": "uniforms --[used for]--> variety of situations",
+    "type": "reasoning_chain",
+    "score": 0.0,
+    "anchor": "neither",
+    "has_bridge": false
+  }
+]

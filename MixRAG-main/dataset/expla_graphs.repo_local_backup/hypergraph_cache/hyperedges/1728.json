@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "holocaust",
+      "millions of deaths",
+      "crime"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "holocaust --[causes]--> millions of deaths --[is a]--> crime",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      2
+    ],
+    "node_attrs": [
+      "denying the holocaust",
+      "holocaust denial",
+      "crime"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "denying the holocaust --[synonym of]--> holocaust denial --[is a]--> crime",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

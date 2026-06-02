@@ -1,0 +1,6 @@
+{
+  "0": "austerity --[capable of]--> spending cuts --[capable of]--> create budget surplus --[used for]--> lowers debt",
+  "1": "austerity --[capable of]--> tax increases --[capable of]--> create budget surplus --[used for]--> lowers debt",
+  "2": "spending cuts --[capable of]--> create budget surplus --[used for]--> lowers debt --[is not a]--> useless",
+  "3": "tax increases --[capable of]--> create budget surplus --[used for]--> lowers debt --[is not a]--> useless"
+}

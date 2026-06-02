@@ -1,0 +1,7 @@
+{
+  "0": "other farming practices --[capable of]--> replace --[has subevent]--> factory farming --[causes]--> if banned",
+  "1": "other farming practices --[capable of]--> replace --[has subevent]--> factory farming --[desires]--> banned",
+  "2": "factory farming --[causes]--> if banned --[capable of]--> have no impact --[has subevent]--> on food supply",
+  "3": "replace --[has subevent]--> factory farming --[causes]--> if banned --[capable of]--> have no impact",
+  "4": "replace --[has subevent]--> factory farming --[causes]--> if banned --[synonym of]--> banned"
+}

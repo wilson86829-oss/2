@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "reductions",
+      "increase",
+      "moral codes"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      }
+    ],
+    "text": "reductions --[antonym of]--> increase --[has context]--> moral codes",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "reductions",
+      "increase",
+      "ethics and values"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "reductions --[antonym of]--> increase --[has context]--> ethics and values",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

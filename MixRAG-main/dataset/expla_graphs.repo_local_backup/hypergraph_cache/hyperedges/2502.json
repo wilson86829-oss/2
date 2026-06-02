@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "minority of population",
+      "religion",
+      "dominant social norms",
+      "adopt"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "minority of population --[not desires]--> religion --[has context]--> dominant social norms --[desires]--> adopt",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "religion",
+      "dominant social norms",
+      "adopt",
+      "acceptance"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "religion --[has context]--> dominant social norms --[desires]--> adopt --[synonym of]--> acceptance",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "atheists",
+      "minority of population",
+      "religion",
+      "dominant social norms"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "atheists --[has property]--> minority of population --[not desires]--> religion --[has context]--> dominant social norms",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "adopt",
+      "acceptance",
+      "dominant belief structure",
+      "atheism"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not part of",
+        "dst": 7
+      }
+    ],
+    "text": "adopt --[synonym of]--> acceptance --[desires]--> dominant belief structure --[not part of]--> atheism",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "dominant social norms",
+      "adopt",
+      "acceptance",
+      "dominant belief structure"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      }
+    ],
+    "text": "dominant social norms --[desires]--> adopt --[synonym of]--> acceptance --[desires]--> dominant belief structure",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

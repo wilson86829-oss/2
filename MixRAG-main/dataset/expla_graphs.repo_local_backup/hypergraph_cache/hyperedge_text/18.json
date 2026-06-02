@@ -1,0 +1,6 @@
+{
+  "0": "ailments --[desires]--> treatments --[has context]--> cannabis --[has property]--> natural",
+  "1": "treatments --[has context]--> cannabis --[has property]--> natural --[desires]--> allowed to use",
+  "2": "cannabis --[has property]--> natural --[desires]--> allowed to use --[is a]--> benefit to society",
+  "3": "natural --[desires]--> allowed to use --[is a]--> benefit to society --[has property]--> helpful"
+}

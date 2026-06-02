@@ -1,0 +1,6 @@
+{
+  "0": "school uniforms --[has property]--> wear the same --[has context]--> no distracting fashion --[not part of]--> expensive clothing",
+  "1": "wear the same --[has context]--> no distracting fashion --[not part of]--> expensive clothing --[has context]--> income inequality",
+  "2": "no distracting fashion --[not part of]--> expensive clothing --[has context]--> income inequality --[not capable of]--> confidence booster",
+  "3": "expensive clothing --[has context]--> income inequality --[not capable of]--> confidence booster --[capable of]--> reduce negative feelings"
+}

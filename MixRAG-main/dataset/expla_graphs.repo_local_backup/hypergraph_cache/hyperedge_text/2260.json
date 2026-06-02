@@ -1,0 +1,5 @@
+{
+  "0": "school uniforms --[has property]--> worn most days --[has context]--> cheaper long run --[is not a]--> too expensive",
+  "1": "school uniforms --[has property]--> last a while --[has context]--> cheaper long run --[is not a]--> too expensive",
+  "2": "cheaper --[part of]--> cheaper long run --[is not a]--> too expensive"
+}

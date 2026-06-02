@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "celebrate cisgender",
+      "ostracize other people",
+      "bad for society",
+      "harmful"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "celebrate cisgender --[causes]--> ostracize other people --[capable of]--> bad for society --[has context]--> harmful",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "celebrate cisgender",
+      "bad for society",
+      "harmful"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "celebrate cisgender --[has context]--> bad for society --[has context]--> harmful",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

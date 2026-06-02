@@ -1,0 +1,5 @@
+{
+  "0": "people --[is a]--> missionaries --[part of]--> missionary work --[capable of]--> benefit missionaries",
+  "1": "people --[is a]--> missionaries --[part of]--> missionary work --[not capable of]--> benefit others",
+  "2": "people --[is a]--> missionaries --[synonym of]--> missionary workers"
+}

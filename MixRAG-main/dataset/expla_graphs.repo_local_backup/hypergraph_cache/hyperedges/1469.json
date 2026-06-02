@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "algorithmic trading",
+      "decent technology",
+      "relatively cheap",
+      "everyone can afford"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "algorithmic trading --[part of]--> decent technology --[has context]--> relatively cheap --[capable of]--> everyone can afford",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "high speed technology",
+      "decent technology",
+      "relatively cheap",
+      "everyone can afford"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "high speed technology --[part of]--> decent technology --[has context]--> relatively cheap --[capable of]--> everyone can afford",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "0": "more traffic --[created by]--> olympic games --[not causes]--> augment roads infrastructure --[not part of]--> vast investment",
+  "1": "olympic games --[not causes]--> augment roads infrastructure --[not part of]--> vast investment --[has context]--> global over local",
+  "2": "local economies --[not desires]--> more traffic --[created by]--> olympic games --[not causes]--> augment roads infrastructure",
+  "3": "augment roads infrastructure --[not part of]--> vast investment --[has context]--> global over local --[is not a]--> benefit"
+}

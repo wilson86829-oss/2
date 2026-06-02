@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "austerity",
+      "government spends",
+      "reduce hardship",
+      "help with needs"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "antonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      }
+    ],
+    "text": "austerity --[antonym of]--> government spends --[capable of]--> reduce hardship --[has subevent]--> help with needs",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "government spends",
+      "reduce hardship",
+      "help with needs",
+      "the poor"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "government spends --[capable of]--> reduce hardship --[has subevent]--> help with needs --[has context]--> the poor",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "reduce hardship",
+      "help with needs",
+      "the poor",
+      "adequate resources"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "reduce hardship --[has subevent]--> help with needs --[has context]--> the poor --[desires]--> adequate resources",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      5,
+      0
+    ],
+    "node_attrs": [
+      "many nations",
+      "multi-party system",
+      "many options",
+      "accomplish"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 0
+      }
+    ],
+    "text": "many nations --[has property]--> multi-party system --[capable of]--> many options --[capable of]--> accomplish",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      0,
+      6
+    ],
+    "node_attrs": [
+      "multi-party system",
+      "many options",
+      "accomplish",
+      "nothing gets accomplished"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "antonym of",
+        "dst": 6
+      }
+    ],
+    "text": "multi-party system --[capable of]--> many options --[capable of]--> accomplish --[antonym of]--> nothing gets accomplished",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "multi-party system",
+      "many options",
+      "accomplish",
+      "political goals"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      }
+    ],
+    "text": "multi-party system --[capable of]--> many options --[capable of]--> accomplish --[has property]--> political goals",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      5,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "many options",
+      "accomplish",
+      "political goals",
+      "system"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      }
+    ],
+    "text": "many options --[capable of]--> accomplish --[has property]--> political goals --[part of]--> system",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

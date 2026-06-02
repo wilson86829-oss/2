@@ -1,0 +1,6 @@
+{
+  "0": "repaid from wages --[has subevent]--> wages --[has property]--> wages have stagnated --[not capable of]--> repay loans",
+  "1": "student loans --[has property]--> debt owing --[has property]--> repaid from wages --[has subevent]--> wages",
+  "2": "work harder --[causes]--> no increase wages --[created by]--> wages have stagnated --[not capable of]--> repay loans",
+  "3": "debt owing --[has property]--> repaid from wages --[has subevent]--> wages --[has property]--> wages have stagnated"
+}

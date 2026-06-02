@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "marriage",
+      "people showing commitment",
+      "modern times",
+      "relevant"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "marriage --[part of]--> people showing commitment --[part of]--> modern times --[has context]--> relevant",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "marriage",
+      "people showing commitment",
+      "modern times",
+      "outdated"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is not a",
+        "dst": 3
+      }
+    ],
+    "text": "marriage --[part of]--> people showing commitment --[part of]--> modern times --[is not a]--> outdated",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "people",
+      "marriage",
+      "people showing commitment",
+      "modern times"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      }
+    ],
+    "text": "people --[desires]--> marriage --[part of]--> people showing commitment --[part of]--> modern times",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      5,
+      0,
+      1,
+      6
+    ],
+    "node_attrs": [
+      "people",
+      "marriage",
+      "people showing commitment",
+      "historic times"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 6
+      }
+    ],
+    "text": "people --[desires]--> marriage --[part of]--> people showing commitment --[part of]--> historic times",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

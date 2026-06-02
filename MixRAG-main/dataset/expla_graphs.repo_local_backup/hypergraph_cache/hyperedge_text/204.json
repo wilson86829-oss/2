@@ -1,0 +1,6 @@
+{
+  "0": "many --[not has context]--> combat roles --[desires]--> few female candidates --[not has subevent]--> placed in combat",
+  "1": "women --[has property]--> jobs available --[has property]--> many --[not has context]--> combat roles",
+  "2": "jobs available --[has property]--> many --[not has context]--> combat roles --[desires]--> few female candidates",
+  "3": "combat roles --[desires]--> few female candidates --[not has subevent]--> placed in combat --[not desires]--> allowed"
+}

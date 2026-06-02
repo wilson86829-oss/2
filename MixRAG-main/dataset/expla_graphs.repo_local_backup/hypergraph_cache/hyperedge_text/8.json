@@ -1,0 +1,6 @@
+{
+  "0": "cannabis legalization --[has subevent]--> government oversight --[causes]--> safety --[has subevent]--> responsible cannabis use",
+  "1": "cannabis --[has property]--> medical use --[has context]--> cannabis legalization --[has subevent]--> government oversight",
+  "2": "medical use --[has context]--> cannabis legalization --[has subevent]--> government oversight --[causes]--> safety",
+  "3": "government oversight --[causes]--> safety --[has subevent]--> responsible cannabis use --[desires]--> should be legalized"
+}

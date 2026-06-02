@@ -1,0 +1,5 @@
+{
+  "0": "telemarketing --[capable of]--> people in touch --[has property]--> companies --[capable of]--> special offers",
+  "1": "people in touch --[has property]--> companies --[capable of]--> special offers --[is not a]--> annoying",
+  "2": "people in touch --[has property]--> companies --[capable of]--> special offers --[not desires]--> banned"
+}

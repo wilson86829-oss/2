@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "gender-neutral language",
+      "used widely",
+      "adopt"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "gender-neutral language --[desires]--> used widely --[synonym of]--> adopt",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "gender-neutral language",
+      "gender-oriented language",
+      "hurt",
+      "people's feelings"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "antonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "gender-neutral language --[antonym of]--> gender-oriented language --[capable of]--> hurt --[has context]--> people's feelings",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

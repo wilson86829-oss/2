@@ -1,0 +1,4 @@
+{
+  "0": "assisted suicide --[created by]--> medical personnel --[not desires]--> cure the patient --[receives action]--> stop trying",
+  "1": "medical personnel --[not desires]--> cure the patient --[receives action]--> stop trying --[is a]--> crime"
+}

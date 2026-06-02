@@ -1,0 +1,7 @@
+{
+  "0": "prayer --[at location]--> public school --[has property]--> differing beliefs --[desires]--> prayer in school",
+  "1": "public school --[has property]--> differing beliefs --[desires]--> prayer in school --[has subevent]--> right",
+  "2": "prayer in school --[has subevent]--> right --[created by]--> constitution --[causes]--> religious freedom",
+  "3": "right --[created by]--> constitution --[causes]--> religious freedom --[not desires]--> prohibit",
+  "4": "differing beliefs --[desires]--> prayer in school --[has subevent]--> right --[created by]--> constitution"
+}

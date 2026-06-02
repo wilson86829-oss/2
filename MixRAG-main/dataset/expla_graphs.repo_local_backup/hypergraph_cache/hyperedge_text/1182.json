@@ -1,0 +1,4 @@
+{
+  "0": "acting --[has property]--> skilled profession --[part of]--> high-demand profession --[not used for]--> children",
+  "1": "skilled profession --[part of]--> high-demand profession --[not used for]--> children --[part of]--> minors"
+}

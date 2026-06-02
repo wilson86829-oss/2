@@ -1,0 +1,5 @@
+{
+  "0": "television --[has property]--> variety of shows --[capable of]--> x rated --[is a]--> not for kids",
+  "1": "variety of shows --[capable of]--> x rated --[is a]--> not for kids --[has context]--> not be allowed",
+  "2": "variety of shows --[capable of]--> x rated --[is a]--> not for kids --[has subevent]--> our kids"
+}

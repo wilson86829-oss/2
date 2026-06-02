@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "american citizens",
+      "bear arms",
+      "dangerous",
+      "continue"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "american citizens --[not desires]--> bear arms --[capable of]--> dangerous --[not desires]--> continue",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "americans",
+      "american citizens",
+      "bear arms",
+      "being responsible"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has context",
+        "dst": 2
+      }
+    ],
+    "text": "americans --[part of]--> american citizens --[not desires]--> bear arms --[not has context]--> being responsible",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "americans",
+      "american citizens",
+      "bear arms",
+      "dangerous"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "americans --[part of]--> american citizens --[not desires]--> bear arms --[capable of]--> dangerous",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

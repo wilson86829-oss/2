@@ -1,0 +1,6 @@
+{
+  "0": "never been heard --[at location]--> court --[causes]--> violate human rights --[causes]--> make things worse",
+  "1": "the targets --[has subevent]--> targeted killings --[capable of]--> only --[has subevent]--> make things worse",
+  "2": "the targets --[has subevent]--> targeted killings --[receives action]--> never been heard --[at location]--> court",
+  "3": "targeted killings --[receives action]--> never been heard --[at location]--> court --[causes]--> violate human rights"
+}

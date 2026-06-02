@@ -1,0 +1,5 @@
+{
+  "0": "patients --[has property]--> unhappy --[created by]--> bad body --[receives action]--> plastic surgery",
+  "1": "unhappy --[created by]--> bad body --[receives action]--> plastic surgery --[used for]--> body",
+  "2": "bad body --[receives action]--> plastic surgery --[used for]--> body --[used for]--> self esteem"
+}

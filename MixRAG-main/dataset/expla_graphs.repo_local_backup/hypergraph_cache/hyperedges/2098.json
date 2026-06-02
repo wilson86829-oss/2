@@ -1,0 +1,166 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "zero-tolerance",
+      "children",
+      "right from wrong"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not capable of",
+        "dst": 4
+      }
+    ],
+    "text": "zero-tolerance --[not used for]--> children --[not capable of]--> right from wrong",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "zero-tolerance",
+      "children",
+      "minors",
+      "maturity"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      }
+    ],
+    "text": "zero-tolerance --[not used for]--> children --[part of]--> minors --[not capable of]--> maturity",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "children",
+      "minors",
+      "maturity",
+      "right from wrong"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "children --[part of]--> minors --[not capable of]--> maturity --[used for]--> right from wrong",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      5,
+      7
+    ],
+    "node_attrs": [
+      "zero-tolerance",
+      "punitive system",
+      "too harsh"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 7
+      }
+    ],
+    "text": "zero-tolerance --[is a]--> punitive system --[is a]--> too harsh",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      0,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "zero-tolerance",
+      "punitive system",
+      "punishment"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "zero-tolerance --[is a]--> punitive system --[synonym of]--> punishment",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

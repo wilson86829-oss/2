@@ -1,0 +1,5 @@
+{
+  "0": "use accessories --[synonym of]--> adorn with flair --[causes]--> look individual --[has context]--> can be worn",
+  "1": "school uniforms --[has property]--> plain --[causes]--> use accessories --[synonym of]--> adorn with flair",
+  "2": "plain --[causes]--> use accessories --[synonym of]--> adorn with flair --[causes]--> look individual"
+}

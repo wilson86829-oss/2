@@ -1,0 +1,7 @@
+{
+  "0": "kept out --[has property]--> harmed --[has context]--> starvation and violence --[has context]--> women and children",
+  "1": "blockades --[is a]--> illegal occupation --[has context]--> provisions --[has subevent]--> kept out",
+  "2": "illegal occupation --[has context]--> provisions --[has subevent]--> kept out --[has property]--> harmed",
+  "3": "provisions --[has subevent]--> kept out --[has property]--> harmed --[has context]--> starvation and violence",
+  "4": "harmed --[has context]--> starvation and violence --[has context]--> women and children --[desires]--> humane treatment"
+}

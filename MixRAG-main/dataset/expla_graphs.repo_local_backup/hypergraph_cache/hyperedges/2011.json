@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "being a virgin",
+      "virginity",
+      "sacred",
+      "married"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "being a virgin --[synonym of]--> virginity --[is a]--> sacred --[has property]--> married",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "being a virgin",
+      "virginity",
+      "sacred",
+      "choice"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is not a",
+        "dst": 3
+      }
+    ],
+    "text": "being a virgin --[synonym of]--> virginity --[is a]--> sacred --[is not a]--> choice",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,136 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "everyone",
+      "own a weapon",
+      "protect themselves",
+      "dangerous"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is not a",
+        "dst": 3
+      }
+    ],
+    "text": "everyone --[desires]--> own a weapon --[capable of]--> protect themselves --[is not a]--> dangerous",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "having",
+      "own a weapon",
+      "protect themselves",
+      "dangerous"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is not a",
+        "dst": 3
+      }
+    ],
+    "text": "having --[has context]--> own a weapon --[capable of]--> protect themselves --[is not a]--> dangerous",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "everyone",
+      "own a weapon",
+      "hold a weapon"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "everyone --[desires]--> own a weapon --[synonym of]--> hold a weapon",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "having",
+      "own a weapon",
+      "hold a weapon"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "having --[has context]--> own a weapon --[synonym of]--> hold a weapon",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      5,
+      2
+    ],
+    "node_attrs": [
+      "television",
+      "fun and entertaining",
+      "enjoyed by",
+      "many americans"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "television --[is a]--> fun and entertaining --[causes]--> enjoyed by --[has context]--> many americans",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "enjoyed by",
+      "many americans",
+      "traditional hobby",
+      "valuable"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      }
+    ],
+    "text": "enjoyed by --[has context]--> many americans --[is a]--> traditional hobby --[is a]--> valuable",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "fun and entertaining",
+      "enjoyed by",
+      "many americans",
+      "traditional hobby"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "fun and entertaining --[causes]--> enjoyed by --[has context]--> many americans --[is a]--> traditional hobby",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

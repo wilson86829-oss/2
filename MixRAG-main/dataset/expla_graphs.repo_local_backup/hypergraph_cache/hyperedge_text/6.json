@@ -1,0 +1,5 @@
+{
+  "0": "men --[has property]--> testosterone --[not part of]--> women --[is a]--> different",
+  "1": "combat --[desires]--> physical capabilities --[part of]--> men --[has property]--> testosterone",
+  "2": "physical capabilities --[part of]--> men --[has property]--> testosterone --[not part of]--> women"
+}

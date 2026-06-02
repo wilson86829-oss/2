@@ -1,0 +1,25 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1
+    ],
+    "node_attrs": [
+      "people",
+      "get cured"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      }
+    ],
+    "text": "people --[desires]--> get cured",
+    "type": "reasoning_chain",
+    "score": 0.0,
+    "anchor": "neither",
+    "has_bridge": false
+  }
+]

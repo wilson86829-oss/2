@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "home",
+      "child's place",
+      "stability",
+      "workforce"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not created by",
+        "dst": 4
+      }
+    ],
+    "text": "home --[is a]--> child's place --[desires]--> stability --[not created by]--> workforce",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "child's place",
+      "stability",
+      "workforce",
+      "male dominated"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      }
+    ],
+    "text": "child's place --[desires]--> stability --[not created by]--> workforce --[has subevent]--> male dominated",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "stability",
+      "workforce",
+      "male dominated",
+      "at home interchangeably"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has subevent",
+        "dst": 6
+      }
+    ],
+    "text": "stability --[not created by]--> workforce --[has subevent]--> male dominated --[not has subevent]--> at home interchangeably",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "workforce",
+      "male dominated",
+      "at home interchangeably",
+      "time tested tradition"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has subevent",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not used for",
+        "dst": 7
+      }
+    ],
+    "text": "workforce --[has subevent]--> male dominated --[not has subevent]--> at home interchangeably --[not used for]--> time tested tradition",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "mother",
+      "home",
+      "child's place",
+      "stability"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "at location",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "mother --[at location]--> home --[is a]--> child's place --[desires]--> stability",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

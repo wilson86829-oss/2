@@ -1,0 +1,5 @@
+{
+  "0": "public defenders --[capable of]--> not trustworthy --[has subevent]--> bought off --[part of]--> corruption",
+  "1": "bought off --[part of]--> corruption --[created by]--> need money --[created by]--> paid less",
+  "2": "not trustworthy --[has subevent]--> bought off --[part of]--> corruption --[created by]--> need money"
+}

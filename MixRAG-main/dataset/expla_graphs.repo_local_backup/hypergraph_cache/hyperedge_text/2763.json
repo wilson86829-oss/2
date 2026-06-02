@@ -1,0 +1,7 @@
+{
+  "0": "occur --[not at location]--> cities --[synonym of]--> metropolis --[is not a]--> crime ridden",
+  "1": "occur --[not at location]--> cities --[synonym of]--> metropolis --[is not a]--> too crowded",
+  "2": "crimes --[capable of]--> occur --[not at location]--> cities --[synonym of]--> metropolis",
+  "3": "crimes --[capable of]--> occur --[at location]--> country",
+  "4": "crimes --[capable of]--> occur --[at location]--> suburbs"
+}

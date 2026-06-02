@@ -1,0 +1,6 @@
+{
+  "0": "poor people --[desires]--> low cost foods --[not capable of]--> animal cruelty",
+  "1": "poor people --[desires]--> low cost foods --[not desires]--> banned",
+  "2": "factory farming --[capable of]--> low cost foods --[not capable of]--> animal cruelty",
+  "3": "factory farming --[capable of]--> low cost foods --[not desires]--> banned"
+}

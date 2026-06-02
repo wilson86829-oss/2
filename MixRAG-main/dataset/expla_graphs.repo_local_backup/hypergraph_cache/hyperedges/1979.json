@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "some people",
+      "homeopathic remedies",
+      "natural medicines",
+      "don't trust doctors"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "some people --[desires]--> homeopathic remedies --[has context]--> natural medicines --[used for]--> don't trust doctors",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "conventional medicine",
+      "homeopathic remedies",
+      "natural medicines",
+      "don't trust doctors"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "not has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 3
+      }
+    ],
+    "text": "conventional medicine --[not has property]--> homeopathic remedies --[has context]--> natural medicines --[used for]--> don't trust doctors",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "doctors",
+      "conventional medicine",
+      "homeopathic remedies",
+      "natural medicines"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "doctors --[desires]--> conventional medicine --[not has property]--> homeopathic remedies --[has context]--> natural medicines",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

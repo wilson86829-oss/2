@@ -1,0 +1,5 @@
+{
+  "0": "naturopathy --[is a]--> alternative medicine --[is a]--> right",
+  "1": "naturopathy --[is a]--> alternative medicine --[not capable of]--> harm anyone",
+  "2": "naturopathy --[is a]--> alternative medicine --[not desires]--> be banned"
+}

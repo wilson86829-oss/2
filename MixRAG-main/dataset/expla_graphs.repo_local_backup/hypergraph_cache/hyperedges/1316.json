@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "homeopathy",
+      "homeopathic remedies",
+      "checks quality",
+      "results available web"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "homeopathy --[causes]--> homeopathic remedies --[receives action]--> checks quality --[causes]--> results available web",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "homeopathy",
+      "homeopathic remedies",
+      "checks quality",
+      "third party watchdog"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "homeopathy --[causes]--> homeopathic remedies --[receives action]--> checks quality --[created by]--> third party watchdog",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "results available web",
+      "public knowledge",
+      "safety for users",
+      "dangerous"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "antonym of",
+        "dst": 7
+      }
+    ],
+    "text": "results available web --[causes]--> public knowledge --[causes]--> safety for users --[antonym of]--> dangerous",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      8
+    ],
+    "node_attrs": [
+      "homeopathic remedies",
+      "checks quality",
+      "third party watchdog",
+      "reputable"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 8
+      }
+    ],
+    "text": "homeopathic remedies --[receives action]--> checks quality --[created by]--> third party watchdog --[has property]--> reputable",
+    "type": "reasoning_chain",
+    "score": 7.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "homeopathic remedies",
+      "checks quality",
+      "results available web",
+      "public knowledge"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 5
+      }
+    ],
+    "text": "homeopathic remedies --[receives action]--> checks quality --[causes]--> results available web --[causes]--> public knowledge",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

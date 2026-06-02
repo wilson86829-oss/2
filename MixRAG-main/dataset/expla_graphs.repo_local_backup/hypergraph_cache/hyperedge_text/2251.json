@@ -1,0 +1,6 @@
+{
+  "0": "multi-party system --[has property]--> many candidates --[capable of]--> increases choices --[causes]--> less votes",
+  "1": "many candidates --[capable of]--> increases choices --[causes]--> less votes --[has property]--> individual candidates",
+  "2": "many candidates --[capable of]--> increases choices --[causes]--> less votes --[synonym of]--> decreases votes",
+  "3": "increases choices --[causes]--> less votes --[synonym of]--> decreases votes --[antonym of]--> receive votes"
+}

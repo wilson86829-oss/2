@@ -1,0 +1,6 @@
+{
+  "0": "homeopathic medication --[is a]--> alternative medicine --[capable of]--> working --[has context]--> good",
+  "1": "homeopathic medication --[is a]--> alternative medicine --[capable of]--> working --[has property]--> immediate medication",
+  "2": "homeopathy --[synonym of]--> homeopathic medication --[is a]--> alternative medicine --[capable of]--> working",
+  "3": "homeopathic medication --[is a]--> alternative medicine --[capable of]--> working --[antonym of]--> not always work"
+}

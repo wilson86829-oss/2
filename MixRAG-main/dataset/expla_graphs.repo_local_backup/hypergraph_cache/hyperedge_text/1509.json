@@ -1,0 +1,7 @@
+{
+  "0": "athletes --[capable of]--> tested for drugs --[capable of]--> illegal substances --[causes]--> can't compete",
+  "1": "athletes --[capable of]--> tested for drugs --[capable of]--> illegal substances --[synonym of]--> drugs",
+  "2": "tested for drugs --[capable of]--> illegal substances --[causes]--> can't compete --[causes]--> clean olympics",
+  "3": "illegal substances --[causes]--> can't compete --[causes]--> clean olympics --[has property]--> retain prestige",
+  "4": "olympics --[has property]--> athletes --[capable of]--> tested for drugs --[capable of]--> illegal substances"
+}

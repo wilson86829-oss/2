@@ -1,0 +1,92 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      3,
+      2
+    ],
+    "node_attrs": [
+      "cancelling pride parades",
+      "harm",
+      "people more comfortable"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 2
+      }
+    ],
+    "text": "cancelling pride parades --[capable of]--> harm --[antonym of]--> people more comfortable",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "cancelling pride parades",
+      "harm",
+      "people"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "cancelling pride parades --[capable of]--> harm --[has context]--> people",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "cancelling pride parades",
+      "reduce discomfort",
+      "people more comfortable"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "cancelling pride parades --[not capable of]--> reduce discomfort --[synonym of]--> people more comfortable",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

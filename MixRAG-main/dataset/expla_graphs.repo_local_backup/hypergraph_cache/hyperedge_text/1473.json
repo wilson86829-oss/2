@@ -1,0 +1,5 @@
+{
+  "0": "each drug --[is a]--> independent --[not capable of]--> leading to --[has context]--> other drugs",
+  "1": "independent --[not capable of]--> leading to --[has context]--> other drugs --[capable of]--> more dangerous",
+  "2": "each drug --[is a]--> independent --[not causes]--> gateway starter"
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "node_attrs": [
+      "limited government",
+      "takes government assistance",
+      "marginalized communities",
+      "people who need"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 7
+      }
+    ],
+    "text": "limited government --[not capable of]--> takes government assistance --[has property]--> marginalized communities --[is a]--> people who need",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "libertarian",
+      "libertarianism",
+      "limited government",
+      "takes government assistance"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      }
+    ],
+    "text": "libertarian --[part of]--> libertarianism --[desires]--> limited government --[not capable of]--> takes government assistance",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "libertarian",
+      "libertarianism",
+      "rely on handouts"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      }
+    ],
+    "text": "libertarian --[part of]--> libertarianism --[not desires]--> rely on handouts",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "libertarianism",
+      "limited government",
+      "takes government assistance",
+      "marginalized communities"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "libertarianism --[desires]--> limited government --[not capable of]--> takes government assistance --[has property]--> marginalized communities",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "limited government",
+      "takes government assistance",
+      "marginalized communities",
+      "most vulnerable"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "limited government --[not capable of]--> takes government assistance --[has property]--> marginalized communities --[synonym of]--> most vulnerable",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

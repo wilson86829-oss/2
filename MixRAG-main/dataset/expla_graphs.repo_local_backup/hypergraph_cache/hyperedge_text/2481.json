@@ -1,0 +1,5 @@
+{
+  "0": "people --[capable of]--> lies --[causes]--> believe --[has context]--> harmful",
+  "1": "believe --[has context]--> harmful --[causes]--> spreading lies --[not part of]--> what they want",
+  "2": "lies --[causes]--> believe --[has context]--> harmful --[causes]--> spreading lies"
+}

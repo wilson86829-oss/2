@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "prayer in schools",
+      "helpful for children",
+      "helps them relax"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not has context",
+        "dst": 2
+      }
+    ],
+    "text": "prayer in schools --[not has property]--> helpful for children --[not has context]--> helps them relax",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "0": "child actor --[capable of]--> public breakdowns --[has context]--> negative consequences --[capable of]--> harm to children",
+  "1": "child actor --[causes]--> negative consequences --[capable of]--> harm to children",
+  "2": "child actor --[capable of]--> public breakdowns --[capable of]--> frequently"
+}

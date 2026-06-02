@@ -1,0 +1,173 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "taxpayer money",
+      "site",
+      "runs smoothly",
+      "runs well"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "taxpayer money --[has property]--> site --[capable of]--> runs smoothly --[synonym of]--> runs well",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "taxpayer money",
+      "people",
+      "essential services"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      }
+    ],
+    "text": "taxpayer money --[created by]--> people --[desires]--> essential services",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "taxpayer money",
+      "people",
+      "citizens"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 3
+      }
+    ],
+    "text": "taxpayer money --[created by]--> people --[synonym of]--> citizens",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      7,
+      8,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "donations",
+      "fund",
+      "site",
+      "runs smoothly"
+    ],
+    "edge_records": [
+      {
+        "src": 7,
+        "edge_attr": "capable of",
+        "dst": 8
+      },
+      {
+        "src": 8,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      }
+    ],
+    "text": "donations --[capable of]--> fund --[has property]--> site --[capable of]--> runs smoothly",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      8,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "fund",
+      "site",
+      "runs smoothly",
+      "runs well"
+    ],
+    "edge_records": [
+      {
+        "src": 8,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "fund --[has property]--> site --[capable of]--> runs smoothly --[synonym of]--> runs well",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

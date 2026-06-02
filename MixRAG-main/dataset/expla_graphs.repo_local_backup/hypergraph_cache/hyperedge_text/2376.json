@@ -1,0 +1,5 @@
+{
+  "0": "criminals --[has property]--> sneaky --[not desires]--> law enforcement --[capable of]--> entrapment",
+  "1": "sneaky --[not desires]--> law enforcement --[capable of]--> entrapment --[used for]--> catching criminals",
+  "2": "law enforcement --[capable of]--> entrapment --[used for]--> catching criminals --[part of]--> efficient"
+}

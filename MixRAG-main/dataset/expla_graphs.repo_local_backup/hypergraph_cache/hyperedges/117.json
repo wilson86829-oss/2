@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "millions of people",
+      "the olympics",
+      "people watching it",
+      "superfluous"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      }
+    ],
+    "text": "millions of people --[desires]--> the olympics --[receives action]--> people watching it --[not has property]--> superfluous",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "the olympics",
+      "people watching it",
+      "superfluous",
+      "television records"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not has context",
+        "dst": 4
+      }
+    ],
+    "text": "the olympics --[receives action]--> people watching it --[not has property]--> superfluous --[not has context]--> television records",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "people watching it",
+      "superfluous",
+      "television records",
+      "show olympics' relevance"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      }
+    ],
+    "text": "people watching it --[not has property]--> superfluous --[not has context]--> television records --[used for]--> show olympics' relevance",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

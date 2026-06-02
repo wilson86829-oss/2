@@ -1,0 +1,6 @@
+{
+  "0": "hindus --[has property]--> not eat beef --[is a]--> restriction --[created by]--> religion",
+  "1": "hindus --[has property]--> not eat beef --[is a]--> restriction --[synonym of]--> not engage",
+  "2": "people --[has context]--> restriction --[created by]--> religion",
+  "3": "people --[has context]--> restriction --[synonym of]--> not engage"
+}

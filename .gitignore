@@ -1,0 +1,72 @@
+# ============================================================
+# MixRAG GitHub 上传框架 — 根目录 .gitignore
+# 原则：Git 存代码 + 可复现实验的元数据/结果；大文件走外部存储
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.egg
+
+# --- IDE / OS ---
+.vscode/
+.autodl/
+.DS_Store
+Thumbs.db
+
+# --- 日志（体积大，保留摘要 txt 即可）---
+*.log
+logs/
+
+# --- 模型权重（需从 HuggingFace 自行下载）---
+**/Llama-2-*/
+**/all-roberta-large-v1/
+models/
+*.safetensors
+*.bin
+
+# --- 预处理缓存 / 图嵌入（可重新生成）---
+**/cached_graphs/
+**/cached_desc/
+**/query_embeds/
+**/graphs/
+**/q_embs.pt
+*.pt
+*.pth
+
+# --- 大数据集原始/中间产物（见 DATA_MANIFEST.md 外部链接）---
+MixRAG-main/dataset/scene_graphs/cached_*/
+MixRAG-main/dataset/scene_graphs/graphs/
+MixRAG-main/dataset/scene_graphs/edges/
+MixRAG-main/dataset/scene_graphs/nodes/
+MixRAG-main/dataset/scene_graphs/hyperedges_*/
+MixRAG-main/dataset/webqsp/
+MixRAG-main/dataset/gqa/
+MixRAG-main/webqsp_offline_prep_backup.tar.gz
+
+# --- 实验运行目录中的 checkpoint（保留 CSV + 摘要）---
+# --- 原始实验运行目录（已归档到 experiments/）---
+MixRAG-experiment-runs/
+MixRAG-experiment-archive/
+MixRAG-recovered-data/
+
+# --- 嵌套 git 仓库需先移除才能作为 monorepo 推送 ---
+# 推送前运行: rm -rf MixRAG-main/.git
+
+# --- wandb 离线缓存 ---
+**/wandb/
+
+# --- 压缩包 ---
+*.tar.gz
+*.zip
+
+# --- 分析中间产物（可重新生成）---
+MixRAG-main/analysis/**/stage1_output/
+MixRAG-main/analysis/**/outputs/
+outputs/
+checkpoints/
+runs/

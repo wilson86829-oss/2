@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "school",
+      "stressful for students",
+      "peace"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 2
+      }
+    ],
+    "text": "school --[capable of]--> stressful for students --[antonym of]--> peace",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "prayer",
+      "stressful for students",
+      "peace"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 2
+      }
+    ],
+    "text": "prayer --[not capable of]--> stressful for students --[antonym of]--> peace",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

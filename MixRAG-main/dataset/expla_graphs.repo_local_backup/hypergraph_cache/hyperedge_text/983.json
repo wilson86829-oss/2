@@ -1,0 +1,4 @@
+{
+  "0": "bible --[has property]--> instruction --[created by]--> verse --[not has context]--> holy people",
+  "1": "instruction --[created by]--> verse --[not has context]--> holy people --[not capable of]--> emotional love"
+}

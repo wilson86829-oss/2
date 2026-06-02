@@ -1,0 +1,15 @@
+Scene Graphs — Official/Full Split, Low-Budget Test Acc (max_train_batches=3000)
+==================================================================================
+Source: logged Test Acc from completed runs (baseline vs locked hyper; same aligned hyperparameters except hyper mainline).
+
+Arm              | Seed 0 Test Acc      | Seed 1 Test Acc      | Two-seed mean
+-----------------|----------------------|----------------------|------------------
+Baseline         | 0.6609737827715356   | 0.6610736579275905   | 0.6610237203495630
+Locked hyper     | 0.6740574282147316   | 0.6702122347066167   | 0.6721348314606742
+
+Hyper − Baseline | +0.0130836454431960  | +0.0091385767790262  | +0.0111111111111112
+                 | (~ +1.31 pp)         | (~ +0.91 pp)         | (~ +1.11 pp)
+
+Notes:
+• Low-budget / capped training only; not final full official benchmark.
+• Locked hyper = paper_track + e2_low_align_fallback + relation_aware + h_ref/m_ref=12, max_beta=0.38, d_ref=16 (and aligned defaults otherwise).

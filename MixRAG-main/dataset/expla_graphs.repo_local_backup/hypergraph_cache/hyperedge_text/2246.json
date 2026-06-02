@@ -1,0 +1,6 @@
+{
+  "0": "die with dignity --[has context]--> end suffering --[is a]--> good thing --[desires]--> legal",
+  "1": "person --[receives action]--> assisted suicide --[has context]--> die with dignity --[has context]--> end suffering",
+  "2": "assisted suicide --[has context]--> die with dignity --[has context]--> end suffering --[is a]--> good thing",
+  "3": "person --[receives action]--> assisted suicide --[has context]--> die with dignity --[has context]--> persons choice"
+}

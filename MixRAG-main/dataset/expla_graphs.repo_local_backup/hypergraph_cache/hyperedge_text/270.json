@@ -1,0 +1,5 @@
+{
+  "0": "missionary help --[has subevent]--> help from charities --[has property]--> beneficial to people --[has context]--> need help",
+  "1": "help from charities --[has property]--> beneficial to people --[has context]--> need help --[used for]--> to survive",
+  "2": "beneficial to people --[has context]--> need help --[used for]--> to survive --[at location]--> poor countries"
+}

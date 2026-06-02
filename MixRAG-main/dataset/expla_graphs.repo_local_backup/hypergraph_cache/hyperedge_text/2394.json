@@ -1,0 +1,6 @@
+{
+  "0": "entrapment --[has property]--> deception --[used for]--> commit a crime --[has property]--> harms others",
+  "1": "deception --[used for]--> commit a crime --[has property]--> harms others --[is not a]--> arbitrary",
+  "2": "harms others --[is not a]--> arbitrary --[created by]--> already in use --[receives action]--> banning entrapment",
+  "3": "commit a crime --[has property]--> harms others --[is not a]--> arbitrary --[created by]--> already in use"
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "people aren't fighting",
+      "innocent",
+      "being unfairly affected",
+      "this blockade"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "people aren't fighting --[is a]--> innocent --[capable of]--> being unfairly affected --[created by]--> this blockade",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      5,
+      6,
+      2
+    ],
+    "node_attrs": [
+      "people aren't fighting",
+      "noncombatants",
+      "women, children",
+      "being unfairly affected"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "created by",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "people aren't fighting --[has context]--> noncombatants --[created by]--> women, children --[capable of]--> being unfairly affected",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      6,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "noncombatants",
+      "women, children",
+      "being unfairly affected",
+      "this blockade"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "created by",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "noncombatants --[created by]--> women, children --[capable of]--> being unfairly affected --[created by]--> this blockade",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      6,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "women, children",
+      "being unfairly affected",
+      "this blockade",
+      "gaza strip blockade"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      }
+    ],
+    "text": "women, children --[capable of]--> being unfairly affected --[created by]--> this blockade --[created by]--> gaza strip blockade",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "innocent",
+      "being unfairly affected",
+      "this blockade",
+      "gaza strip blockade"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      }
+    ],
+    "text": "innocent --[capable of]--> being unfairly affected --[created by]--> this blockade --[created by]--> gaza strip blockade",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

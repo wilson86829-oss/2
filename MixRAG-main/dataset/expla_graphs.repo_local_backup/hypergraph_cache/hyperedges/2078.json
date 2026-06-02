@@ -1,0 +1,92 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "all workers",
+      "contributed greatly",
+      "compensated greatly"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      }
+    ],
+    "text": "all workers --[capable of]--> contributed greatly --[desires]--> compensated greatly",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "all workers",
+      "company",
+      "executives"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not made of",
+        "dst": 5
+      }
+    ],
+    "text": "all workers --[part of]--> company --[not made of]--> executives",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "compensating",
+      "company",
+      "executives"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not made of",
+        "dst": 5
+      }
+    ],
+    "text": "compensating --[created by]--> company --[not made of]--> executives",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

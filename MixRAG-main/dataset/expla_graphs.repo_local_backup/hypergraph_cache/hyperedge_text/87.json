@@ -1,0 +1,7 @@
+{
+  "0": "firms --[has context]--> brokerage --[used for]--> stock market --[has context]--> algorithmic trading",
+  "1": "algorithmic trading --[has property]--> great specificity --[has subevent]--> stable market --[not desires]--> should be banned",
+  "2": "rely --[has context]--> algorithmic trading --[has property]--> great specificity --[has subevent]--> stable market",
+  "3": "firms --[has subevent]--> rely --[has context]--> algorithmic trading --[has property]--> great specificity",
+  "4": "brokerage --[used for]--> stock market --[has context]--> algorithmic trading --[has property]--> great specificity"
+}

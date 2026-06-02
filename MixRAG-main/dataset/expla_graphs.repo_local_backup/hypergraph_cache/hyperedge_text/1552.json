@@ -1,0 +1,6 @@
+{
+  "0": "i --[capable of]--> believe --[synonym of]--> support things --[has context]--> sun",
+  "1": "believe --[synonym of]--> support things --[has property]--> correct --[synonym of]--> right",
+  "2": "i --[capable of]--> believe --[synonym of]--> support things --[has property]--> correct",
+  "3": "believe --[synonym of]--> support things --[has context]--> sun --[not capable of]--> rise from west"
+}

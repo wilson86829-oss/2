@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "foster care",
+      "foster system",
+      "provides needy children",
+      "their natural parents"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "made of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not created by",
+        "dst": 3
+      }
+    ],
+    "text": "foster care --[made of]--> foster system --[capable of]--> provides needy children --[not created by]--> their natural parents",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

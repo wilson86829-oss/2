@@ -1,0 +1,5 @@
+{
+  "0": "blockades --[has property]--> most helpful --[has property]--> no killing --[not part of]--> the military",
+  "1": "most helpful --[has property]--> no killing --[not part of]--> the military --[used for]--> armed conflict",
+  "2": "no killing --[not part of]--> the military --[used for]--> armed conflict --[has property]--> worse than blockades"
+}

@@ -1,0 +1,5 @@
+{
+  "0": "medical cases --[desires]--> helping --[used for]--> relieved --[created by]--> alternative medicine",
+  "1": "pain --[causes]--> suffering --[part of]--> medical cases --[desires]--> helping",
+  "2": "suffering --[part of]--> medical cases --[desires]--> helping --[used for]--> relieved"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      2,
+      1
+    ],
+    "node_attrs": [
+      "abolishing intellectual rights",
+      "drugs more accessible",
+      "save lives"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "abolishing intellectual rights --[capable of]--> drugs more accessible --[capable of]--> save lives",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      3,
+      1
+    ],
+    "node_attrs": [
+      "medicine",
+      "more accessible",
+      "save lives"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "medicine --[desires]--> more accessible --[capable of]--> save lives",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

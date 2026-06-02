@@ -1,0 +1,5 @@
+{
+  "0": "people --[has property]--> past criminal offenses --[has context]--> from their past --[is not a]--> current crimes",
+  "1": "people --[has property]--> past criminal offenses --[has context]--> from their past --[not has context]--> influence on punishment",
+  "2": "people --[has property]--> past criminal offenses --[has context]--> from their past --[not has context]--> punishment"
+}

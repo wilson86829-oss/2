@@ -1,0 +1,20 @@
+ExplaGraphs B_v2 deterministic (bs=5, gnn_k=2, frozen 7b, paper_track + e2_low_align_fallback, h_ref=m_ref=12, max_beta=0.38).
+
+Seeds 0,3: explagraphs_b2_tune_20260330 (full_B_v2_s0, full_B_v2_s3 train.log).
+Seeds 1,2: explagraphs_bv2_det_seeds12_20260404 (train_seed1.log, train_seed2.log).
+
+seed | B_v2 Test Acc
+-----|------------------
+  0  | 0.8664259927797834
+  1  | 0.8574007220216606
+  2  | 0.8808664259927798
+  3  | 0.8971119133574007
+
+B_v2       mean=0.8754512635379060 std=0.017376003384858550 (n=4, sample std)
+
+Reference (DETERMINISTIC_AB_TABLE_SEEDS0_3):
+baseline     mean=0.8826714801444044 std=0.009886688763631163
+paper_track  mean=0.8587545126353790 std=0.031725677504626870
+
+B_v2 mean - paper_track mean = +0.0166967509025270
+B_v2 mean - baseline mean     = -0.0072202166064984

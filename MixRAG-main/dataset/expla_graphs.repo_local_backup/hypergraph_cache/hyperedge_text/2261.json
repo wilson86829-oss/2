@@ -1,0 +1,5 @@
+{
+  "0": "people own guns --[has subevent]--> act responsibly --[has property]--> lock up --[not capable of]--> stolen",
+  "1": "people own guns --[has subevent]--> act responsibly --[has property]--> lock up --[not capable of]--> taken by criminals",
+  "2": "act responsibly --[has property]--> lock up --[not capable of]--> taken by criminals --[has context]--> wrong hands"
+}

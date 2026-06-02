@@ -1,0 +1,6 @@
+{
+  "0": "help --[has property]--> conditional --[has context]--> acceptance of religion --[has subevent]--> taken advantage of",
+  "1": "missionary work --[used for]--> vulnerable people --[desires]--> assistance --[synonym of]--> help",
+  "2": "vulnerable people --[desires]--> assistance --[synonym of]--> help --[has property]--> conditional",
+  "3": "assistance --[synonym of]--> help --[has property]--> conditional --[has context]--> acceptance of religion"
+}

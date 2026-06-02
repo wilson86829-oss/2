@@ -1,0 +1,6 @@
+{
+  "0": "food --[created by]--> factory farming --[synonym of]--> commercial farming --[desires]--> be allowed",
+  "1": "animals --[used for]--> food --[created by]--> factory farming --[synonym of]--> commercial farming",
+  "2": "people --[desires]--> food --[created by]--> factory farming --[synonym of]--> commercial farming",
+  "3": "animals --[synonym of]--> livestock --[not has context]--> deplorable conditions"
+}

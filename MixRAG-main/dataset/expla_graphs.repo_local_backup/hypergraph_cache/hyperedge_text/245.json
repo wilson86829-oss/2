@@ -1,0 +1,6 @@
+{
+  "0": "women and men --[has property]--> accepted into military --[not desires]--> barred from combat --[has context]--> gender discrimination",
+  "1": "accepted into military --[not desires]--> barred from combat --[has context]--> gender discrimination --[has context]--> women",
+  "2": "barred from combat --[has context]--> gender discrimination --[has context]--> women --[capable of]--> considerable physical strength",
+  "3": "gender discrimination --[has context]--> women --[capable of]--> considerable physical strength --[used for]--> combat"
+}

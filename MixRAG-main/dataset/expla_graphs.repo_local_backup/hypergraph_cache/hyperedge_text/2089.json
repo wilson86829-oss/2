@@ -1,0 +1,4 @@
+{
+  "0": "executives --[is a]--> high level position --[is a]--> job title --[desires]--> higher compensation",
+  "1": "high level position --[is a]--> job title --[desires]--> higher compensation --[synonym of]--> more money"
+}

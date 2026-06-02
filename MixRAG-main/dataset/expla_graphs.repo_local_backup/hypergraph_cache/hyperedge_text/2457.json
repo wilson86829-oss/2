@@ -1,0 +1,7 @@
+{
+  "0": "guantanamo --[is a]--> prison --[capable of]--> keep world safe",
+  "1": "terrorists --[at location]--> prison --[capable of]--> keep world safe",
+  "2": "guantanamo --[is a]--> prison --[capable of]--> protection --[synonym of]--> keep world safe",
+  "3": "terrorists --[at location]--> prison --[capable of]--> protection --[synonym of]--> keep world safe",
+  "4": "world --[desires]--> protection --[synonym of]--> keep world safe"
+}

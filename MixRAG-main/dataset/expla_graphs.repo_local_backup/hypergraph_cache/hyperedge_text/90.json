@@ -1,0 +1,6 @@
+{
+  "0": "don't understand --[synonym of]--> confusing --[has context]--> stock market --[receives action]--> algorithmic trading",
+  "1": "confusing --[has context]--> stock market --[receives action]--> algorithmic trading --[causes]--> lose money",
+  "2": "stock market --[receives action]--> algorithmic trading --[causes]--> lose money --[not has property]--> being treated fairly",
+  "3": "algorithmic trading --[causes]--> lose money --[not has property]--> being treated fairly --[desires]--> human interaction"
+}

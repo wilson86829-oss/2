@@ -1,0 +1,5 @@
+{
+  "0": "school uniforms --[causes]--> safety --[used for]--> students --[not receives action]--> gang colors",
+  "1": "students --[not receives action]--> gang colors --[causes]--> harm --[made of]--> danger",
+  "2": "safety --[used for]--> students --[not receives action]--> gang colors --[causes]--> harm"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "private military companies --[made of]--> mercenaries --[desires]--> stay around --[has subevent]--> unsavory war acts",
+  "1": "mercenaries --[desires]--> stay around --[has subevent]--> unsavory war acts --[has property]--> necessary in war",
+  "2": "stay around --[has subevent]--> unsavory war acts --[has property]--> necessary in war --[has context]--> death",
+  "3": "stay around --[has subevent]--> unsavory war acts --[has property]--> necessary in war --[has subevent]--> moral grey area",
+  "4": "unsavory war acts --[has property]--> necessary in war --[has subevent]--> moral grey area --[not desires]--> banned"
+}

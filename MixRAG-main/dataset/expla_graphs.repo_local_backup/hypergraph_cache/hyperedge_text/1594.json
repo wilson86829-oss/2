@@ -1,0 +1,6 @@
+{
+  "0": "iq tests --[synonym of]--> intelligence tests --[causes]--> feel isolated",
+  "1": "iq tests --[synonym of]--> intelligence tests --[not causes]--> properly placed",
+  "2": "child --[not desires]--> intelligence tests --[causes]--> feel isolated",
+  "3": "child --[not desires]--> intelligence tests --[not causes]--> properly placed"
+}

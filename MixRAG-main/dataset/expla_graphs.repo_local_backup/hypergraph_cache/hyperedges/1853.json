@@ -1,0 +1,92 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "economic sanction",
+      "conflict",
+      "countries"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "economic sanction --[not causes]--> conflict --[has context]--> countries",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "economic sanction",
+      "sanctioned",
+      "necessary"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      }
+    ],
+    "text": "economic sanction --[capable of]--> sanctioned --[is a]--> necessary",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "economic sanction",
+      "conflict",
+      "underground war"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not capable of",
+        "dst": 4
+      }
+    ],
+    "text": "economic sanction --[not causes]--> conflict --[not capable of]--> underground war",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

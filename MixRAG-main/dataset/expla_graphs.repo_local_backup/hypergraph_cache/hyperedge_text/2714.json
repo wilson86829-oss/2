@@ -1,0 +1,5 @@
+{
+  "0": "person --[capable of]--> low confidence --[receives action]--> cosmetic surgery --[is a]--> placebo",
+  "1": "low confidence --[receives action]--> cosmetic surgery --[is a]--> placebo --[not has context]--> help",
+  "2": "person --[capable of]--> low confidence --[receives action]--> psychological treatment --[capable of]--> help"
+}

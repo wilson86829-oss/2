@@ -1,0 +1,7 @@
+{
+  "0": "competition --[has context]--> economy --[has context]--> military industrial complex --[desires]--> fewer regulations",
+  "1": "government --[is not a]--> private military companies --[causes]--> advancement --[not desires]--> banned",
+  "2": "military industrial complex --[desires]--> fewer regulations --[not created by]--> government --[is not a]--> private military companies",
+  "3": "economy --[has context]--> military industrial complex --[desires]--> fewer regulations --[not created by]--> government",
+  "4": "military industrial complex --[desires]--> fewer regulations --[not created by]--> government --[not causes]--> advancement"
+}

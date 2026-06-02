@@ -1,0 +1,6 @@
+{
+  "0": "zero-tolerance policies --[has property]--> rigid --[not part of]--> anti-social behavior --[not used for]--> innocent",
+  "1": "innocent --[receives action]--> punish --[has context]--> wrongly accused --[is not a]--> necessary",
+  "2": "rigid --[not part of]--> anti-social behavior --[not used for]--> innocent --[receives action]--> punish",
+  "3": "anti-social behavior --[not used for]--> innocent --[receives action]--> punish --[has context]--> wrongly accused"
+}

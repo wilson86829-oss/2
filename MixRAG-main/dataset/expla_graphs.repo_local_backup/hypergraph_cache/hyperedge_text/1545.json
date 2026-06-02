@@ -1,0 +1,6 @@
+{
+  "0": "targeting killing --[capable of]--> kill people --[has context]--> innocent --[has context]--> not the target",
+  "1": "innocent --[has context]--> not the target --[synonym of]--> collateral damage --[not capable of]--> world less dangerous",
+  "2": "innocent --[has context]--> not the target --[synonym of]--> collateral damage --[not desires]--> continue",
+  "3": "kill people --[has context]--> innocent --[has context]--> not the target --[synonym of]--> collateral damage"
+}

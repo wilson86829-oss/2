@@ -1,0 +1,7 @@
+{
+  "0": "keep out bad --[has context]--> unwanted goods --[desires]--> regulations --[not part of]--> black market",
+  "1": "black market --[not has subevent]--> sanctions and blockades --[is a]--> good way --[desires]--> should be continued",
+  "2": "unwanted goods --[desires]--> regulations --[not part of]--> black market --[not has subevent]--> sanctions and blockades",
+  "3": "economic sanctions --[causes]--> keep out bad --[has context]--> unwanted goods --[desires]--> regulations",
+  "4": "regulations --[not part of]--> black market --[not has subevent]--> sanctions and blockades --[is a]--> good way"
+}

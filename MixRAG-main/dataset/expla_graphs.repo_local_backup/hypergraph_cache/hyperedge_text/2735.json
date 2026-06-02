@@ -1,0 +1,6 @@
+{
+  "0": "earned income --[receives action]--> targeted increased taxes --[has property]--> those earning more --[not capable of]--> poverty",
+  "1": "money --[synonym of]--> earned income --[receives action]--> targeted increased taxes --[has property]--> those earning more",
+  "2": "money --[synonym of]--> earned income --[receives action]--> targeted increased taxes --[used for]--> essential services",
+  "3": "money --[synonym of]--> earned income --[receives action]--> targeted increased taxes --[created by]--> government"
+}

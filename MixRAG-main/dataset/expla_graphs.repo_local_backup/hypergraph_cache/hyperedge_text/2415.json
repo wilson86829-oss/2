@@ -1,0 +1,4 @@
+{
+  "0": "marriage --[used for]--> couple --[part of]--> families --[part of]--> strong families",
+  "1": "couple --[part of]--> families --[part of]--> strong families --[not receives action]--> abandoned"
+}

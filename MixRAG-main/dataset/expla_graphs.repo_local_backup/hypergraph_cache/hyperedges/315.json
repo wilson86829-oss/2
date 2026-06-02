@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "cannot afford it",
+      "public defenders",
+      "appointed by government",
+      "important part"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "causes",
+        "dst": 7
+      }
+    ],
+    "text": "cannot afford it --[desires]--> public defenders --[is a]--> appointed by government --[causes]--> important part",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "fair judicial processes",
+      "even if",
+      "cannot afford it",
+      "public defenders"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has subevent",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "fair judicial processes --[not created by]--> even if --[has subevent]--> cannot afford it --[desires]--> public defenders",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "even if",
+      "cannot afford it",
+      "public defenders",
+      "appointed by government"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has subevent",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 6
+      }
+    ],
+    "text": "even if --[has subevent]--> cannot afford it --[desires]--> public defenders --[is a]--> appointed by government",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "every person",
+      "entitled to",
+      "fair judicial processes",
+      "even if"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not created by",
+        "dst": 3
+      }
+    ],
+    "text": "every person --[receives action]--> entitled to --[has context]--> fair judicial processes --[not created by]--> even if",
+    "type": "reasoning_chain",
+    "score": 7.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "entitled to",
+      "fair judicial processes",
+      "even if",
+      "cannot afford it"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has subevent",
+        "dst": 4
+      }
+    ],
+    "text": "entitled to --[has context]--> fair judicial processes --[not created by]--> even if --[has subevent]--> cannot afford it",
+    "type": "reasoning_chain",
+    "score": 7.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

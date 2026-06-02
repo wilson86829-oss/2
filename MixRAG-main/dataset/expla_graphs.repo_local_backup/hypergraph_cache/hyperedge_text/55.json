@@ -1,0 +1,6 @@
+{
+  "0": "marijuana --[part of]--> drugs --[part of]--> high --[causes]--> laziness",
+  "1": "drugs --[part of]--> high --[causes]--> laziness --[causes]--> unemployment",
+  "2": "high --[causes]--> laziness --[causes]--> unemployment --[not capable of]--> create jobs",
+  "3": "laziness --[causes]--> unemployment --[not capable of]--> create jobs --[desires]--> wouldn't legalize"
+}

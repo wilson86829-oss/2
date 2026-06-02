@@ -1,0 +1,4 @@
+{
+  "0": "marriage --[part of]--> institution --[created by]--> religion --[part of]--> cultures",
+  "1": "institution --[created by]--> religion --[part of]--> cultures --[not part of]--> burden"
+}

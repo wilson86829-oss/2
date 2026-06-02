@@ -1,0 +1,69 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "bad behavior",
+      "bullying",
+      "schools",
+      "punishment method"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "at location",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "bad behavior --[synonym of]--> bullying --[at location]--> schools --[desires]--> punishment method",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      2,
+      5
+    ],
+    "node_attrs": [
+      "bad behavior",
+      "zero tolerance policy",
+      "punishment method"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 5
+      }
+    ],
+    "text": "bad behavior --[desires]--> zero tolerance policy --[capable of]--> punishment method",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

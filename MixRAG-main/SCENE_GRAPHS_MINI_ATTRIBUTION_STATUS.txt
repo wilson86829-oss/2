@@ -1,0 +1,41 @@
+SCENE_GRAPHS MINI ATTRIBUTION — FROZEN STATUS NOTE
+==================================================
+Last updated: documentation freeze only (no new runs implied by this file).
+
+1. Paper prior
+--------------
+The MIXRAG paper frames scene_graphs as generally more aligned with subgraph
+retrieval overall (with relation and entity roles secondary/weaker in that
+narrative). That is background motivation, not a guarantee for every ablation
+on a subsampled protocol.
+
+2. Actual mini results (fixed hard-case-enriched mini split, two seeds)
+------------------------------------------------------------------------
+Protocol: mini scene_graphs indices under dataset/scene_graphs/split_mini;
+train.py with SCENE_GRAPHS_SPLIT_DIR pointing at split_mini; baseline vs
+locked hyper (paper_track + e2_low_align_fallback + relation_aware + d_ref=16,
+etc.) vs single-branch MOE ablations (moe_disable_expert3 / moe_disable_expert1).
+
+• Locked hyper vs baseline (Test Acc):
+  - Trend is weak: seed0 tied; seed1 shows hyper slightly above baseline.
+  - Not strong enough to stand alone as “validated end-to-end gain” without
+    more seeds or a larger split.
+
+• expert3-off (full MOE minus expert3 / full-graph TAONA branch):
+  - Relative to locked hyper, the delta flips sign between seed0 and seed1
+    (seed0: lower than locked hyper; seed1: higher than locked hyper).
+
+• expert1-off (full MOE minus expert1 / query-conditioned subgraph sampler):
+  - Same pattern: sign-inconsistent vs locked hyper across seed0 vs seed1.
+
+3. Grounded conclusion
+----------------------
+Under the current mini protocol and two seeds, attribution remains ambiguous.
+The mini evidence does NOT support a stable single-path (expert1-only or
+expert3-only) mechanism story.
+
+4. Rule for readers
+-------------------
+Do not over-interpret these mini attribution numbers as stable evidence of
+which MOE branch “causes” scene_graphs behavior. Treat this line as
+exploratory and frozen unless superseded by more seeds and/or a larger split.

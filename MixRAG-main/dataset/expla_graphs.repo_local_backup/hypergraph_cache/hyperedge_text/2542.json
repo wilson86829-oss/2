@@ -1,0 +1,6 @@
+{
+  "0": "stem cell research --[not causes]--> diseases --[created by]--> genetic conditions --[causes]--> death",
+  "1": "new treatments --[created by]--> stem cell research --[not causes]--> diseases --[created by]--> genetic conditions",
+  "2": "diseases --[created by]--> genetic conditions --[causes]--> death --[receives action]--> prevention",
+  "3": "genetic conditions --[causes]--> death --[receives action]--> prevention --[is a]--> beneficial for everyone"
+}

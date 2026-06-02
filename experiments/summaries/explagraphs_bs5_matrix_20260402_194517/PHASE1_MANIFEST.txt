@@ -1,0 +1,11 @@
+created /root/autodl-tmp/MixRAG-experiment-runs/explagraphs_bs5_matrix_20260402_194517
+disk before matrix:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/md0         70G   60G   11G  86% /root/autodl-tmp
+overlay          30G   13G   18G  43% /
+
+Semantics (this repo snapshot):
+  A baseline: default --hypermixrag_preset baseline (omit flag); expert2 never receives hyperedges; full 3-expert MOE + gate.
+  B paper_track: --hypermixrag_preset paper_track; hyperedge mask path in expert2 when cache matches.
+  C expert2-only: --hypermixrag_preset paper_track --moe_expert_only 2; only expert2 forward; gate/expert1/3 unused.
+  Still active in C: shared output_proj, LLM+projector, frozen LLM; expert1/3 params exist but get no grad from GNN path.

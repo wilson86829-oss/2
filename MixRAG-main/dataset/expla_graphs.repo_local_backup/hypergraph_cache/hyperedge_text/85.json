@@ -1,0 +1,7 @@
+{
+  "0": "overlooked --[has subevent]--> mental health issues --[has context]--> drug abuse --[has context]--> kids",
+  "1": "mental health issues --[has context]--> drug abuse --[has context]--> kids --[desires]--> never be overlooked",
+  "2": "health and wellness --[has context]--> use of cannabis --[not desires]--> overlooked --[has subevent]--> mental health issues",
+  "3": "use of cannabis --[not desires]--> overlooked --[has subevent]--> mental health issues --[has context]--> drug abuse",
+  "4": "drug abuse --[has context]--> kids --[desires]--> never be overlooked --[causes]--> shouldn't be legalized"
+}

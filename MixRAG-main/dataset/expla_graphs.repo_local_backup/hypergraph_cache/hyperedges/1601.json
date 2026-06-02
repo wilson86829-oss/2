@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "school uniforms",
+      "everyone dresses alike",
+      "bullying"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has subevent",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not receives action",
+        "dst": 2
+      }
+    ],
+    "text": "school uniforms --[has subevent]--> everyone dresses alike --[not receives action]--> bullying",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

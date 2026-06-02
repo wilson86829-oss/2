@@ -1,0 +1,7 @@
+{
+  "0": "compulsory voting --[created by]--> fined not voting --[causes]--> whole electorate votes --[causes]--> candidates get elected",
+  "1": "compulsory voting --[created by]--> fined not voting --[causes]--> whole electorate votes --[is not a]--> unrealistic",
+  "2": "fined not voting --[causes]--> whole electorate votes --[causes]--> candidates get elected --[has context]--> most viable",
+  "3": "democracy --[has property]--> requires participation --[created by]--> compulsory voting --[created by]--> fined not voting",
+  "4": "requires participation --[created by]--> compulsory voting --[created by]--> fined not voting --[causes]--> whole electorate votes"
+}

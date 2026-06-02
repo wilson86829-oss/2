@@ -1,0 +1,4 @@
+{
+  "0": "urban neighborhoods --[has context]--> high crime rate --[has property]--> less safe --[synonym of]--> dangerous",
+  "1": "suburban areas --[antonym of]--> urban neighborhoods --[has context]--> high crime rate --[has property]--> less safe"
+}

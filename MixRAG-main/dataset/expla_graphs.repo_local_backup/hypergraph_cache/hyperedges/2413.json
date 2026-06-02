@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "behave certain way",
+      "breaking the law",
+      "honest police work",
+      "false situations"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      }
+    ],
+    "text": "behave certain way --[causes]--> breaking the law --[not created by]--> honest police work --[not part of]--> false situations",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "honest police work",
+      "false situations",
+      "fair",
+      "entrapment"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not used for",
+        "dst": 6
+      }
+    ],
+    "text": "honest police work --[not part of]--> false situations --[not has property]--> fair --[not used for]--> entrapment",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6,
+      8
+    ],
+    "node_attrs": [
+      "false situations",
+      "fair",
+      "entrapment",
+      "illegal"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "not has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not used for",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has property",
+        "dst": 8
+      }
+    ],
+    "text": "false situations --[not has property]--> fair --[not used for]--> entrapment --[has property]--> illegal",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "tricks criminals",
+      "behave certain way",
+      "breaking the law",
+      "honest police work"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not created by",
+        "dst": 3
+      }
+    ],
+    "text": "tricks criminals --[causes]--> behave certain way --[causes]--> breaking the law --[not created by]--> honest police work",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "breaking the law",
+      "honest police work",
+      "false situations",
+      "fair"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not created by",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has property",
+        "dst": 5
+      }
+    ],
+    "text": "breaking the law --[not created by]--> honest police work --[not part of]--> false situations --[not has property]--> fair",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

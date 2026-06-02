@@ -1,0 +1,5 @@
+{
+  "0": "farming --[part of]--> factory --[capable of]--> mass production --[causes]--> mass food output",
+  "1": "factory --[capable of]--> mass production --[causes]--> mass food output --[causes]--> feeds many",
+  "2": "mass production --[causes]--> mass food output --[causes]--> feeds many --[is a]--> positive"
+}

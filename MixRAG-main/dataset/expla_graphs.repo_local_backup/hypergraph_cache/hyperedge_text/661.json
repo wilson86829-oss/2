@@ -1,0 +1,5 @@
+{
+  "0": "public defenders --[is a]--> attorney --[used for]--> court trial --[used for]--> people",
+  "1": "court trial --[used for]--> people --[desires]--> able to choose --[antonym of]--> mandatory",
+  "2": "attorney --[used for]--> court trial --[used for]--> people --[desires]--> able to choose"
+}

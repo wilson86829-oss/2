@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "women and men",
+      "biological sex",
+      "different",
+      "combat"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      }
+    ],
+    "text": "women and men --[has context]--> biological sex --[has context]--> different --[not has subevent]--> combat",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "different",
+      "combat",
+      "physical strength",
+      "women"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has context",
+        "dst": 5
+      }
+    ],
+    "text": "different --[not has subevent]--> combat --[desires]--> physical strength --[not has context]--> women",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "combat",
+      "physical strength",
+      "women",
+      "protect from violence"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "receives action",
+        "dst": 6
+      }
+    ],
+    "text": "combat --[desires]--> physical strength --[not has context]--> women --[receives action]--> protect from violence",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "biological sex",
+      "different",
+      "combat",
+      "physical strength"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "biological sex --[has context]--> different --[not has subevent]--> combat --[desires]--> physical strength",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

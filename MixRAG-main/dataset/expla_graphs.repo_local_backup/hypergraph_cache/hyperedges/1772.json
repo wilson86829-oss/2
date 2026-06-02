@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "members",
+      "place of peace",
+      "traps members"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 1
+      }
+    ],
+    "text": "members --[desires]--> place of peace --[not capable of]--> traps members",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "church",
+      "place of peace",
+      "traps members"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not capable of",
+        "dst": 1
+      }
+    ],
+    "text": "church --[is a]--> place of peace --[not capable of]--> traps members",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

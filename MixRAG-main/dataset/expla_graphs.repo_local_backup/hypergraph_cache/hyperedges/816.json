@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "school uniforms",
+      "conformity",
+      "individuality",
+      "express themselves"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "school uniforms --[has context]--> conformity --[not part of]--> individuality --[desires]--> express themselves",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "individuality",
+      "express themselves",
+      "opportunity",
+      "ability"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      }
+    ],
+    "text": "individuality --[desires]--> express themselves --[desires]--> opportunity --[created by]--> ability",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "express themselves",
+      "opportunity",
+      "ability",
+      "rigid rules"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not created by",
+        "dst": 6
+      }
+    ],
+    "text": "express themselves --[desires]--> opportunity --[created by]--> ability --[not created by]--> rigid rules",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "opportunity",
+      "ability",
+      "rigid rules",
+      "uniforms"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not created by",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "part of",
+        "dst": 7
+      }
+    ],
+    "text": "opportunity --[created by]--> ability --[not created by]--> rigid rules --[part of]--> uniforms",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "conformity",
+      "individuality",
+      "express themselves",
+      "opportunity"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "conformity --[not part of]--> individuality --[desires]--> express themselves --[desires]--> opportunity",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

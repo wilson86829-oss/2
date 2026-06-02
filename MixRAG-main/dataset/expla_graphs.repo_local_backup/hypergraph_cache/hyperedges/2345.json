@@ -1,0 +1,92 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "surrogacy",
+      "dangerous",
+      "carrying the child"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 2
+      }
+    ],
+    "text": "surrogacy --[capable of]--> dangerous --[part of]--> carrying the child",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "surrogacy",
+      "the only choice",
+      "want kids"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "surrogacy --[is not a]--> the only choice --[has context]--> want kids",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "surrogacy",
+      "the only choice",
+      "only option"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "surrogacy --[is not a]--> the only choice --[synonym of]--> only option",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "surgery",
+      "risks",
+      "stop risks",
+      "safe"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "surgery --[has property]--> risks --[antonym of]--> stop risks --[is a]--> safe",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "surgery",
+      "risks",
+      "stop risks",
+      "protect children"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 6
+      }
+    ],
+    "text": "surgery --[has property]--> risks --[antonym of]--> stop risks --[is a]--> protect children",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "cosmetic surgery",
+      "surgery",
+      "risks",
+      "stop risks"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 4
+      }
+    ],
+    "text": "cosmetic surgery --[part of]--> surgery --[has property]--> risks --[antonym of]--> stop risks",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "parental consent",
+      "stop risks",
+      "safe"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "parental consent --[not capable of]--> stop risks --[is a]--> safe",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "parental consent",
+      "stop risks",
+      "protect children"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 6
+      }
+    ],
+    "text": "parental consent --[not capable of]--> stop risks --[is a]--> protect children",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

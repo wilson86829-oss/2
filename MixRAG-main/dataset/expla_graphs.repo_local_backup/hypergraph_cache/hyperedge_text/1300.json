@@ -1,0 +1,5 @@
+{
+  "0": "assisted suicide --[causes]--> death --[has context]--> always wrong",
+  "1": "killing someone --[has context]--> wrong --[has context]--> always wrong",
+  "2": "assisted suicide --[causes]--> death --[has context]--> crime"
+}

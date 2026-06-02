@@ -1,0 +1,5 @@
+{
+  "0": "cannabis --[used for]--> people with illnesses --[desires]--> treat diseases --[causes]--> feel better",
+  "1": "people with illnesses --[desires]--> treat diseases --[causes]--> feel better --[has subevent]--> validation of cannabis",
+  "2": "treat diseases --[causes]--> feel better --[has subevent]--> validation of cannabis --[has property]--> should be legalized"
+}

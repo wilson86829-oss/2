@@ -1,0 +1,6 @@
+{
+  "0": "dangerous activities --[has context]--> war torn countries --[has subevent]--> missionary work --[has subevent]--> zealous adherence",
+  "1": "missionary work --[has subevent]--> zealous adherence --[created by]--> religious devotion --[causes]--> lives in danger",
+  "2": "war torn countries --[has subevent]--> missionary work --[has subevent]--> zealous adherence --[created by]--> religious devotion",
+  "3": "zealous adherence --[created by]--> religious devotion --[causes]--> lives in danger --[is a]--> unnecessary risk"
+}

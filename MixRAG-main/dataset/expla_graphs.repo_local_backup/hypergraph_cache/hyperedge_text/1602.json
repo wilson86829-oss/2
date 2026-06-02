@@ -1,0 +1,6 @@
+{
+  "0": "school uniforms --[has property]--> cheaper --[has property]--> desired by parents --[causes]--> implemented",
+  "1": "regular clothing --[not has property]--> cheaper --[has property]--> desired by parents --[causes]--> implemented",
+  "2": "clothing --[has property]--> school uniforms --[has property]--> cheaper --[has property]--> desired by parents",
+  "3": "clothing --[has property]--> regular clothing --[not has property]--> cheaper --[has property]--> desired by parents"
+}

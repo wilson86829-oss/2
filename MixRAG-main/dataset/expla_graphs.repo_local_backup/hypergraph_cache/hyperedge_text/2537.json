@@ -1,0 +1,6 @@
+{
+  "0": "urbanization --[capable of]--> pollution --[causes]--> bad air quality --[causes]--> sick",
+  "1": "bad air quality --[causes]--> sick --[part of]--> people --[part of]--> society",
+  "2": "sick --[part of]--> people --[part of]--> society --[desires]--> better life quality",
+  "3": "pollution --[causes]--> bad air quality --[causes]--> sick --[part of]--> people"
+}

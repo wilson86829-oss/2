@@ -1,0 +1,5 @@
+{
+  "0": "racial profiling --[used for]--> blacks --[part of]--> minor --[used for]--> set of race",
+  "1": "blacks --[part of]--> minor --[used for]--> set of race --[receives action]--> racism",
+  "2": "minor --[used for]--> set of race --[receives action]--> racism --[created by]--> racial profile"
+}

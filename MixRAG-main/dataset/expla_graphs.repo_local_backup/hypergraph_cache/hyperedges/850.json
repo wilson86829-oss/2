@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "private military",
+      "cannot control",
+      "war crimes",
+      "save us"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      }
+    ],
+    "text": "private military --[has property]--> cannot control --[causes]--> war crimes --[not has subevent]--> save us",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "cannot control",
+      "war crimes",
+      "save us",
+      "regular military"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "cannot control --[causes]--> war crimes --[not has subevent]--> save us --[desires]--> regular military",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "node_attrs": [
+      "cannot control",
+      "war crimes",
+      "save us",
+      "war profiteering"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 6
+      }
+    ],
+    "text": "cannot control --[causes]--> war crimes --[not has subevent]--> save us --[not part of]--> war profiteering",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      6,
+      4
+    ],
+    "node_attrs": [
+      "war crimes",
+      "save us",
+      "war profiteering",
+      "regular military"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not part of",
+        "dst": 4
+      }
+    ],
+    "text": "war crimes --[not has subevent]--> save us --[not part of]--> war profiteering --[not part of]--> regular military",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      3,
+      6,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "save us",
+      "war profiteering",
+      "regular military",
+      "legal boundaries"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "save us --[not part of]--> war profiteering --[not part of]--> regular military --[has property]--> legal boundaries",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "0": "homeopathic remedies --[synonym of]--> homeopathy --[is not a]--> scientific and effective --[capable of]--> provides",
+  "1": "provides --[has context]--> false hope --[capable of]--> hurt emotional feeling --[antonym of]--> provide emotional healing",
+  "2": "scientific and effective --[capable of]--> provides --[has context]--> false hope --[capable of]--> hurt emotional feeling",
+  "3": "scientific and effective --[capable of]--> provides --[has context]--> false hope --[not capable of]--> physical healing",
+  "4": "homeopathy --[is not a]--> scientific and effective --[capable of]--> provides --[has context]--> false hope"
+}

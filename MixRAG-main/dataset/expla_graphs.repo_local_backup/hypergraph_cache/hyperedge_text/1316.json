@@ -1,0 +1,7 @@
+{
+  "0": "homeopathy --[causes]--> homeopathic remedies --[receives action]--> checks quality --[causes]--> results available web",
+  "1": "homeopathy --[causes]--> homeopathic remedies --[receives action]--> checks quality --[created by]--> third party watchdog",
+  "2": "results available web --[causes]--> public knowledge --[causes]--> safety for users --[antonym of]--> dangerous",
+  "3": "homeopathic remedies --[receives action]--> checks quality --[created by]--> third party watchdog --[has property]--> reputable",
+  "4": "homeopathic remedies --[receives action]--> checks quality --[causes]--> results available web --[causes]--> public knowledge"
+}

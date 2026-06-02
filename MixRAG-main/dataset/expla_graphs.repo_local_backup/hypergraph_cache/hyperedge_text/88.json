@@ -1,0 +1,6 @@
+{
+  "0": "health issues --[has context]--> cancer --[not desires]--> legalized",
+  "1": "health issues --[created by]--> cannabis --[has property]--> bad for lungs --[created by]--> smoke inhalation",
+  "2": "cannabis --[has property]--> bad for lungs --[created by]--> smoke inhalation --[causes]--> cancer",
+  "3": "bad for lungs --[created by]--> smoke inhalation --[causes]--> cancer --[not desires]--> legalized"
+}

@@ -1,0 +1,4 @@
+{
+  "0": "missionaries --[has property]--> bias --[part of]--> selfish --[created by]--> going to places",
+  "1": "bias --[part of]--> selfish --[created by]--> going to places --[has subevent]--> not wanted"
+}

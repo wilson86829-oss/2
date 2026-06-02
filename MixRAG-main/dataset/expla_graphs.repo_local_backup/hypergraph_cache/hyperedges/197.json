@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "what they need",
+      "being harmed",
+      "cutting off resources",
+      "innocent people"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "used for",
+        "dst": 6
+      }
+    ],
+    "text": "what they need --[is not a]--> being harmed --[has context]--> cutting off resources --[used for]--> innocent people",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "blockades",
+      "oppress people",
+      "blockade of gaza",
+      "what they need"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not used for",
+        "dst": 3
+      }
+    ],
+    "text": "blockades --[used for]--> oppress people --[has context]--> blockade of gaza --[not used for]--> what they need",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "oppress people",
+      "blockade of gaza",
+      "what they need",
+      "being harmed"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 4
+      }
+    ],
+    "text": "oppress people --[has context]--> blockade of gaza --[not used for]--> what they need --[is not a]--> being harmed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "blockade of gaza",
+      "what they need",
+      "being harmed",
+      "cutting off resources"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not used for",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "blockade of gaza --[not used for]--> what they need --[is not a]--> being harmed --[has context]--> cutting off resources",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

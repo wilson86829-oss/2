@@ -1,0 +1,136 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "capital punishment",
+      "execution",
+      "deterrent",
+      "fear"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "capital punishment --[synonym of]--> execution --[is a]--> deterrent --[has property]--> fear",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      1,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "potential criminals",
+      "execution",
+      "deterrent",
+      "fear"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "potential criminals --[not desires]--> execution --[is a]--> deterrent --[has property]--> fear",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "capital punishment",
+      "execution",
+      "serious crime"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "capital punishment --[synonym of]--> execution --[has context]--> serious crime",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "potential criminals",
+      "execution",
+      "serious crime"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "potential criminals --[not desires]--> execution --[has context]--> serious crime",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

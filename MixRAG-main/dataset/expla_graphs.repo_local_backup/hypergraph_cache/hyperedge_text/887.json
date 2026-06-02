@@ -1,0 +1,4 @@
+{
+  "0": "telemarketing --[has property]--> scammers --[capable of]--> intrusive --[not part of]--> good",
+  "1": "scammers --[capable of]--> intrusive --[not part of]--> good --[used for]--> legitimate marketing"
+}

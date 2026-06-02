@@ -1,0 +1,136 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      2,
+      6
+    ],
+    "node_attrs": [
+      "private military places",
+      "location",
+      "get away"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 6
+      }
+    ],
+    "text": "private military places --[capable of]--> location --[not has subevent]--> get away",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "government",
+      "catch terrorists",
+      "location",
+      "places"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "government --[desires]--> catch terrorists --[desires]--> location --[is a]--> places",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "node_attrs": [
+      "government",
+      "catch terrorists",
+      "location",
+      "get away"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 6
+      }
+    ],
+    "text": "government --[desires]--> catch terrorists --[desires]--> location --[not has subevent]--> get away",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "private military places",
+      "location",
+      "places"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "private military places --[capable of]--> location --[is a]--> places",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

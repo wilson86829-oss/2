@@ -1,0 +1,6 @@
+{
+  "0": "guantanamo bay --[is a]--> prison --[is not a]--> necessary",
+  "1": "guantanamo bay --[is a]--> prison --[not capable of]--> house enemies",
+  "2": "guantanamo bay --[is a]--> prison --[has property]--> prisoners --[capable of]--> never charged",
+  "3": "prison --[has property]--> prisoners --[capable of]--> never charged --[has context]--> not guilty"
+}

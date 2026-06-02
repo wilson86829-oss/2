@@ -1,0 +1,7 @@
+{
+  "0": "doesn't deserve money --[not has subevent]--> financial support --[not causes]--> resources --[capable of]--> help the quality",
+  "1": "money to run --[synonym of]--> financial support --[not causes]--> resources --[capable of]--> help the quality",
+  "2": "wikipedia --[is a]--> unregulated --[has context]--> doesn't deserve money --[not has subevent]--> financial support",
+  "3": "wikipedia --[not desires]--> money to run --[synonym of]--> financial support --[not causes]--> resources",
+  "4": "unregulated --[has context]--> doesn't deserve money --[not has subevent]--> financial support --[not causes]--> resources"
+}

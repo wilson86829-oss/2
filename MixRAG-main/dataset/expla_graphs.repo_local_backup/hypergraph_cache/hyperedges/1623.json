@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      0,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "believe",
+      "church",
+      "allowed",
+      "banned"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "antonym of",
+        "dst": 5
+      }
+    ],
+    "text": "believe --[has context]--> church --[not desires]--> allowed --[antonym of]--> banned",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "some people",
+      "believe",
+      "church",
+      "personal decision"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      }
+    ],
+    "text": "some people --[not capable of]--> believe --[has context]--> church --[has context]--> personal decision",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      2,
+      0,
+      4
+    ],
+    "node_attrs": [
+      "some people",
+      "believe",
+      "church",
+      "allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "some people --[not capable of]--> believe --[has context]--> church --[not desires]--> allowed",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

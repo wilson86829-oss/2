@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "private military companies",
+      "security is bad",
+      "profit goes down"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      }
+    ],
+    "text": "private military companies --[not desires]--> security is bad --[causes]--> profit goes down",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "private military companies",
+      "security is bad",
+      "safety"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "private military companies --[not desires]--> security is bad --[has context]--> safety",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

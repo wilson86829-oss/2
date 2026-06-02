@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "space exploration",
+      "waste of money",
+      "too much money"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 3
+      }
+    ],
+    "text": "space exploration --[is not a]--> waste of money --[synonym of]--> too much money",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

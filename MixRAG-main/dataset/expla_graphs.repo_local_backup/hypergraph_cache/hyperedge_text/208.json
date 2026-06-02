@@ -1,0 +1,7 @@
+{
+  "0": "takeover --[has context]--> terror attacks --[at location]--> gaza strip --[has context]--> blockade",
+  "1": "iran --[is a]--> military regime --[desires]--> takeover --[has context]--> terror attacks",
+  "2": "military regime --[desires]--> takeover --[has context]--> terror attacks --[at location]--> gaza strip",
+  "3": "gaza strip --[has context]--> blockade --[has property]--> protect the people --[has subevent]--> peace in region",
+  "4": "terror attacks --[at location]--> gaza strip --[has context]--> blockade --[has property]--> protect the people"
+}

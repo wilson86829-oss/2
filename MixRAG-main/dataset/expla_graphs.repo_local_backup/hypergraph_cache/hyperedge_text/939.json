@@ -1,0 +1,5 @@
+{
+  "0": "telemarketing --[used for]--> people --[not part of]--> nuisance",
+  "1": "telemarketing --[used for]--> people --[part of]--> telemarketers",
+  "2": "telemarketing --[used for]--> people --[desires]--> making a living"
+}

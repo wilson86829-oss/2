@@ -1,0 +1,4 @@
+{
+  "0": "homeopathic medicines --[capable of]--> effectiveness --[created by]--> pharmaceutical ingredients --[not capable of]--> harmful",
+  "1": "effectiveness --[created by]--> pharmaceutical ingredients --[not capable of]--> harmful --[antonym of]--> harmless"
+}

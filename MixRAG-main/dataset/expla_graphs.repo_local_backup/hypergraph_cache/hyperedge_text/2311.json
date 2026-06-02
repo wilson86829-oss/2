@@ -1,0 +1,6 @@
+{
+  "0": "private military places --[capable of]--> location --[not has subevent]--> get away",
+  "1": "government --[desires]--> catch terrorists --[desires]--> location --[is a]--> places",
+  "2": "government --[desires]--> catch terrorists --[desires]--> location --[not has subevent]--> get away",
+  "3": "private military places --[capable of]--> location --[is a]--> places"
+}

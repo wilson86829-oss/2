@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      5,
+      2,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "people",
+      "gender",
+      "identity",
+      "claim"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "receives action",
+        "dst": 7
+      }
+    ],
+    "text": "people --[has property]--> gender --[part of]--> identity --[receives action]--> claim",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "gender",
+      "invented",
+      "redefine",
+      "gender-neutral"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      }
+    ],
+    "text": "gender --[has context]--> invented --[capable of]--> redefine --[has property]--> gender-neutral",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "invented",
+      "redefine",
+      "gender-neutral",
+      "acceptable gender definition"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "invented --[capable of]--> redefine --[has property]--> gender-neutral --[part of]--> acceptable gender definition",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      5,
+      2,
+      3,
+      0
+    ],
+    "node_attrs": [
+      "people",
+      "gender",
+      "invented",
+      "redefine"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 0
+      }
+    ],
+    "text": "people --[has property]--> gender --[has context]--> invented --[capable of]--> redefine",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "prostitution",
+      "forced into it",
+      "illegal"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "prostitution --[has context]--> forced into it --[desires]--> illegal",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "prostitution",
+      "long standing",
+      "illegal"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "prostitution --[not has context]--> long standing --[desires]--> illegal",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "prostitution",
+      "long standing",
+      "existence for long"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "prostitution --[not has context]--> long standing --[synonym of]--> existence for long",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "prostitution",
+      "forced into it",
+      "harmful"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "prostitution --[has context]--> forced into it --[synonym of]--> harmful",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

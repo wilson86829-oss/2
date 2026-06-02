@@ -1,0 +1,4 @@
+{
+  "0": "television --[has property]--> unreliable --[created by]--> edited --[not part of]--> valuable",
+  "1": "unreliable --[created by]--> edited --[not part of]--> valuable --[part of]--> information source"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "government --[receives action]--> money --[created by]--> citizens taxes --[has property]--> government's only source",
+  "1": "government --[receives action]--> money --[created by]--> citizens taxes --[used for]--> alieviate the debt",
+  "2": "citizens --[receives action]--> citizens taxes --[used for]--> alieviate the debt --[part of]--> carry the weight",
+  "3": "citizens --[receives action]--> citizens taxes --[has property]--> government's only source",
+  "4": "money --[created by]--> citizens taxes --[used for]--> alieviate the debt --[part of]--> carry the weight"
+}

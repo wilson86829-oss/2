@@ -1,0 +1,5 @@
+{
+  "0": "not punished immediately --[capable of]--> chance for rehabilitation --[capable of]--> offered to convicted --[has context]--> offenders",
+  "1": "not punished immediately --[capable of]--> chance for rehabilitation --[capable of]--> offered to convicted --[is not a]--> taken away",
+  "2": "three-strike offenders --[has context]--> not punished immediately --[capable of]--> chance for rehabilitation --[capable of]--> offered to convicted"
+}

@@ -1,0 +1,6 @@
+{
+  "0": "targeted murder --[not capable of]--> trial by jury --[has context]--> execution --[synonym of]--> assassination",
+  "1": "right --[has property]--> trial by jury --[has context]--> execution --[synonym of]--> assassination",
+  "2": "targeted murder --[is a]--> execution --[synonym of]--> assassination",
+  "3": "everybody --[has property]--> right --[has property]--> trial by jury --[has context]--> execution"
+}

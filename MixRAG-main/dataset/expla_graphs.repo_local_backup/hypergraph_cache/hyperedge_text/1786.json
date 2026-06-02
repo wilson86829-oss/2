@@ -1,0 +1,6 @@
+{
+  "0": "public schools --[capable of]--> non-religious --[not capable of]--> favour one religion --[created by]--> school prayer",
+  "1": "favour one religion --[is a]--> bad thing --[not created by]--> banned --[synonym of]--> not legal",
+  "2": "public schools --[capable of]--> non-religious --[not capable of]--> favour one religion --[is a]--> bad thing",
+  "3": "non-religious --[not capable of]--> favour one religion --[is a]--> bad thing --[not created by]--> banned"
+}

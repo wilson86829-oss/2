@@ -1,0 +1,5 @@
+{
+  "0": "organ trade --[used for]--> getting money --[capable of]--> acquire needed resources --[is a]--> benefit",
+  "1": "getting money --[capable of]--> acquire needed resources --[is a]--> benefit --[antonym of]--> harm",
+  "2": "poor --[desires]--> getting money --[capable of]--> acquire needed resources --[is a]--> benefit"
+}

@@ -1,0 +1,4 @@
+{
+  "0": "factory farming --[has property]--> bad --[is not a]--> humane --[synonym of]--> inhumane",
+  "1": "bad --[is not a]--> humane --[synonym of]--> inhumane --[receives action]--> banned"
+}

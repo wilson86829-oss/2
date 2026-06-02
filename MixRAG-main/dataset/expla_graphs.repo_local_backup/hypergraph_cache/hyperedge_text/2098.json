@@ -1,0 +1,7 @@
+{
+  "0": "zero-tolerance --[not used for]--> children --[not capable of]--> right from wrong",
+  "1": "zero-tolerance --[not used for]--> children --[part of]--> minors --[not capable of]--> maturity",
+  "2": "children --[part of]--> minors --[not capable of]--> maturity --[used for]--> right from wrong",
+  "3": "zero-tolerance --[is a]--> punitive system --[is a]--> too harsh",
+  "4": "zero-tolerance --[is a]--> punitive system --[synonym of]--> punishment"
+}

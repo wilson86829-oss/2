@@ -1,0 +1,180 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "anywhere",
+      "urbanization",
+      "combats crimes",
+      "increases crime rates"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "made of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not causes",
+        "dst": 6
+      }
+    ],
+    "text": "anywhere --[made of]--> urbanization --[capable of]--> combats crimes --[not causes]--> increases crime rates",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      5,
+      7
+    ],
+    "node_attrs": [
+      "anywhere",
+      "urbanization",
+      "plants trees",
+      "pollution"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "made of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not causes",
+        "dst": 7
+      }
+    ],
+    "text": "anywhere --[made of]--> urbanization --[capable of]--> plants trees --[not causes]--> pollution",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "criminals",
+      "anywhere",
+      "urbanization",
+      "combats crimes"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "at location",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "made of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 4
+      }
+    ],
+    "text": "criminals --[at location]--> anywhere --[made of]--> urbanization --[capable of]--> combats crimes",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "node_attrs": [
+      "criminals",
+      "anywhere",
+      "urbanization",
+      "plants trees"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "at location",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "made of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 5
+      }
+    ],
+    "text": "criminals --[at location]--> anywhere --[made of]--> urbanization --[capable of]--> plants trees",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "criminals",
+      "anywhere",
+      "rural areas"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "at location",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "made of",
+        "dst": 3
+      }
+    ],
+    "text": "criminals --[at location]--> anywhere --[made of]--> rural areas",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

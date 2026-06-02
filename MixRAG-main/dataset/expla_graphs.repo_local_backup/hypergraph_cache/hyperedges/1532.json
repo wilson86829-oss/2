@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      7
+    ],
+    "node_attrs": [
+      "capital punishment",
+      "killing",
+      "to live"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 7
+      }
+    ],
+    "text": "capital punishment --[has property]--> killing --[antonym of]--> to live",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "capital punishment",
+      "makes society safer",
+      "benefits society",
+      "end"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "capital punishment --[has property]--> makes society safer --[is a]--> benefits society --[not desires]--> end",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      3,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "capital punishment",
+      "makes society safer",
+      "benefits society",
+      "always wrong"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has property",
+        "dst": 6
+      }
+    ],
+    "text": "capital punishment --[has property]--> makes society safer --[is a]--> benefits society --[not has property]--> always wrong",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

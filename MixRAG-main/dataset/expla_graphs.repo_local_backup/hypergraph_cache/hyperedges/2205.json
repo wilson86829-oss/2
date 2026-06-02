@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      4,
+      0
+    ],
+    "node_attrs": [
+      "students",
+      "attend college",
+      "go to college",
+      "pay for college"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 0
+      }
+    ],
+    "text": "students --[desires]--> attend college --[has context]--> go to college --[has subevent]--> pay for college",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "attend college",
+      "go to college",
+      "pay for college",
+      "government's responsibility"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not part of",
+        "dst": 1
+      }
+    ],
+    "text": "attend college --[has context]--> go to college --[has subevent]--> pay for college --[not part of]--> government's responsibility",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "students",
+      "pay for college",
+      "government's responsibility"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not part of",
+        "dst": 1
+      }
+    ],
+    "text": "students --[has property]--> pay for college --[not part of]--> government's responsibility",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

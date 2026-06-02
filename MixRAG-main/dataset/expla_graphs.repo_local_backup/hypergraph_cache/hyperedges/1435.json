@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      2,
+      0
+    ],
+    "node_attrs": [
+      "the right",
+      "bear arms",
+      "granted by",
+      "the second amendment"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      }
+    ],
+    "text": "the right --[used for]--> bear arms --[is a]--> granted by --[has context]--> the second amendment",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "bear arms",
+      "granted by",
+      "the second amendment",
+      "the constitution"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      }
+    ],
+    "text": "bear arms --[is a]--> granted by --[has context]--> the second amendment --[part of]--> the constitution",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

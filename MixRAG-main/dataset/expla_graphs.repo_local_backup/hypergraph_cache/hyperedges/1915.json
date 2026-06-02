@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "priests",
+      "celibacy",
+      "catholicism",
+      "catholic religion"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "priests --[has subevent]--> celibacy --[part of]--> catholicism --[is a]--> catholic religion",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "vow of celibacy",
+      "priests",
+      "celibacy",
+      "catholicism"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      }
+    ],
+    "text": "vow of celibacy --[part of]--> priests --[has subevent]--> celibacy --[part of]--> catholicism",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "no celibacy",
+      "priests",
+      "celibacy",
+      "catholicism"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      }
+    ],
+    "text": "no celibacy --[not part of]--> priests --[has subevent]--> celibacy --[part of]--> catholicism",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

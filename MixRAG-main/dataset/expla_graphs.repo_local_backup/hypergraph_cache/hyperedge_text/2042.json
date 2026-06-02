@@ -1,0 +1,6 @@
+{
+  "0": "capital punishment --[synonym of]--> execution --[is a]--> deterrent --[has property]--> fear",
+  "1": "potential criminals --[not desires]--> execution --[is a]--> deterrent --[has property]--> fear",
+  "2": "capital punishment --[synonym of]--> execution --[has context]--> serious crime",
+  "3": "potential criminals --[not desires]--> execution --[has context]--> serious crime"
+}

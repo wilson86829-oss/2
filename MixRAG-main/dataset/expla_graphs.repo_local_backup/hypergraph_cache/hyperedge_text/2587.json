@@ -1,0 +1,7 @@
+{
+  "0": "religion --[made of]--> morals and values --[used for]--> culture --[made of]--> beliefs and practices",
+  "1": "beliefs and practices --[part of]--> community --[used for]--> people --[has property]--> freedom of religion",
+  "2": "morals and values --[used for]--> culture --[made of]--> beliefs and practices --[part of]--> community",
+  "3": "culture --[made of]--> beliefs and practices --[part of]--> community --[used for]--> people",
+  "4": "community --[used for]--> people --[has property]--> freedom of religion --[used for]--> different religions"
+}

@@ -1,0 +1,6 @@
+{
+  "0": "families --[not capable of]--> affording uniforms --[capable of]--> income differences --[capable of]--> divide",
+  "1": "affording uniforms --[capable of]--> income differences --[capable of]--> divide --[part of]--> students",
+  "2": "school uniforms --[desires]--> money --[used for]--> families --[not capable of]--> affording uniforms",
+  "3": "money --[used for]--> families --[not capable of]--> affording uniforms --[capable of]--> income differences"
+}

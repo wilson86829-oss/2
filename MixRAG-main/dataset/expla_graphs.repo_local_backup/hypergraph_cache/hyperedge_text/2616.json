@@ -1,0 +1,7 @@
+{
+  "0": "marriage --[is a]--> union of people --[capable of]--> children --[desires]--> healthy relationships",
+  "1": "marriages --[is a]--> union of people --[capable of]--> children --[desires]--> healthy relationships",
+  "2": "union of people --[capable of]--> children --[desires]--> healthy relationships --[not part of]--> most marriages",
+  "3": "children --[desires]--> healthy relationships --[not part of]--> most marriages --[is not a]--> benefital to chilren",
+  "4": "union of people --[capable of]--> children --[desires]--> healthy relationships --[is a]--> benefital to chilren"
+}

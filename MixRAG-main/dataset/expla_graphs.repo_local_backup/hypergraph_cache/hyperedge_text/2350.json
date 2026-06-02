@@ -1,0 +1,5 @@
+{
+  "0": "organ trade --[not capable of]--> murder --[has context]--> dangerous",
+  "1": "organ trade --[not capable of]--> murder --[synonym of]--> kill people",
+  "2": "organ trade --[causes]--> source of income --[is not a]--> dangerous"
+}

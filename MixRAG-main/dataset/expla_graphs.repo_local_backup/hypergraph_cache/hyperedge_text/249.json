@@ -1,0 +1,7 @@
+{
+  "0": "military --[has context]--> equal opportunity employer --[desires]--> women --[has property]--> advantages",
+  "1": "military --[has property]--> diverse efforts --[causes]--> advantages --[has context]--> many areas",
+  "2": "women --[has property]--> advantages --[has context]--> many areas --[not used for]--> men",
+  "3": "equal opportunity employer --[desires]--> women --[has property]--> advantages --[has context]--> many areas",
+  "4": "diverse efforts --[causes]--> advantages --[has context]--> many areas --[not used for]--> men"
+}

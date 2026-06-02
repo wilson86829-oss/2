@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      6,
+      3,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "increased frugality",
+      "only way",
+      "survival",
+      "survive"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "is not a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 2
+      }
+    ],
+    "text": "increased frugality --[is not a]--> only way --[has context]--> survival --[part of]--> survive",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "humans",
+      "species",
+      "survive"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "humans --[part of]--> species --[capable of]--> survive",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      6,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "austerity",
+      "increased frugality",
+      "only way",
+      "survival"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "is not a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      }
+    ],
+    "text": "austerity --[synonym of]--> increased frugality --[is not a]--> only way --[has context]--> survival",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

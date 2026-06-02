@@ -1,0 +1,173 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      5,
+      6,
+      1
+    ],
+    "node_attrs": [
+      "occur",
+      "cities",
+      "metropolis",
+      "crime ridden"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not at location",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "is not a",
+        "dst": 1
+      }
+    ],
+    "text": "occur --[not at location]--> cities --[synonym of]--> metropolis --[is not a]--> crime ridden",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "occur",
+      "cities",
+      "metropolis",
+      "too crowded"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not at location",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "is not a",
+        "dst": 7
+      }
+    ],
+    "text": "occur --[not at location]--> cities --[synonym of]--> metropolis --[is not a]--> too crowded",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      2,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "crimes",
+      "occur",
+      "cities",
+      "metropolis"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not at location",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "crimes --[capable of]--> occur --[not at location]--> cities --[synonym of]--> metropolis",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "crimes",
+      "occur",
+      "country"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 3
+      }
+    ],
+    "text": "crimes --[capable of]--> occur --[at location]--> country",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      0,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "crimes",
+      "occur",
+      "suburbs"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 4
+      }
+    ],
+    "text": "crimes --[capable of]--> occur --[at location]--> suburbs",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

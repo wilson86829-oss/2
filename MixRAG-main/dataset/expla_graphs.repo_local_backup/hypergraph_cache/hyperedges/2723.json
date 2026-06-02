@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      5,
+      7
+    ],
+    "node_attrs": [
+      "marriage",
+      "divorce",
+      "very common",
+      "marriage irrelevant"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 7
+      }
+    ],
+    "text": "marriage --[capable of]--> divorce --[has property]--> very common --[causes]--> marriage irrelevant",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      5,
+      7,
+      4
+    ],
+    "node_attrs": [
+      "divorce",
+      "very common",
+      "marriage irrelevant",
+      "abandoned"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "divorce --[has property]--> very common --[causes]--> marriage irrelevant --[desires]--> abandoned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "marriage",
+      "existed for centuries",
+      "not relevant today",
+      "abandoned"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "marriage --[has context]--> existed for centuries --[has property]--> not relevant today --[desires]--> abandoned",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      2,
+      3,
+      6
+    ],
+    "node_attrs": [
+      "marriage",
+      "existed for centuries",
+      "not relevant today",
+      "out of date"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "marriage --[has context]--> existed for centuries --[has property]--> not relevant today --[synonym of]--> out of date",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

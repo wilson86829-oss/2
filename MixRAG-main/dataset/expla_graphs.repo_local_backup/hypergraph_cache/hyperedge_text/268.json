@@ -1,0 +1,5 @@
+{
+  "0": "animal --[part of]--> being --[synonym of]--> live creatures --[not desires]--> treating badly",
+  "1": "being --[synonym of]--> live creatures --[not desires]--> treating badly --[not part of]--> humane",
+  "2": "being --[synonym of]--> live creatures --[not desires]--> treating badly --[used for]--> animals"
+}

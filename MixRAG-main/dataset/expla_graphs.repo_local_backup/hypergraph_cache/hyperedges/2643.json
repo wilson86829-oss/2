@@ -1,0 +1,129 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "christians",
+      "research",
+      "medical discoveries",
+      "tax subsidized"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      }
+    ],
+    "text": "christians --[not desires]--> research --[synonym of]--> medical discoveries --[not desires]--> tax subsidized",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "embryonic stem cell",
+      "medical discoveries",
+      "tax subsidized"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 3
+      }
+    ],
+    "text": "embryonic stem cell --[capable of]--> medical discoveries --[not desires]--> tax subsidized",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "embryonic stem cell",
+      "controversial",
+      "against religious beliefs"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has context",
+        "dst": 6
+      }
+    ],
+    "text": "embryonic stem cell --[is a]--> controversial --[has context]--> against religious beliefs",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      5,
+      3
+    ],
+    "node_attrs": [
+      "embryonic stem cell",
+      "controversial",
+      "tax subsidized"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 3
+      }
+    ],
+    "text": "embryonic stem cell --[is a]--> controversial --[not desires]--> tax subsidized",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

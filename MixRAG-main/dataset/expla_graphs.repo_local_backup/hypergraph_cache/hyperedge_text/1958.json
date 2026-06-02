@@ -1,0 +1,5 @@
+{
+  "0": "some healing --[receives action]--> requires intervention --[created by]--> medical doctors --[not created by]--> natural products",
+  "1": "requires intervention --[created by]--> medical doctors --[not created by]--> natural products --[synonym of]--> natural",
+  "2": "requires intervention --[created by]--> medical doctors --[not created by]--> natural products --[synonym of]--> green"
+}

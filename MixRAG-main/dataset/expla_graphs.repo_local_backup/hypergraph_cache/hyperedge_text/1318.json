@@ -1,0 +1,5 @@
+{
+  "0": "gender --[created by]--> nature --[capable of]--> being altered --[part of]--> sex selection",
+  "1": "nature --[capable of]--> being altered --[part of]--> sex selection --[is a]--> safe",
+  "2": "being altered --[part of]--> sex selection --[is a]--> safe --[is not a]--> bad idea"
+}

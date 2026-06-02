@@ -1,0 +1,6 @@
+{
+  "0": "stem cell research --[has property]--> medically unique benefits --[used for]--> serious illnesses --[has context]--> people",
+  "1": "people --[has context]--> millions of lives --[receives action]--> help cure --[receives action]--> should be subsidized",
+  "2": "serious illnesses --[has context]--> people --[has context]--> millions of lives --[receives action]--> help cure",
+  "3": "medically unique benefits --[used for]--> serious illnesses --[has context]--> people --[has context]--> millions of lives"
+}

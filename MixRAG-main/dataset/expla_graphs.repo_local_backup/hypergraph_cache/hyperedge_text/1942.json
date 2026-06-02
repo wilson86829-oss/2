@@ -1,0 +1,7 @@
+{
+  "0": "war on drugs --[has property]--> unregulated black markets --[receives action]--> legalization --[has context]--> end the war",
+  "1": "war on drugs --[has property]--> unregulated black markets --[receives action]--> legalization --[causes]--> regulated",
+  "2": "war on drugs --[has property]--> unregulated black markets --[not causes]--> less harm",
+  "3": "unregulated black markets --[receives action]--> legalization --[causes]--> regulated --[causes]--> less harm",
+  "4": "war on drugs --[has property]--> long standing --[has property]--> not effective"
+}

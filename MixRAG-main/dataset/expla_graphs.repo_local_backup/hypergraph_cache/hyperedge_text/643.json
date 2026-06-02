@@ -1,0 +1,7 @@
+{
+  "0": "private --[antonym of]--> public --[desires]--> freedom --[desires]--> criminal has right",
+  "1": "public --[desires]--> freedom --[desires]--> criminal has right --[receives action]--> defend",
+  "2": "freedom --[desires]--> criminal has right --[receives action]--> defend --[has context]--> lawyer",
+  "3": "criminal has right --[receives action]--> defend --[has context]--> lawyer --[has context]--> public defender",
+  "4": "high expenses --[has context]--> private --[antonym of]--> public --[desires]--> freedom"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "without student loans --[causes]--> many students --[receives action]--> have insufficient money --[used for]--> go to college",
+  "1": "many students --[receives action]--> have insufficient money --[used for]--> go to college --[causes]--> student loans",
+  "2": "go to college --[causes]--> student loans --[is a]--> burdensome --[capable of]--> stressful for students",
+  "3": "student loans --[is a]--> burdensome --[capable of]--> stressful for students --[desires]--> subsidized",
+  "4": "have insufficient money --[used for]--> go to college --[causes]--> student loans --[is a]--> burdensome"
+}

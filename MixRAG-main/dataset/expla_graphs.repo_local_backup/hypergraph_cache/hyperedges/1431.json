@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      5,
+      2,
+      1
+    ],
+    "node_attrs": [
+      "abolishing mandatory retirement",
+      "protect older workers",
+      "age discrimination",
+      "prejudice"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 1
+      }
+    ],
+    "text": "abolishing mandatory retirement --[causes]--> protect older workers --[not part of]--> age discrimination --[has context]--> prejudice",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

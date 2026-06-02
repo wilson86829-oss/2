@@ -1,0 +1,6 @@
+{
+  "0": "wikipedia --[capable of]--> accessed by anyone --[causes]--> edited by anyone --[causes]--> information wikipedia",
+  "1": "accessed by anyone --[causes]--> edited by anyone --[causes]--> information wikipedia --[receives action]--> cannot be trusted",
+  "2": "edited by anyone --[causes]--> information wikipedia --[receives action]--> cannot be trusted --[has subevent]--> especially for research",
+  "3": "information wikipedia --[receives action]--> cannot be trusted --[has subevent]--> especially for research --[not capable of]--> helpful tool"
+}

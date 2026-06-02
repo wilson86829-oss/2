@@ -1,0 +1,7 @@
+{
+  "0": "taxpayer money --[has property]--> site --[capable of]--> runs smoothly --[synonym of]--> runs well",
+  "1": "taxpayer money --[created by]--> people --[desires]--> essential services",
+  "2": "taxpayer money --[created by]--> people --[synonym of]--> citizens",
+  "3": "donations --[capable of]--> fund --[has property]--> site --[capable of]--> runs smoothly",
+  "4": "fund --[has property]--> site --[capable of]--> runs smoothly --[synonym of]--> runs well"
+}

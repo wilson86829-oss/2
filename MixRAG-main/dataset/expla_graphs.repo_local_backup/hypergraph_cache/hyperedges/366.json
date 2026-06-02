@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "missionary work",
+      "the needy",
+      "food assistance",
+      "should be allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "missionary work --[used for]--> the needy --[desires]--> food assistance --[desires]--> should be allowed",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      6,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "help",
+      "missionaries",
+      "proselytising",
+      "missionary work"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "created by",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      }
+    ],
+    "text": "help --[created by]--> missionaries --[has property]--> proselytising --[part of]--> missionary work",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      6,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "missionaries",
+      "proselytising",
+      "missionary work",
+      "the needy"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      }
+    ],
+    "text": "missionaries --[has property]--> proselytising --[part of]--> missionary work --[used for]--> the needy",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "proselytising",
+      "missionary work",
+      "the needy",
+      "food assistance"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "proselytising --[part of]--> missionary work --[used for]--> the needy --[desires]--> food assistance",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,51 @@
+Scene Graphs — relation-aware expert2: FROZEN STATUS
+=====================================================
+
+As of freeze: this track is a completed gating/evaluation line, not an active
+training or micro-tuning line.
+
+What has been established
+-------------------------
+1) Hard-case dev subset (64 indices, parallel-edge / different-relation ranked):
+   /root/autodl-tmp/MixRAG-experiment-runs/scene_graphs_hard_case_dev_ids_64.txt
+
+2) Hard-case regression script (forward-only, no training):
+   MixRAG-main/scripts/scene_graphs_hard_case_regression.py
+
+3) Workflow / promotion rules:
+   MixRAG-main/SCENE_GRAPHS_RELATION_AWARE_WORKFLOW.txt
+
+4) Disambiguation-aware trust in e2_low_align_fallback when
+   hyperedge_match_mode == relation_aware (uses _last_hyperedge_relation_disambiguations
+   with configurable d_ref; see src/model/gnn.py).
+
+Scene_graphs hard-case gate preference for d_ref (NOT global default)
+----------------------------------------------------------------------
+When running the locked hard-case regression for scene_graphs, pass explicitly:
+
+  --expert2_fallback_d_ref 16
+
+Rationale: a tiny sweep (d_ref in {4, 8, 16}) showed d_ref=16 gave the lowest
+loss_mean on the 64-id set with unchanged alignment metrics; the gain vs d_ref=8
+was ~1e-3 — too small to justify further d_ref work or global default changes.
+config.py / parse_args_llama defaults remain unchanged unless explicitly decided
+project-wide.
+
+Important limitation
+--------------------
+The numerical edge over d_ref=8 is very small. Do not interpret this freeze as
+evidence that scene_graphs relation-aware matching is “solved” for end-to-end
+training; it is “good enough” to stop spending time on this axis without a new
+hypothesis.
+
+Freeze rule
+-----------
+Do NOT continue tuning scene_graphs relation-aware matching, d_ref, or related
+expert2 knobs on this line unless a genuinely new expert2 hypothesis appears.
+No more d_ref sweeps. No long training on this line under the freeze.
+
+Reuse later
+-----------
+See SCENE_GRAPHS_HARD_CASE_GATE_COMMAND.txt for the frozen command template.
+Re-run regression after any future expert2 change that touches relation-aware
+matching; compare JSON metrics per SCENE_GRAPHS_RELATION_AWARE_WORKFLOW.txt.

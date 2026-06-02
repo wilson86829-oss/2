@@ -1,0 +1,6 @@
+{
+  "0": "entrapment --[created by]--> criminal can refuse --[synonym of]--> deception --[capable of]--> good",
+  "1": "criminal can refuse --[synonym of]--> deception --[capable of]--> good --[synonym of]--> positive",
+  "2": "entrapment --[has context]--> criminal --[capable of]--> refuse",
+  "3": "deception --[capable of]--> good --[synonym of]--> positive --[desires]--> done properly"
+}

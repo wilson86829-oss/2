@@ -1,0 +1,6 @@
+{
+  "0": "three strikes law --[capable of]--> escalate nonviolent offenses --[has property]--> too harsh --[causes]--> unfair sentences",
+  "1": "three strikes law --[capable of]--> escalate nonviolent offenses --[has property]--> too harsh --[causes]--> court backlogs",
+  "2": "escalate nonviolent offenses --[has property]--> too harsh --[causes]--> unfair sentences --[not has property]--> effective",
+  "3": "escalate nonviolent offenses --[has property]--> too harsh --[causes]--> court backlogs --[not has property]--> effective"
+}

@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "zero tolerance policies",
+      "minor infractions",
+      "give second chances",
+      "rehabilitation"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has subevent",
+        "dst": 3
+      }
+    ],
+    "text": "zero tolerance policies --[used for]--> minor infractions --[not desires]--> give second chances --[not has subevent]--> rehabilitation",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

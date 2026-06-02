@@ -1,0 +1,6 @@
+{
+  "0": "olympic games --[capable of]--> boosting tourism --[causes]--> lots of money --[capable of]--> meet games costs",
+  "1": "olympic games --[capable of]--> boosting tourism --[causes]--> lots of money --[causes]--> economic benefits",
+  "2": "boosting tourism --[causes]--> lots of money --[capable of]--> meet games costs --[not receives action]--> host cities spend",
+  "3": "boosting tourism --[causes]--> lots of money --[capable of]--> meet games costs --[not has property]--> tax payer funded"
+}

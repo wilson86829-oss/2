@@ -1,0 +1,6 @@
+{
+  "0": "dad --[receives action]--> staying home --[has property]--> no paid work --[has context]--> has no value",
+  "1": "staying home --[has property]--> no paid work --[has context]--> has no value --[has context]--> no economic value",
+  "2": "has no value --[has context]--> no economic value --[has context]--> he should work --[antonym of]--> stay at home",
+  "3": "no paid work --[has context]--> has no value --[has context]--> no economic value --[has context]--> he should work"
+}

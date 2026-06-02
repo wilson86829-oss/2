@@ -1,0 +1,4 @@
+{
+  "0": "each person --[has property]--> choice --[part of]--> personal decision --[used for]--> vote or not",
+  "1": "each person --[has property]--> choice --[used for]--> voting"
+}

@@ -1,0 +1,6 @@
+{
+  "0": "telemarketing --[capable of]--> meeting a need --[has context]--> some people",
+  "1": "telemarketing --[capable of]--> meeting a need --[has context]--> selling wanted goods --[has context]--> something",
+  "2": "telemarketing --[capable of]--> meeting a need --[has context]--> selling wanted goods --[is a]--> legitimate",
+  "3": "telemarketing --[capable of]--> meeting a need --[has context]--> selling wanted goods --[part of]--> economy"
+}

@@ -1,0 +1,4 @@
+{
+  "0": "flag --[is a]--> cloth --[made of]--> scrap of material --[capable of]--> burn",
+  "1": "cloth --[made of]--> scrap of material --[capable of]--> burn --[not part of]--> wrong"
+}

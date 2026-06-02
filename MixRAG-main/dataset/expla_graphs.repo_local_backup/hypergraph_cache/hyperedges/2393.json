@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "job opportunities",
+      "healthy economy",
+      "damage countryside",
+      "growing population"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 5
+      }
+    ],
+    "text": "job opportunities --[causes]--> healthy economy --[not part of]--> damage countryside --[part of]--> growing population",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      4,
+      5,
+      2
+    ],
+    "node_attrs": [
+      "healthy economy",
+      "damage countryside",
+      "growing population",
+      "urbanisation"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 2
+      }
+    ],
+    "text": "healthy economy --[not part of]--> damage countryside --[part of]--> growing population --[desires]--> urbanisation",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "damage countryside",
+      "growing population",
+      "urbanisation",
+      "unfortunate reality"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "part of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      }
+    ],
+    "text": "damage countryside --[part of]--> growing population --[desires]--> urbanisation --[has property]--> unfortunate reality",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "urbanisation",
+      "unfortunate reality",
+      "accept urban sprawl",
+      "unavoidable"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has subevent",
+        "dst": 7
+      }
+    ],
+    "text": "urbanisation --[has property]--> unfortunate reality --[receives action]--> accept urban sprawl --[has subevent]--> unavoidable",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      5,
+      2,
+      3,
+      6
+    ],
+    "node_attrs": [
+      "growing population",
+      "urbanisation",
+      "unfortunate reality",
+      "accept urban sprawl"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 6
+      }
+    ],
+    "text": "growing population --[desires]--> urbanisation --[has property]--> unfortunate reality --[receives action]--> accept urban sprawl",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

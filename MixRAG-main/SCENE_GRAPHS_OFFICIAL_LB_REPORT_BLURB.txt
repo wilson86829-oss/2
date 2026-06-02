@@ -1,0 +1,4 @@
+Reusable report blurb — Scene Graphs official/full low-budget validation
+========================================================================
+
+On the official Scene Graphs train/val/test split, we ran a two-arm comparison (baseline vs. locked hyper mainline: paper_track with e2_low_align_fallback and relation-aware hyperedge matching) under a deliberately capped training budget (max_train_batches=3000), with all other key training hyperparameters aligned between arms. We evaluated at two random seeds (0 and 1). At both seeds, locked hyper achieved higher test accuracy than baseline; the two-seed mean gap is approximately +1.1 percentage points. We describe this as a stable positive low-budget trend on the real split; it is not equivalent to a final full-training official benchmark and should not be cited as such without an explicit richer training protocol.

@@ -1,0 +1,4 @@
+{
+  "0": "war --[causes]--> combat --[receives action]--> needs support --[created by]--> other war roles",
+  "1": "war --[causes]--> combat --[receives action]--> needs support --[has property]--> vital"
+}

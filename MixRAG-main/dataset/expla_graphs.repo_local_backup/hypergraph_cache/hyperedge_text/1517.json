@@ -1,0 +1,5 @@
+{
+  "0": "expensive --[synonym of]--> cost --[not capable of]--> too high --[synonym of]--> too much",
+  "1": "olympics --[is not a]--> expensive --[synonym of]--> cost --[not capable of]--> too high",
+  "2": "olympics --[is not a]--> expensive --[has context]--> care about spending"
+}

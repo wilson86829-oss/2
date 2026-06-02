@@ -1,0 +1,6 @@
+{
+  "0": "missionaries --[causes]--> convert others --[has context]--> christian religious beliefs --[has context]--> see as superior",
+  "1": "convert others --[has context]--> christian religious beliefs --[has context]--> see as superior --[has property]--> questionable",
+  "2": "see as superior --[has property]--> questionable --[has context]--> assimilation --[used for]--> other cultures",
+  "3": "christian religious beliefs --[has context]--> see as superior --[has property]--> questionable --[has context]--> assimilation"
+}

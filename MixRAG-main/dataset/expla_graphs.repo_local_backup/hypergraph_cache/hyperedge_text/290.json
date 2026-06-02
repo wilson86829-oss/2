@@ -1,0 +1,7 @@
+{
+  "0": "increases --[has context]--> food supply --[is a]--> economy of scale --[causes]--> get more food",
+  "1": "food supply --[is a]--> economy of scale --[causes]--> get more food --[capable of]--> at cheaper price",
+  "2": "by using --[has context]--> factory farming --[capable of]--> mass food production --[causes]--> increases",
+  "3": "factory farming --[capable of]--> mass food production --[causes]--> increases --[has context]--> food supply",
+  "4": "mass food production --[causes]--> increases --[has context]--> food supply --[is a]--> economy of scale"
+}

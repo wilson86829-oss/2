@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "single people",
+      "marriage",
+      "superior"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has property",
+        "dst": 5
+      }
+    ],
+    "text": "single people --[not desires]--> marriage --[not has property]--> superior",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

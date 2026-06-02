@@ -1,0 +1,6 @@
+{
+  "0": "lawyers --[capable of]--> integrity --[desires]--> rewards --[not part of]--> money",
+  "1": "people --[desires]--> court appointed attorney --[part of]--> lawyers --[capable of]--> integrity",
+  "2": "court appointed attorney --[part of]--> lawyers --[capable of]--> integrity --[desires]--> rewards",
+  "3": "public defenders --[synonym of]--> court appointed attorney --[part of]--> lawyers --[capable of]--> integrity"
+}

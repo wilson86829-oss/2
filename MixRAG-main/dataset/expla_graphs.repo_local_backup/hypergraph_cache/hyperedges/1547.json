@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "women",
+      "physically stronger",
+      "physically weaker"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 2
+      }
+    ],
+    "text": "women --[capable of]--> physically stronger --[antonym of]--> physically weaker",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "men",
+      "physically stronger",
+      "physically weaker"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "antonym of",
+        "dst": 2
+      }
+    ],
+    "text": "men --[is not a]--> physically stronger --[antonym of]--> physically weaker",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

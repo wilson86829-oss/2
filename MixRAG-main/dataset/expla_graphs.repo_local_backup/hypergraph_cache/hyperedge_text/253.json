@@ -1,0 +1,7 @@
+{
+  "0": "security risk --[created by]--> hamas --[has context]--> terrorism --[at location]--> israel",
+  "1": "hamas --[has context]--> terrorism --[at location]--> israel --[part of]--> the gaza strip",
+  "2": "the gaza strip --[desires]--> stability --[desires]--> cut of resources --[not desires]--> lifting the blockade",
+  "3": "terrorism --[at location]--> israel --[part of]--> the gaza strip --[desires]--> stability",
+  "4": "israel --[part of]--> the gaza strip --[desires]--> stability --[desires]--> cut of resources"
+}

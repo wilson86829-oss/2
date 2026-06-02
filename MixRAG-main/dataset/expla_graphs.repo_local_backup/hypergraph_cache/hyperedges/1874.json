@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "wikipedia",
+      "private entity",
+      "edited",
+      "not experts"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      }
+    ],
+    "text": "wikipedia --[is a]--> private entity --[has subevent]--> edited --[made of]--> not experts",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "private entity",
+      "edited",
+      "not experts",
+      "subsidized"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has subevent",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "made of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not receives action",
+        "dst": 4
+      }
+    ],
+    "text": "private entity --[has subevent]--> edited --[made of]--> not experts --[not receives action]--> subsidized",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

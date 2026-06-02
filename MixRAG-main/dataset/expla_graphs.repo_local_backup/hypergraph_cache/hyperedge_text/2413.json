@@ -1,0 +1,7 @@
+{
+  "0": "behave certain way --[causes]--> breaking the law --[not created by]--> honest police work --[not part of]--> false situations",
+  "1": "honest police work --[not part of]--> false situations --[not has property]--> fair --[not used for]--> entrapment",
+  "2": "false situations --[not has property]--> fair --[not used for]--> entrapment --[has property]--> illegal",
+  "3": "tricks criminals --[causes]--> behave certain way --[causes]--> breaking the law --[not created by]--> honest police work",
+  "4": "breaking the law --[not created by]--> honest police work --[not part of]--> false situations --[not has property]--> fair"
+}

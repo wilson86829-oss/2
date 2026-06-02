@@ -1,0 +1,6 @@
+{
+  "0": "marijuana --[has property]--> health benefits --[at location]--> person using marijuana --[causes]--> misunderstanding other drugs",
+  "1": "person using marijuana --[causes]--> misunderstanding other drugs --[causes]--> willing to try --[causes]--> more hardcore drug",
+  "2": "misunderstanding other drugs --[causes]--> willing to try --[causes]--> more hardcore drug --[synonym of]--> more dangerous substances",
+  "3": "health benefits --[at location]--> person using marijuana --[causes]--> misunderstanding other drugs --[causes]--> willing to try"
+}

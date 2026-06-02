@@ -1,0 +1,5 @@
+{
+  "0": "factory farming --[has property]--> animals --[used for]--> food --[used for]--> growing population",
+  "1": "factory farming --[has property]--> animals --[used for]--> food --[has property]--> necessary",
+  "2": "animals --[used for]--> food --[has property]--> necessary --[not has context]--> abuses"
+}

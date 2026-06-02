@@ -1,0 +1,7 @@
+{
+  "0": "job opportunities --[causes]--> healthy economy --[not part of]--> damage countryside --[part of]--> growing population",
+  "1": "healthy economy --[not part of]--> damage countryside --[part of]--> growing population --[desires]--> urbanisation",
+  "2": "damage countryside --[part of]--> growing population --[desires]--> urbanisation --[has property]--> unfortunate reality",
+  "3": "urbanisation --[has property]--> unfortunate reality --[receives action]--> accept urban sprawl --[has subevent]--> unavoidable",
+  "4": "growing population --[desires]--> urbanisation --[has property]--> unfortunate reality --[receives action]--> accept urban sprawl"
+}

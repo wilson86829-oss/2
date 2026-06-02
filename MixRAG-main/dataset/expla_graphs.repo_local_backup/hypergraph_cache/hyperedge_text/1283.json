@@ -1,0 +1,4 @@
+{
+  "0": "parents --[synonym of]--> legal guardian --[capable of]--> stay at home --[is a]--> choice",
+  "1": "legal guardian --[capable of]--> stay at home --[is a]--> choice --[not desires]--> subsidized"
+}

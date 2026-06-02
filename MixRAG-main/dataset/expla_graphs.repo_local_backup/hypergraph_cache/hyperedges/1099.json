@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "economic privilege's",
+      "get registered",
+      "vote",
+      "money"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "causes",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      }
+    ],
+    "text": "economic privilege's --[causes]--> get registered --[causes]--> vote --[desires]--> money",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

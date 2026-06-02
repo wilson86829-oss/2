@@ -1,0 +1,7 @@
+{
+  "0": "separation --[has context]--> school prayer --[has context]--> theocracy --[not at location]--> schools",
+  "1": "us constitution --[has context]--> church and state --[desires]--> separation --[has context]--> school prayer",
+  "2": "church and state --[desires]--> separation --[has context]--> school prayer --[has context]--> theocracy",
+  "3": "freedom --[created by]--> us constitution --[has context]--> church and state --[desires]--> separation",
+  "4": "freedom --[created by]--> us constitution --[not desires]--> religious biases --[created by]--> theocracy"
+}

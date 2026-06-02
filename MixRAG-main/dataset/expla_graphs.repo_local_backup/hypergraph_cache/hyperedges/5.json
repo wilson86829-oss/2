@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "has the right",
+      "choose",
+      "what to smoke",
+      "ban"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "has the right --[desires]--> choose --[has subevent]--> what to smoke --[not desires]--> ban",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "use of marijuana",
+      "what to smoke",
+      "ban"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 5
+      }
+    ],
+    "text": "use of marijuana --[is a]--> what to smoke --[not desires]--> ban",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "everyone",
+      "has the right",
+      "choose",
+      "what to smoke"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      }
+    ],
+    "text": "everyone --[receives action]--> has the right --[desires]--> choose --[has subevent]--> what to smoke",
+    "type": "reasoning_chain",
+    "score": 7.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

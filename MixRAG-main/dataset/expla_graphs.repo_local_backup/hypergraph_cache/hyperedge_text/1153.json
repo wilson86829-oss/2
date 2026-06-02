@@ -1,0 +1,5 @@
+{
+  "0": "child actors --[part of]--> minors --[has property]--> still developing --[not capable of]--> making decisions",
+  "1": "still developing --[not capable of]--> making decisions --[capable of]--> hinder their growth --[receives action]--> banned",
+  "2": "minors --[has property]--> still developing --[not capable of]--> making decisions --[capable of]--> hinder their growth"
+}

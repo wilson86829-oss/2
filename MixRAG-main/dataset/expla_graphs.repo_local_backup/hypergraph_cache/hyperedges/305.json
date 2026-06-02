@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "missionary workers",
+      "promote their faith",
+      "in it",
+      "for themselves"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      }
+    ],
+    "text": "missionary workers --[desires]--> promote their faith --[desires]--> in it --[has subevent]--> for themselves",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "in it",
+      "for themselves",
+      "altruistic",
+      "do great things"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      }
+    ],
+    "text": "in it --[has subevent]--> for themselves --[not capable of]--> altruistic --[not capable of]--> do great things",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      4,
+      5,
+      2
+    ],
+    "node_attrs": [
+      "promote their faith",
+      "in it",
+      "for themselves",
+      "altruistic"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not capable of",
+        "dst": 2
+      }
+    ],
+    "text": "promote their faith --[desires]--> in it --[has subevent]--> for themselves --[not capable of]--> altruistic",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

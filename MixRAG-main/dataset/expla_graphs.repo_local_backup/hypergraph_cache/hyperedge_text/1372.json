@@ -1,0 +1,4 @@
+{
+  "0": "homeopathic medicine --[has property]--> natural medicine --[has property]--> used for centuries --[not has property]--> experimental and unproven",
+  "1": "natural medicine --[has property]--> used for centuries --[not has property]--> experimental and unproven --[capable of]--> safely"
+}

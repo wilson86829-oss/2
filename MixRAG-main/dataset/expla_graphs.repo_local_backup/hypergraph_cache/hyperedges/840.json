@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "minor legal infractions",
+      "severe punishments",
+      "multiple minor offenses",
+      "three minor offenses"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not desires",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "minor legal infractions --[not desires]--> severe punishments --[not used for]--> multiple minor offenses --[has context]--> three minor offenses",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "severe punishments",
+      "multiple minor offenses",
+      "three minor offenses",
+      "three strike rule"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 5
+      }
+    ],
+    "text": "severe punishments --[not used for]--> multiple minor offenses --[has context]--> three minor offenses --[has context]--> three strike rule",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "severe punishments",
+      "multiple minor offenses",
+      "three minor offenses",
+      "still minor"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "severe punishments --[not used for]--> multiple minor offenses --[has context]--> three minor offenses --[has property]--> still minor",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "multiple minor offenses",
+      "three minor offenses",
+      "three strike rule",
+      "adverse environmental causes"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has context",
+        "dst": 6
+      }
+    ],
+    "text": "multiple minor offenses --[has context]--> three minor offenses --[has context]--> three strike rule --[not has context]--> adverse environmental causes",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "node_attrs": [
+      "multiple minor offenses",
+      "three minor offenses",
+      "still minor",
+      "adverse environmental causes"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 6
+      }
+    ],
+    "text": "multiple minor offenses --[has context]--> three minor offenses --[has property]--> still minor --[used for]--> adverse environmental causes",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

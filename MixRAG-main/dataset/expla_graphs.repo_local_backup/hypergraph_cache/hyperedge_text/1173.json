@@ -1,0 +1,6 @@
+{
+  "0": "company --[desires]--> good employees --[desires]--> good pay --[causes]--> company growth",
+  "1": "company --[desires]--> good employees --[desires]--> good pay --[synonym of]--> pay well",
+  "2": "top talent --[part of]--> good employees --[desires]--> good pay --[causes]--> company growth",
+  "3": "top talent --[part of]--> good employees --[desires]--> good pay --[synonym of]--> pay well"
+}

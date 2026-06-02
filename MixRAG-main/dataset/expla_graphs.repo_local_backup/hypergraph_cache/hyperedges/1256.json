@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "freedom of expression",
+      "banned",
+      "dangerous",
+      "someone is harmed"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "not has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "freedom of expression --[not has context]--> banned --[used for]--> dangerous --[has context]--> someone is harmed",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "people",
+      "freedom of expression",
+      "banned",
+      "dangerous"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      }
+    ],
+    "text": "people --[has context]--> freedom of expression --[not has context]--> banned --[used for]--> dangerous",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

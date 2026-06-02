@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      6,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "autonomous cars",
+      "programming error",
+      "malfunction",
+      "global problems"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "autonomous cars --[capable of]--> programming error --[synonym of]--> malfunction --[causes]--> global problems",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      4,
+      5,
+      2
+    ],
+    "node_attrs": [
+      "malfunction",
+      "global problems",
+      "simple glitch",
+      "dangerous"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "malfunction --[causes]--> global problems --[created by]--> simple glitch --[is a]--> dangerous",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "global problems",
+      "simple glitch",
+      "dangerous",
+      "no autonomous cars"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "created by",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "global problems --[created by]--> simple glitch --[is a]--> dangerous --[desires]--> no autonomous cars",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      6,
+      7,
+      5,
+      2
+    ],
+    "node_attrs": [
+      "autonomous cars",
+      "automated computer systems",
+      "simple glitch",
+      "dangerous"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "made of",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "autonomous cars --[made of]--> automated computer systems --[has subevent]--> simple glitch --[is a]--> dangerous",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      7,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "automated computer systems",
+      "simple glitch",
+      "dangerous",
+      "no autonomous cars"
+    ],
+    "edge_records": [
+      {
+        "src": 7,
+        "edge_attr": "has subevent",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 3
+      }
+    ],
+    "text": "automated computer systems --[has subevent]--> simple glitch --[is a]--> dangerous --[desires]--> no autonomous cars",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

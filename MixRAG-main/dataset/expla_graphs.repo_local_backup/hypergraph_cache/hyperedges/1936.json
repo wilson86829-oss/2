@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      6,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "suffer",
+      "assisted suicide",
+      "compassionate",
+      "illegal"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "receives action",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "suffer --[receives action]--> assisted suicide --[has property]--> compassionate --[not desires]--> illegal",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      6,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "pearson terminal illnesses",
+      "suffer",
+      "end",
+      "patient control"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "pearson terminal illnesses --[capable of]--> suffer --[desires]--> end --[has context]--> patient control",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      6,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "pearson terminal illnesses",
+      "suffer",
+      "assisted suicide",
+      "compassionate"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "receives action",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      }
+    ],
+    "text": "pearson terminal illnesses --[capable of]--> suffer --[receives action]--> assisted suicide --[has property]--> compassionate",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

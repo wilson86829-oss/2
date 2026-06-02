@@ -1,0 +1,6 @@
+{
+  "0": "surrogate mother --[has property]--> attachment --[has property]--> not easily broken --[has subevent]--> emotional distress",
+  "1": "attachment --[has property]--> not easily broken --[has subevent]--> emotional distress --[created by]--> give up offspring",
+  "2": "not easily broken --[has subevent]--> emotional distress --[created by]--> give up offspring --[part of]--> surrogacy",
+  "3": "emotional distress --[created by]--> give up offspring --[part of]--> surrogacy --[desires]--> should be condoned"
+}

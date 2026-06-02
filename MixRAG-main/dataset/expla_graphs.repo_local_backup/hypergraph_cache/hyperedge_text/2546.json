@@ -1,0 +1,6 @@
+{
+  "0": "having --[has context]--> guantanamo bay --[receives action]--> open --[not causes]--> negatively affect safety",
+  "1": "guantanamo bay --[receives action]--> open --[not causes]--> negatively affect safety --[antonym of]--> positively affect safety",
+  "2": "open --[not causes]--> negatively affect safety --[antonym of]--> positively affect safety --[has property]--> essential",
+  "3": "negatively affect safety --[antonym of]--> positively affect safety --[has property]--> essential --[used for]--> national security"
+}

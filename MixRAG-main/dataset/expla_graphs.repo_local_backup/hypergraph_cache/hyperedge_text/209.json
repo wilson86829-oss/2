@@ -1,0 +1,7 @@
+{
+  "0": "different physical strength --[created by]--> men physically stronger --[causes]--> men --[is a]--> superior than women",
+  "1": "men physically stronger --[causes]--> men --[is a]--> superior than women --[used for]--> military",
+  "2": "men and women --[is a]--> different --[created by]--> different physical strength --[created by]--> men physically stronger",
+  "3": "men and women --[is a]--> different --[created by]--> different physical strength --[created by]--> women physically weaker",
+  "4": "different --[created by]--> different physical strength --[created by]--> men physically stronger --[causes]--> men"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "school uniforms",
+      "worn most days",
+      "cheaper long run",
+      "too expensive"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 5
+      }
+    ],
+    "text": "school uniforms --[has property]--> worn most days --[has context]--> cheaper long run --[is not a]--> too expensive",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "school uniforms",
+      "last a while",
+      "cheaper long run",
+      "too expensive"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 5
+      }
+    ],
+    "text": "school uniforms --[has property]--> last a while --[has context]--> cheaper long run --[is not a]--> too expensive",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      6,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "cheaper",
+      "cheaper long run",
+      "too expensive"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is not a",
+        "dst": 5
+      }
+    ],
+    "text": "cheaper --[part of]--> cheaper long run --[is not a]--> too expensive",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

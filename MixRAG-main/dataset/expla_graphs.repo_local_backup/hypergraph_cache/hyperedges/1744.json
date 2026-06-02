@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      5,
+      0,
+      2,
+      6
+    ],
+    "node_attrs": [
+      "kids",
+      "students",
+      "no religion",
+      "not religious"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 6
+      }
+    ],
+    "text": "kids --[synonym of]--> students --[capable of]--> no religion --[synonym of]--> not religious",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      0,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "kids",
+      "students",
+      "freedom of religion",
+      "school prayer"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not desires",
+        "dst": 4
+      }
+    ],
+    "text": "kids --[synonym of]--> students --[capable of]--> freedom of religion --[not desires]--> school prayer",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "kids",
+      "students",
+      "many different religions"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "kids --[synonym of]--> students --[capable of]--> many different religions",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

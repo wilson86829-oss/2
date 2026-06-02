@@ -1,0 +1,5 @@
+{
+  "0": "intentions are known --[not created by]--> foster care --[has property]--> temporary and unpredictable --[not desires]--> consider foster care",
+  "1": "other parents --[synonym of]--> new parent --[has property]--> intentions are known --[not created by]--> foster care",
+  "2": "new parent --[has property]--> intentions are known --[not created by]--> foster care --[has property]--> temporary and unpredictable"
+}

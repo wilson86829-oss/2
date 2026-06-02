@@ -1,0 +1,4 @@
+{
+  "0": "people --[capable of]--> dishonesty --[not capable of]--> trusted --[capable of]--> keep the money",
+  "1": "dishonesty --[not capable of]--> trusted --[capable of]--> keep the money --[created by]--> loan"
+}

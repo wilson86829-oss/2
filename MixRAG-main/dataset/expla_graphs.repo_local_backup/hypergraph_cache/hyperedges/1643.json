@@ -1,0 +1,143 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "food",
+      "factory farming",
+      "commercial farming",
+      "be allowed"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 6
+      }
+    ],
+    "text": "food --[created by]--> factory farming --[synonym of]--> commercial farming --[desires]--> be allowed",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "animals",
+      "food",
+      "factory farming",
+      "commercial farming"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "used for",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "animals --[used for]--> food --[created by]--> factory farming --[synonym of]--> commercial farming",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      7,
+      0,
+      1,
+      5
+    ],
+    "node_attrs": [
+      "people",
+      "food",
+      "factory farming",
+      "commercial farming"
+    ],
+    "edge_records": [
+      {
+        "src": 7,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 5
+      }
+    ],
+    "text": "people --[desires]--> food --[created by]--> factory farming --[synonym of]--> commercial farming",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "animals",
+      "livestock",
+      "deplorable conditions"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not has context",
+        "dst": 4
+      }
+    ],
+    "text": "animals --[synonym of]--> livestock --[not has context]--> deplorable conditions",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

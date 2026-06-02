@@ -1,0 +1,99 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      5,
+      3,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "minors cosmetic",
+      "risky for minor",
+      "risk",
+      "should be banned"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "minors cosmetic --[capable of]--> risky for minor --[part of]--> risk --[has context]--> should be banned",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "cosmetic surgery",
+      "risk",
+      "should be banned"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "cosmetic surgery --[has context]--> risk --[has context]--> should be banned",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "minors cosmetic",
+      "risky for minor",
+      "get surgery later"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 4
+      }
+    ],
+    "text": "minors cosmetic --[capable of]--> risky for minor --[causes]--> get surgery later",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "0": "abortion --[has context]--> some religions oppose --[causes]--> offensive --[not has subevent]--> positive",
+  "1": "stem cell --[has property]--> fetal tissue --[has context]--> abortion --[has context]--> some religions oppose",
+  "2": "fetal tissue --[has context]--> abortion --[has context]--> some religions oppose --[causes]--> offensive"
+}

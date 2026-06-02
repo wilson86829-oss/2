@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      1
+    ],
+    "node_attrs": [
+      "body for sex",
+      "commerce",
+      "bodily autonomy"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not part of",
+        "dst": 1
+      }
+    ],
+    "text": "body for sex --[has context]--> commerce --[not part of]--> bodily autonomy",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "0": "plastic surgery --[capable of]--> boosting confidence --[causes]--> helps people --[antonym of]--> harmful",
+  "1": "people --[capable of]--> insecurities --[causes]--> depression --[not created by]--> plastic surgery",
+  "2": "depression --[not created by]--> plastic surgery --[capable of]--> boosting confidence --[causes]--> helps people",
+  "3": "insecurities --[causes]--> depression --[not created by]--> plastic surgery --[capable of]--> boosting confidence"
+}

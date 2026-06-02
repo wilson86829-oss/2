@@ -1,0 +1,6 @@
+{
+  "0": "intellectual property rights --[receives action]--> assign patents to --[has context]--> intellectual property --[capable of]--> protect artist's creation",
+  "1": "intellectual property --[capable of]--> protect artist's creation --[not capable of]--> abuse by others --[causes]--> more artists' creation",
+  "2": "protect artist's creation --[not capable of]--> abuse by others --[causes]--> more artists' creation --[not causes]--> damage art",
+  "3": "assign patents to --[has context]--> intellectual property --[capable of]--> protect artist's creation --[not capable of]--> abuse by others"
+}

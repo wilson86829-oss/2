@@ -1,0 +1,6 @@
+{
+  "0": "people watch television --[not capable of]--> moving around --[antonym of]--> just sitting there --[causes]--> television",
+  "1": "just sitting there --[causes]--> television --[capable of]--> draws people's attention --[has context]--> away from",
+  "2": "television --[capable of]--> draws people's attention --[has context]--> away from --[has subevent]--> physical activities",
+  "3": "moving around --[antonym of]--> just sitting there --[causes]--> television --[capable of]--> draws people's attention"
+}

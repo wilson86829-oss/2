@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      2,
+      1
+    ],
+    "node_attrs": [
+      "factory farms",
+      "commercial production",
+      "low cost food"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "factory farms --[synonym of]--> commercial production --[capable of]--> low cost food",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

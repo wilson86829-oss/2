@@ -1,0 +1,6 @@
+{
+  "0": "specific races --[capable of]--> crimes --[used for]--> police --[capable of]--> racial profile",
+  "1": "crimes --[used for]--> police --[capable of]--> racial profile --[used for]--> catching crimes quicker",
+  "2": "police --[capable of]--> racial profile --[used for]--> catching crimes quicker --[used for]--> save time",
+  "3": "racial profile --[used for]--> catching crimes quicker --[used for]--> save time --[part of]--> security"
+}

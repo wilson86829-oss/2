@@ -1,0 +1,7 @@
+{
+  "0": "religion --[desires]--> supportive of science --[causes]--> does good things --[has subevent]--> help treat diseases",
+  "1": "research --[used for]--> embryonic stem cell --[desires]--> needs funding --[used for]--> does good things",
+  "2": "embryonic stem cell --[desires]--> needs funding --[used for]--> does good things --[has subevent]--> help treat diseases",
+  "3": "embryonic stem cell --[desires]--> needs funding --[used for]--> does good things --[used for]--> humanity",
+  "4": "religion --[desires]--> supportive of science --[causes]--> does good things --[used for]--> humanity"
+}

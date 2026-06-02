@@ -1,0 +1,16 @@
+Mini scene_graphs Test Acc (final, from train logs) — frozen reference
+========================================================================
+Split: split_mini (SCENE_GRAPHS_SPLIT_DIR). Metric: Test Acc printed at end of train.py run.
+
+Setting                    | seed 0      | seed 1
+---------------------------|-------------|-------------
+Baseline                   | 0.81640625  | 0.765625
+Locked hyper               | 0.81640625  | 0.78515625
+Locked hyper, expert3-off  | 0.78515625  | 0.79296875
+Locked hyper, expert1-off  | 0.80078125  | 0.7890625
+
+Notes:
+• "Locked hyper" = paper_track + e2_low_align_fallback + relation_aware + d_ref=16 (+ h/m ref 12), etc., as in mini logs.
+• expert3-off: --moe_disable_expert3 1 (artifact tag mini_sg_e3off in runs).
+• expert1-off: --moe_disable_expert1 1 (artifact tag mini_sg_e1off in runs).
+• Relative to locked hyper, both ablations change sign between seed0 and seed1.

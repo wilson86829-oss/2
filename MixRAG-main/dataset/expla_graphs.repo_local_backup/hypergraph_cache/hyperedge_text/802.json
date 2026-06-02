@@ -1,0 +1,7 @@
+{
+  "0": "society --[desires]--> safety and security --[desires]--> less crime --[created by]--> three strikes law",
+  "1": "less crime --[created by]--> three strikes law --[used for]--> repeat offenders --[not receives action]--> too harsh",
+  "2": "three strikes law --[used for]--> repeat offenders --[not receives action]--> too harsh --[has subevent]--> crime off streets",
+  "3": "people --[capable of]--> crime --[part of]--> society --[desires]--> safety and security",
+  "4": "safety and security --[desires]--> less crime --[created by]--> three strikes law --[used for]--> repeat offenders"
+}

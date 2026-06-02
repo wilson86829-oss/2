@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "copy people",
+      "create better people",
+      "produce better individuals",
+      "create better environment"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "copy people --[capable of]--> create better people --[synonym of]--> produce better individuals --[capable of]--> create better environment",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "create better people",
+      "produce better individuals",
+      "create better environment",
+      "create better world"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      }
+    ],
+    "text": "create better people --[synonym of]--> produce better individuals --[capable of]--> create better environment --[synonym of]--> create better world",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "produce better individuals",
+      "create better environment",
+      "create better world",
+      "allow"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "produce better individuals --[capable of]--> create better environment --[synonym of]--> create better world --[desires]--> allow",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      6,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "human cloning",
+      "copy people",
+      "create better people",
+      "produce better individuals"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "causes",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "human cloning --[causes]--> copy people --[capable of]--> create better people --[synonym of]--> produce better individuals",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

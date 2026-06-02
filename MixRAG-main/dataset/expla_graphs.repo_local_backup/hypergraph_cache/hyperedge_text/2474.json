@@ -1,0 +1,5 @@
+{
+  "0": "urbanization --[is a]--> disaster --[created by]--> climate change --[causes]--> consequences",
+  "1": "climate change --[causes]--> consequences --[receives action]--> controlled --[at location]--> cities",
+  "2": "disaster --[created by]--> climate change --[causes]--> consequences --[receives action]--> controlled"
+}

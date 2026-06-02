@@ -1,0 +1,4 @@
+{
+  "0": "marriage --[is a]--> legal union --[part of]--> strong union --[used for]--> families",
+  "1": "legal union --[part of]--> strong union --[used for]--> families --[has property]--> stable home"
+}

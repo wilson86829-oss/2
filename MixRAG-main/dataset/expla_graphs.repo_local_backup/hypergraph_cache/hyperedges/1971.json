@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      5,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "sex",
+      "female",
+      "bearing children",
+      "harbingers of life"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "sex --[has property]--> female --[capable of]--> bearing children --[synonym of]--> harbingers of life",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "bearing children",
+      "harbingers of life",
+      "essential society",
+      "more value"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "bearing children --[synonym of]--> harbingers of life --[has property]--> essential society --[has property]--> more value",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      6,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "sex",
+      "male",
+      "bearing children",
+      "harbingers of life"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "has property",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "sex --[has property]--> male --[not capable of]--> bearing children --[synonym of]--> harbingers of life",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "female",
+      "bearing children",
+      "harbingers of life",
+      "essential society"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      }
+    ],
+    "text": "female --[capable of]--> bearing children --[synonym of]--> harbingers of life --[has property]--> essential society",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      6,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "male",
+      "bearing children",
+      "harbingers of life",
+      "essential society"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "not capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "synonym of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      }
+    ],
+    "text": "male --[not capable of]--> bearing children --[synonym of]--> harbingers of life --[has property]--> essential society",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

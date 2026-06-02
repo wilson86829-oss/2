@@ -1,0 +1,7 @@
+{
+  "0": "fully managed --[not at location]--> america --[has property]--> american laws --[synonym of]--> us laws",
+  "1": "prison camp --[desires]--> controls --[part of]--> fully managed --[not at location]--> america",
+  "2": "controls --[part of]--> fully managed --[not at location]--> america --[has property]--> american laws",
+  "3": "controls --[part of]--> fully managed --[not at location]--> america --[synonym of]--> united states",
+  "4": "prison camp --[not has context]--> american laws --[synonym of]--> us laws"
+}

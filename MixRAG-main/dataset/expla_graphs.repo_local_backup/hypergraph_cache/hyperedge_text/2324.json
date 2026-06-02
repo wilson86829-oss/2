@@ -1,0 +1,5 @@
+{
+  "0": "foster home --[has property]--> parent --[capable of]--> abuse --[not desires]--> permanent home",
+  "1": "foster home --[has property]--> children --[receives action]--> abuse --[not desires]--> permanent home",
+  "2": "foster home --[has property]--> parent --[capable of]--> good"
+}

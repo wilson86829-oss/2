@@ -1,0 +1,6 @@
+{
+  "0": "yell fire --[at location]--> crowded theater --[has property]--> full of people --[not desires]--> say almost anything",
+  "1": "say almost anything --[causes]--> panic and confusion --[created by]--> something bad --[desires]--> shouldn't be allowed",
+  "2": "crowded theater --[has property]--> full of people --[not desires]--> say almost anything --[causes]--> panic and confusion",
+  "3": "full of people --[not desires]--> say almost anything --[causes]--> panic and confusion --[created by]--> something bad"
+}

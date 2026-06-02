@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "guantanamo bay",
+      "effectiveness",
+      "prisoners",
+      "the bay"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 3
+      }
+    ],
+    "text": "guantanamo bay --[has property]--> effectiveness --[used for]--> prisoners --[at location]--> the bay",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "effectiveness",
+      "prisoners",
+      "the bay",
+      "abuse"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not used for",
+        "dst": 4
+      }
+    ],
+    "text": "effectiveness --[used for]--> prisoners --[at location]--> the bay --[not used for]--> abuse",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

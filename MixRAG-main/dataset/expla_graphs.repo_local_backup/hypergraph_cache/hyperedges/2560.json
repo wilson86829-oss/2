@@ -1,0 +1,62 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      5,
+      1
+    ],
+    "node_attrs": [
+      "guantanamo bay",
+      "prison",
+      "protection"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "guantanamo bay --[is a]--> prison --[capable of]--> protection",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      4,
+      1
+    ],
+    "node_attrs": [
+      "bad men",
+      "harm people",
+      "protection"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "antonym of",
+        "dst": 1
+      }
+    ],
+    "text": "bad men --[capable of]--> harm people --[antonym of]--> protection",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

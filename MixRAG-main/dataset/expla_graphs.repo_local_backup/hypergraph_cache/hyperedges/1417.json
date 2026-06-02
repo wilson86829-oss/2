@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      0,
+      1,
+      3
+    ],
+    "node_attrs": [
+      "retirement",
+      "elderly stop work",
+      "opportunities for young",
+      "society benefits"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "retirement --[synonym of]--> elderly stop work --[causes]--> opportunities for young --[causes]--> society benefits",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "retirement",
+      "elderly stop work",
+      "mandatory"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 2
+      }
+    ],
+    "text": "retirement --[synonym of]--> elderly stop work --[receives action]--> mandatory",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "elderly stop work",
+      "opportunities for young",
+      "society benefits",
+      "out of step"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "causes",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 5
+      }
+    ],
+    "text": "elderly stop work --[causes]--> opportunities for young --[causes]--> society benefits --[antonym of]--> out of step",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

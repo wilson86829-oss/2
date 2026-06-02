@@ -1,0 +1,5 @@
+{
+  "0": "foster care --[has property]--> foster parents --[capable of]--> abuse --[has context]--> disadvantaged children",
+  "1": "foster care --[has property]--> foster parents --[capable of]--> abuse --[synonym of]--> abused",
+  "2": "foster parents --[capable of]--> abuse --[synonym of]--> abused --[not has property]--> good"
+}

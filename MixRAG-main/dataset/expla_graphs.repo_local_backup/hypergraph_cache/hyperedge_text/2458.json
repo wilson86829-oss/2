@@ -1,0 +1,5 @@
+{
+  "0": "help --[has context]--> find cancer cures --[causes]--> medical breakthrough --[desires]--> subsidized",
+  "1": "research --[used for]--> embryonic stem cell --[capable of]--> help --[has context]--> find cancer cures",
+  "2": "embryonic stem cell --[capable of]--> help --[has context]--> find cancer cures --[causes]--> medical breakthrough"
+}

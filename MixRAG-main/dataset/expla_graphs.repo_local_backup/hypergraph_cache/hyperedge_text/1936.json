@@ -1,0 +1,5 @@
+{
+  "0": "suffer --[receives action]--> assisted suicide --[has property]--> compassionate --[not desires]--> illegal",
+  "1": "pearson terminal illnesses --[capable of]--> suffer --[desires]--> end --[has context]--> patient control",
+  "2": "pearson terminal illnesses --[capable of]--> suffer --[receives action]--> assisted suicide --[has property]--> compassionate"
+}

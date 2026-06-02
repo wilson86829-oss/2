@@ -1,0 +1,7 @@
+{
+  "0": "fancy clothes --[has subevent]--> draws unnecessary attention --[causes]--> distractions --[not created by]--> uniforms",
+  "1": "learning --[desires]--> democratization --[not has property]--> fancy clothes --[has subevent]--> draws unnecessary attention",
+  "2": "distractions --[not created by]--> uniforms --[used for]--> conformity --[part of]--> school",
+  "3": "democratization --[not has property]--> fancy clothes --[has subevent]--> draws unnecessary attention --[causes]--> distractions",
+  "4": "draws unnecessary attention --[causes]--> distractions --[not created by]--> uniforms --[used for]--> conformity"
+}

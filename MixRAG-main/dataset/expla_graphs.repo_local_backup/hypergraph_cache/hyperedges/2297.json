@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      4,
+      1
+    ],
+    "node_attrs": [
+      "punishes minor offenses",
+      "works",
+      "minor offenses"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not made of",
+        "dst": 1
+      }
+    ],
+    "text": "punishes minor offenses --[not part of]--> works --[not made of]--> minor offenses",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

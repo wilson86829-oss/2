@@ -1,0 +1,4 @@
+{
+  "0": "people --[desires]--> choice --[used for]--> public lawyer --[receives action]--> pick",
+  "1": "choice --[used for]--> public lawyer --[receives action]--> pick --[used for]--> not everyone"
+}

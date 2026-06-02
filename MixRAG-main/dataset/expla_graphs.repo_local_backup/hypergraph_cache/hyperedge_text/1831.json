@@ -1,0 +1,4 @@
+{
+  "0": "wikipedia --[capable of]--> receiving funds --[created by]--> other source --[has subevent]--> advertising",
+  "1": "receiving funds --[created by]--> other source --[has subevent]--> advertising --[is not a]--> subsidy"
+}

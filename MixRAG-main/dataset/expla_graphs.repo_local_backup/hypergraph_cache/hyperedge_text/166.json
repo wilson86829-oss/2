@@ -1,0 +1,7 @@
+{
+  "0": "costly --[has context]--> more than monetary --[has property]--> infrastructure and safety --[has context]--> olympic games",
+  "1": "more than monetary --[has property]--> infrastructure and safety --[has context]--> olympic games --[has property]--> assumed worth",
+  "2": "infrastructure and safety --[has context]--> olympic games --[has property]--> assumed worth --[created by]--> privileged countries",
+  "3": "olympic games --[has property]--> assumed worth --[created by]--> privileged countries --[antonym of]--> underprivileged countries",
+  "4": "assumed worth --[created by]--> privileged countries --[antonym of]--> underprivileged countries --[desires]--> should be abolished"
+}

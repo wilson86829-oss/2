@@ -1,0 +1,6 @@
+{
+  "0": "no money --[used for]--> store extra food --[causes]--> suffer more --[created by]--> blockade constraints",
+  "1": "people --[at location]--> at lowest rank --[has property]--> no money --[used for]--> store extra food",
+  "2": "at lowest rank --[has property]--> no money --[used for]--> store extra food --[causes]--> suffer more",
+  "3": "store extra food --[causes]--> suffer more --[created by]--> blockade constraints --[has subevent]--> compared to others"
+}

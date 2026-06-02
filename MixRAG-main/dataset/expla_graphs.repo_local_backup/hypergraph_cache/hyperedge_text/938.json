@@ -1,0 +1,4 @@
+{
+  "0": "alternative medicine --[has property]--> side effect --[part of]--> harmful --[not receives action]--> free to use",
+  "1": "alternative medicine --[has property]--> side effect --[part of]--> harmful --[part of]--> alternative health care"
+}

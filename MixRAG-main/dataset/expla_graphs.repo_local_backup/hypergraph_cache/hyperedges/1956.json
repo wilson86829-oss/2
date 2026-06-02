@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      5,
+      2
+    ],
+    "node_attrs": [
+      "most criminals",
+      "similar",
+      "committed by anyone",
+      "racial profile"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 2
+      }
+    ],
+    "text": "most criminals --[is not a]--> similar --[not part of]--> committed by anyone --[not desires]--> racial profile",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "crimes",
+      "committed by anyone",
+      "racial profile",
+      "racist"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "crimes --[capable of]--> committed by anyone --[not desires]--> racial profile --[is a]--> racist",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      5,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "similar",
+      "committed by anyone",
+      "racial profile",
+      "racist"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "not part of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "similar --[not part of]--> committed by anyone --[not desires]--> racial profile --[is a]--> racist",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

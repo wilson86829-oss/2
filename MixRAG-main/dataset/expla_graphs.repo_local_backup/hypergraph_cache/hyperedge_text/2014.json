@@ -1,0 +1,5 @@
+{
+  "0": "prevent adoption --[causes]--> foster system --[desires]--> end surrogacy --[receives action]--> ban",
+  "1": "children --[part of]--> foster system --[desires]--> end surrogacy --[receives action]--> ban",
+  "2": "surrogate mothers --[has subevent]--> prevent adoption --[causes]--> foster system --[desires]--> end surrogacy"
+}

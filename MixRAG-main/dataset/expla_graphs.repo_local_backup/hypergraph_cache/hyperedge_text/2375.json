@@ -1,0 +1,7 @@
+{
+  "0": "set up --[capable of]--> criminals off street --[desires]--> justified --[created by]--> changing legal system",
+  "1": "law enforcement --[capable of]--> set up --[capable of]--> criminals off street --[desires]--> justified",
+  "2": "criminals off street --[desires]--> justified --[created by]--> changing legal system --[has context]--> entrapment",
+  "3": "crime --[is a]--> negative for society --[receives action]--> law enforcement --[capable of]--> set up",
+  "4": "negative for society --[receives action]--> law enforcement --[capable of]--> set up --[capable of]--> criminals off street"
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "iq tests",
+      "accurate",
+      "skill set",
+      "not on test"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "made of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      }
+    ],
+    "text": "iq tests --[not capable of]--> accurate --[made of]--> skill set --[capable of]--> not on test",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1,
+      4
+    ],
+    "node_attrs": [
+      "accurate",
+      "skill set",
+      "not on test",
+      "evaluate"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "made of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not capable of",
+        "dst": 4
+      }
+    ],
+    "text": "accurate --[made of]--> skill set --[capable of]--> not on test --[not capable of]--> evaluate",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

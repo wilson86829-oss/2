@@ -1,0 +1,5 @@
+{
+  "0": "murder --[is a]--> wrong --[has context]--> not necessary --[antonym of]--> necessary",
+  "1": "all killing --[has context]--> murder --[is a]--> wrong --[has context]--> not necessary",
+  "2": "targeted killing --[part of]--> all killing --[has context]--> murder --[is a]--> wrong"
+}

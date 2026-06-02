@@ -1,0 +1,5 @@
+{
+  "0": "priests --[has subevent]--> celibacy --[part of]--> catholicism --[is a]--> catholic religion",
+  "1": "vow of celibacy --[part of]--> priests --[has subevent]--> celibacy --[part of]--> catholicism",
+  "2": "no celibacy --[not part of]--> priests --[has subevent]--> celibacy --[part of]--> catholicism"
+}

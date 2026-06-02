@@ -1,0 +1,6 @@
+{
+  "0": "guantanamo bay --[used for]--> criminals --[capable of]--> danger --[receives action]--> guantanamo",
+  "1": "criminals --[capable of]--> danger --[receives action]--> guantanamo --[is a]--> safe zone",
+  "2": "guantanamo --[is a]--> safe zone --[capable of]--> country safe --[receives action]--> stay open",
+  "3": "danger --[receives action]--> guantanamo --[is a]--> safe zone --[capable of]--> country safe"
+}

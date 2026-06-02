@@ -1,0 +1,6 @@
+{
+  "0": "public defenders --[has property]--> paid by government --[has property]--> not paid enough --[has context]--> no incentive",
+  "1": "not paid enough --[has context]--> no incentive --[causes]--> not try hard --[capable of]--> harmful",
+  "2": "not paid enough --[has context]--> no incentive --[causes]--> not try hard --[part of]--> not care",
+  "3": "paid by government --[has property]--> not paid enough --[has context]--> no incentive --[causes]--> not try hard"
+}

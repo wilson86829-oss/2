@@ -1,0 +1,6 @@
+{
+  "0": "private military companies --[not has property]--> partnership --[created by]--> cooperation --[desires]--> official allies",
+  "1": "official allies --[not receives action]--> paid --[used for]--> mercenaries --[desires]--> should not use",
+  "2": "partnership --[created by]--> cooperation --[desires]--> official allies --[not receives action]--> paid",
+  "3": "cooperation --[desires]--> official allies --[not receives action]--> paid --[used for]--> mercenaries"
+}

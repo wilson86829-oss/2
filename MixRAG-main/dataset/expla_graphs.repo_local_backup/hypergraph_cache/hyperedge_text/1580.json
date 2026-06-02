@@ -1,0 +1,5 @@
+{
+  "0": "goods --[part of]--> economy --[not part of]--> self-sufficiency --[desires]--> make",
+  "1": "independent --[part of]--> self-sufficiency --[desires]--> make",
+  "2": "goods --[not causes]--> self-sufficiency --[desires]--> make"
+}

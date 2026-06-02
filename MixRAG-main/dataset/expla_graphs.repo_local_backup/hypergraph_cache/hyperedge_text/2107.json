@@ -1,0 +1,6 @@
+{
+  "0": "people --[has property]--> freedom of speech --[used for]--> speaking their mind --[has context]--> what you want",
+  "1": "people --[has property]--> freedom of speech --[used for]--> speaking their mind --[not capable of]--> harm others",
+  "2": "people --[has property]--> freedom of speech --[causes]--> locked away --[synonym of]--> arrested",
+  "3": "freedom of speech --[causes]--> locked away --[synonym of]--> arrested --[has context]--> political prisoners"
+}

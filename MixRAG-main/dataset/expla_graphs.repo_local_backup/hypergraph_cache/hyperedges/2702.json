@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      2,
+      0
+    ],
+    "node_attrs": [
+      "human cloning",
+      "unknowns",
+      "unintended consequences",
+      "bad"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 0
+      }
+    ],
+    "text": "human cloning --[capable of]--> unknowns --[capable of]--> unintended consequences --[capable of]--> bad",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      2,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "unknowns",
+      "unintended consequences",
+      "bad",
+      "great for medicine"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "capable of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "is not a",
+        "dst": 1
+      }
+    ],
+    "text": "unknowns --[capable of]--> unintended consequences --[capable of]--> bad --[is not a]--> great for medicine",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

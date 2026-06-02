@@ -1,0 +1,6 @@
+{
+  "0": "taking away income --[causes]--> increased government money --[capable of]--> raise others salary's --[causes]--> less poverty",
+  "1": "targeting higher earners --[causes]--> taking away income --[causes]--> increased government money --[capable of]--> raise others salary's",
+  "2": "increased taxes --[capable of]--> targeting higher earners --[causes]--> taking away income --[causes]--> increased government money",
+  "3": "increased taxes --[capable of]--> targeting higher earners --[has context]--> those can afford --[not causes]--> poverty"
+}

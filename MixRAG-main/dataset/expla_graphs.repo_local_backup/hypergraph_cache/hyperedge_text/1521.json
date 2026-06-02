@@ -1,0 +1,7 @@
+{
+  "0": "olympic games --[has property]--> expensive --[not capable of]--> make much money --[has context]--> investments",
+  "1": "olympic games --[has property]--> expensive --[not capable of]--> make much money --[synonym of]--> benefit",
+  "2": "wealthy --[capable of]--> make much money --[has context]--> investments",
+  "3": "wealthy --[capable of]--> make much money --[synonym of]--> benefit",
+  "4": "olympic games --[has property]--> expensive --[has context]--> costly --[has context]--> athletes"
+}

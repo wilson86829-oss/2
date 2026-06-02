@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      8,
+      2
+    ],
+    "node_attrs": [
+      "subsidizing stay-at-home-dads",
+      "demotivated to work",
+      "removed them",
+      "workforce"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 8
+      },
+      {
+        "src": 8,
+        "edge_attr": "at location",
+        "dst": 2
+      }
+    ],
+    "text": "subsidizing stay-at-home-dads --[capable of]--> demotivated to work --[causes]--> removed them --[at location]--> workforce",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "taxpayers",
+      "unfair",
+      "good",
+      "society"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not capable of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "at location",
+        "dst": 7
+      }
+    ],
+    "text": "taxpayers --[is a]--> unfair --[not capable of]--> good --[at location]--> society",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "workforce",
+      "increases burden",
+      "taxpayers",
+      "unfair"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "workforce --[causes]--> increases burden --[used for]--> taxpayers --[is a]--> unfair",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      8,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "removed them",
+      "workforce",
+      "increases burden",
+      "taxpayers"
+    ],
+    "edge_records": [
+      {
+        "src": 8,
+        "edge_attr": "at location",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "removed them --[at location]--> workforce --[causes]--> increases burden --[used for]--> taxpayers",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      1,
+      8,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "demotivated to work",
+      "removed them",
+      "workforce",
+      "increases burden"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 8
+      },
+      {
+        "src": 8,
+        "edge_attr": "at location",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "demotivated to work --[causes]--> removed them --[at location]--> workforce --[causes]--> increases burden",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

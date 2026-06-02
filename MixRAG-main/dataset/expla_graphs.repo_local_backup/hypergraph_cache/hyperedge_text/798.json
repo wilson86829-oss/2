@@ -1,0 +1,5 @@
+{
+  "0": "ai --[has context]--> loyal --[used for]--> environment --[created by]--> the government",
+  "1": "loyal --[used for]--> environment --[created by]--> the government --[not desires]--> banned",
+  "2": "environment --[created by]--> the government --[not desires]--> banned --[used for]--> artificial intelligence"
+}

@@ -1,0 +1,5 @@
+{
+  "0": "reason for subsidized --[has context]--> expensive tuition --[used for]--> schools",
+  "1": "poor --[receives action]--> subsidized student loans --[used for]--> expensive tuition --[used for]--> schools",
+  "2": "students --[has property]--> poor --[receives action]--> subsidized student loans --[used for]--> expensive tuition"
+}

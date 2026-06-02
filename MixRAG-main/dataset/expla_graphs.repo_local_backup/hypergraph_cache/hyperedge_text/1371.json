@@ -1,0 +1,5 @@
+{
+  "0": "child actors --[has property]--> young and vulnerable --[receives action]--> guardians monitoring --[causes]--> well adjusted child",
+  "1": "guardians monitoring --[causes]--> well adjusted child --[is a]--> good thing --[not desires]--> banned",
+  "2": "young and vulnerable --[receives action]--> guardians monitoring --[causes]--> well adjusted child --[is a]--> good thing"
+}

@@ -1,0 +1,20 @@
+Frozen template — scene_graphs hard-case gate (relation_aware track)
+=====================================================================
+Copy, set OUT_JSON, run from MixRAG-main. Do not change id_file/batch/seed unless
+the protocol is intentionally revised.
+
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+cd /root/autodl-tmp/MixRAG-main
+
+OUT_JSON=/root/autodl-tmp/MixRAG-experiment-runs/hard_case_regression_<TAG>.json
+
+python scripts/scene_graphs_hard_case_regression.py \
+  --id_file /root/autodl-tmp/MixRAG-experiment-runs/scene_graphs_hard_case_dev_ids_64.txt \
+  --batch_size 8 \
+  --seed 0 \
+  --expert2_fallback_d_ref 16 \
+  --modes topology,relation_aware \
+  --output_json "${OUT_JSON}"
+
+# scene_graphs gate preference: d_ref=16 (see SCENE_GRAPHS_RELATION_AWARE_STATUS.txt)
+# Global config default for expert2_fallback_d_ref may differ; do not rely on it here.

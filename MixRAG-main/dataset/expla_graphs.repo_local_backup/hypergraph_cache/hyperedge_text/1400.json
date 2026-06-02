@@ -1,0 +1,5 @@
+{
+  "0": "executives --[has property]--> more responsibilities --[is a]--> unfair --[has subevent]--> limit the money",
+  "1": "unfair --[has subevent]--> limit the money --[has context]--> they rightfully earned --[not desires]--> paid less",
+  "2": "more responsibilities --[is a]--> unfair --[has subevent]--> limit the money --[has context]--> they rightfully earned"
+}

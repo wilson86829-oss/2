@@ -1,0 +1,4 @@
+{
+  "0": "factory agriculture --[has property]--> efficiency --[created by]--> mass production --[capable of]--> serving all",
+  "1": "efficiency --[created by]--> mass production --[capable of]--> serving all --[part of]--> efficient"
+}

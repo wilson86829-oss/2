@@ -1,0 +1,7 @@
+{
+  "0": "every person --[synonym of]--> people --[has property]--> freedom of religion --[has context]--> atheists",
+  "1": "every person --[synonym of]--> people --[has property]--> freedom of religion --[is not a]--> forced",
+  "2": "people --[capable of]--> believe --[is a]--> choice --[antonym of]--> forced",
+  "3": "people --[capable of]--> believe --[is a]--> choice --[has context]--> whatever they want",
+  "4": "every person --[synonym of]--> people --[capable of]--> believe --[is a]--> choice"
+}

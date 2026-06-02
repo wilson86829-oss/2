@@ -1,0 +1,7 @@
+{
+  "0": "damage --[desires]--> averted --[desires]--> drastic measure --[has subevent]--> targeted killings",
+  "1": "random citizens --[not desires]--> being killed --[has property]--> stop dangerous people --[is a]--> necessary",
+  "2": "averted --[desires]--> drastic measure --[has subevent]--> targeted killings --[has property]--> specific people",
+  "3": "drastic measure --[has subevent]--> targeted killings --[has property]--> specific people --[is not a]--> random citizens",
+  "4": "targeted killings --[has property]--> specific people --[is not a]--> random citizens --[not desires]--> being killed"
+}

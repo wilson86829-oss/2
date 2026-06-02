@@ -1,0 +1,5 @@
+{
+  "0": "some people --[desires]--> homeopathic remedies --[has context]--> natural medicines --[used for]--> don't trust doctors",
+  "1": "conventional medicine --[not has property]--> homeopathic remedies --[has context]--> natural medicines --[used for]--> don't trust doctors",
+  "2": "doctors --[desires]--> conventional medicine --[not has property]--> homeopathic remedies --[has context]--> natural medicines"
+}

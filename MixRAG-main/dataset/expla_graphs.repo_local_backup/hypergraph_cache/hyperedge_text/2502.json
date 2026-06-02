@@ -1,0 +1,7 @@
+{
+  "0": "minority of population --[not desires]--> religion --[has context]--> dominant social norms --[desires]--> adopt",
+  "1": "religion --[has context]--> dominant social norms --[desires]--> adopt --[synonym of]--> acceptance",
+  "2": "atheists --[has property]--> minority of population --[not desires]--> religion --[has context]--> dominant social norms",
+  "3": "adopt --[synonym of]--> acceptance --[desires]--> dominant belief structure --[not part of]--> atheism",
+  "4": "dominant social norms --[desires]--> adopt --[synonym of]--> acceptance --[desires]--> dominant belief structure"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "some people --[capable of]--> no religion --[not has property]--> god",
+  "1": "some people --[capable of]--> no religion --[has subevent]--> atheists",
+  "2": "everyone --[receives action]--> freedom of choice --[has property]--> is a right",
+  "3": "everyone --[receives action]--> freedom of choice --[causes]--> differing beliefs --[has subevent]--> no religion",
+  "4": "freedom of choice --[causes]--> differing beliefs --[has subevent]--> no religion --[has subevent]--> atheists"
+}

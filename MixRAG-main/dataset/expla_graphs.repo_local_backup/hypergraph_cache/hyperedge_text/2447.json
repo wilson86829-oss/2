@@ -1,0 +1,6 @@
+{
+  "0": "condense living space --[created by]--> high rises --[has subevent]--> walkable city --[part of]--> benefits of cities",
+  "1": "sprawl --[synonym of]--> take up space --[causes]--> problems like pollution --[not part of]--> benefits of cities",
+  "2": "cities --[capable of]--> condense living space --[created by]--> high rises --[has subevent]--> walkable city",
+  "3": "cities --[capable of]--> sprawl --[synonym of]--> take up space --[causes]--> problems like pollution"
+}

@@ -1,0 +1,4 @@
+{
+  "0": "religion --[has context]--> rules and guidelines --[has subevent]--> not participate --[has context]--> situation",
+  "1": "rules and guidelines --[has subevent]--> not participate --[has context]--> situation --[synonym of]--> certain activities"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "legality of entrapment --[receives action]--> ignored --[causes]--> criminals go free --[causes]--> more crime",
+  "1": "proper arrest procedures --[not part of]--> entrapment --[is a]--> illegal act --[is a]--> wrong",
+  "2": "criminals go free --[causes]--> more crime --[receives action]--> proper arrest procedures --[not part of]--> entrapment",
+  "3": "more crime --[receives action]--> proper arrest procedures --[not part of]--> entrapment --[is a]--> illegal act",
+  "4": "ignored --[causes]--> criminals go free --[causes]--> more crime --[receives action]--> proper arrest procedures"
+}

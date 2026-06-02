@@ -1,0 +1,19 @@
+================================================================================
+BV2 STATUS — Operational note (Scheme 1)
+================================================================================
+
+  • B_v2 (e2_low_align_fallback + max_beta=0.38 + h_ref=m_ref=12) is the
+    CURRENT MAIN repaired expert2 configuration for Hyper-MixRAG when using
+    --hypermixrag_preset paper_track on ExplaGraphs.
+
+  • Further ExplaGraphs expert2 tuning is PAUSED by project decision.
+    Do not open new repair variants or threshold sweeps on ExplaGraphs unless
+    explicitly rescoping.
+
+  • Next engineering effort should follow the NEXT-STAGE experiment plan
+    (other datasets / system-level questions), not more expert2 iteration
+    on ExplaGraphs.
+
+  • Full technical detail: see LOCKED_BV2_CONFIG.txt in this directory.
+
+================================================================================

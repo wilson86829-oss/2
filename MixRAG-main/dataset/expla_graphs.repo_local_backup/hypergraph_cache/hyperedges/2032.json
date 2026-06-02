@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "banning of weapon",
+      "heavily restricted ownership",
+      "gun use justified",
+      "not general populace"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "banning of weapon --[has context]--> heavily restricted ownership --[created by]--> gun use justified --[has context]--> not general populace",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "heavily restricted ownership",
+      "gun use justified",
+      "not general populace",
+      "limits arms holders"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "heavily restricted ownership --[created by]--> gun use justified --[has context]--> not general populace --[causes]--> limits arms holders",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "not general populace",
+      "limits arms holders",
+      "much less guns",
+      "less gun deaths"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      }
+    ],
+    "text": "not general populace --[causes]--> limits arms holders --[causes]--> much less guns --[causes]--> less gun deaths",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "gun use justified",
+      "not general populace",
+      "limits arms holders",
+      "much less guns"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "causes",
+        "dst": 5
+      }
+    ],
+    "text": "gun use justified --[has context]--> not general populace --[causes]--> limits arms holders --[causes]--> much less guns",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "0": "missionaries --[used for]--> missionary work --[has property]--> narrow scope --[is a]--> teach beliefs",
+  "1": "missionary work --[has property]--> narrow scope --[is a]--> teach beliefs --[is not a]--> help"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "morality tales --[has property]--> makebelieve --[capable of]--> teach lessons --[desires]--> allowed to believe",
+  "1": "teach lessons --[desires]--> allowed to believe --[causes]--> positive value systems --[has context]--> society",
+  "2": "society --[made of]--> people --[desires]--> tell meaningful stories --[part of]--> fairy tales",
+  "3": "makebelieve --[capable of]--> teach lessons --[desires]--> allowed to believe --[causes]--> positive value systems",
+  "4": "allowed to believe --[causes]--> positive value systems --[has context]--> society --[made of]--> people"
+}

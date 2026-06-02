@@ -1,0 +1,10 @@
+Proxy (seed 3, train_cap=100, val_batches=32), val_loss_mean lower is better:
+  1. cand_B e2_low_align_fallback  0.46697623562067747
+  2. cand_A e2_residual_blend      0.46796759217977524
+  3. paper_track_ref none          0.4699907135218382
+
+Full train winner = B only (e2_low_align_fallback).
+  seed 3 Test Acc: 0.8844765342960289  (paper_track ref 0.8212996389891697, baseline ref 0.8862815884476535)
+  seed 0 Test Acc: 0.8501805054151624  (paper_track ref 0.8574007220216606, baseline ref 0.8700361010830325)
+
+Artifacts: smoke_*.json, proxy_*.json, full_train_winner_s3/, full_train_winner_s0/

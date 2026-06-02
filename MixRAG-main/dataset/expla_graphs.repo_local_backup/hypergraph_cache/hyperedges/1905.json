@@ -1,0 +1,39 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "making decisions",
+      "personal opinions",
+      "bias",
+      "unfair"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not made of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      }
+    ],
+    "text": "making decisions --[not made of]--> personal opinions --[capable of]--> bias --[has context]--> unfair",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "0": "church of scientology --[has property]--> members --[has property]--> willingly join --[capable of]--> willingly donate",
+  "1": "members --[has property]--> willingly join --[capable of]--> willingly donate --[is not a]--> tricked",
+  "2": "members --[has property]--> willingly join --[capable of]--> willingly donate --[desires]--> help it's causes"
+}

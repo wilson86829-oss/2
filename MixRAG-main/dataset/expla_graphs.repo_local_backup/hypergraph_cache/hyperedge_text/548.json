@@ -1,0 +1,5 @@
+{
+  "0": "public defenders --[has property]--> effective --[used for]--> every defendant --[capable of]--> best lawyers",
+  "1": "effective --[used for]--> every defendant --[capable of]--> best lawyers --[used for]--> law",
+  "2": "every defendant --[capable of]--> best lawyers --[used for]--> law --[capable of]--> equality"
+}

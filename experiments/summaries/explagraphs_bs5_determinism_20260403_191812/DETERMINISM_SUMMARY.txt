@@ -1,0 +1,41 @@
+=== Phase 1 — Determinism-related changes (no model / expert2 logic changes) ===
+
+1) Python / NumPy / torch / CUDA seeds
+- seed_everything(seed): random, PYTHONHASHSEED, numpy, torch.manual_seed, torch.cuda.manual_seed + manual_seed_all.
+
+2) DataLoader
+- Train DataLoader: torch.Generator().manual_seed(seed) so shuffle order is reproducible for fixed seed.
+- worker_init_fn(worker_id, base_seed): when num_workers>0, seeds random/numpy/torch per worker (default num_workers=0 unchanged).
+
+3) cudnn.benchmark
+- WAS True in old seed.py (nondeterministic). NOW False.
+
+4) cudnn.deterministic
+- Remains True (was already True but negated by benchmark).
+
+5) torch.use_deterministic_algorithms
+- Enabled with warn_only=True (PyTorch 2.1) so unsupported ops warn instead of aborting.
+
+6) Other
+- CUBLAS_WORKSPACE_CONFIG=:4096:8 set if unset (deterministic CuBLAS workspace).
+- cuda.matmul.allow_tf32=False, cudnn.allow_tf32=False to reduce Ampere+ nondeterminism.
+- train.py logs [determinism] line each run.
+
+Residual nondeterminism (expected):
+- Some GPU kernels (e.g. certain scatter/attention paths) may still be nondeterministic; warn_only allows training to proceed.
+- Transformers/LLM internal ops may not be fully bitwise-deterministic across library versions.
+- Multi-process DataLoader with num_workers>0 still depends on OS scheduling; kept at 0 by default.
+
+Files touched: src/utils/seed.py, train.py
+
+=== Phase 3–4 — Pack results (2026-04-03) ===
+All pairs: per-epoch Val Loss decimals match between rep1/rep2; Test Acc identical.
+
+| group | best_epoch | early_stop | best_val_loss | Test Acc (both reps) |
+| A baseline s0 | 1 | 3 | 0.24375046222200114 | 0.8700361010830325 |
+| B paper_track s0 | 1 | 3 | 0.16499480025356147 | 0.8574007220216606 |
+| C baseline s3 | 2 | 4 | 0.18374780973740476 | 0.8862815884476535 |
+| D paper_track s3 | 2 | 4 | 0.20276803069387203 | 0.8212996389891697 |
+
+Warnings each run: PyG pyg-lib/torch-sparse; SDPA "Memory Efficient attention defaults to a non-deterministic algorithm" (LLM backward path) — yet repeats matched with warn_only=True.
+

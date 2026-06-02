@@ -1,0 +1,4 @@
+{
+  "0": "children --[receives action]--> competition --[part of]--> challenges --[part of]--> zero-tolerance",
+  "1": "competition --[part of]--> challenges --[part of]--> zero-tolerance --[used for]--> learning"
+}

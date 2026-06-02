@@ -1,0 +1,5 @@
+{
+  "0": "risky investing --[created by]--> rash emotional decisions --[causes]--> market disruptions --[created by]--> human investors",
+  "1": "algorithm --[not causes]--> risky investing --[created by]--> rash emotional decisions --[causes]--> market disruptions",
+  "2": "rash emotional decisions --[causes]--> market disruptions --[created by]--> human investors --[not capable of]--> algorithmic trading"
+}

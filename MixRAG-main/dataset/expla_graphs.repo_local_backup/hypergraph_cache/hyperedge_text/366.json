@@ -1,0 +1,6 @@
+{
+  "0": "missionary work --[used for]--> the needy --[desires]--> food assistance --[desires]--> should be allowed",
+  "1": "help --[created by]--> missionaries --[has property]--> proselytising --[part of]--> missionary work",
+  "2": "missionaries --[has property]--> proselytising --[part of]--> missionary work --[used for]--> the needy",
+  "3": "proselytising --[part of]--> missionary work --[used for]--> the needy --[desires]--> food assistance"
+}

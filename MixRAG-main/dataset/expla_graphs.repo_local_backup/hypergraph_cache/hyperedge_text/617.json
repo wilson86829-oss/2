@@ -1,0 +1,6 @@
+{
+  "0": "never be denied --[has context]--> denying the holocaust --[has property]--> admit racist ideals --[desires]--> should be punished",
+  "1": "holocaust --[has property]--> genocide --[has property]--> overwhelming evidence --[not receives action]--> never be denied",
+  "2": "genocide --[has property]--> overwhelming evidence --[not receives action]--> never be denied --[has context]--> denying the holocaust",
+  "3": "overwhelming evidence --[not receives action]--> never be denied --[has context]--> denying the holocaust --[has property]--> admit racist ideals"
+}

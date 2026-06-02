@@ -1,0 +1,113 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      4,
+      5,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "prisons",
+      "guantanamo bay",
+      "had detection help",
+      "aided"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "at location",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 2
+      }
+    ],
+    "text": "prisons --[at location]--> guantanamo bay --[capable of]--> had detection help --[receives action]--> aided",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      4,
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "prisons",
+      "guantanamo bay",
+      "had detection help",
+      "prisoners"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "at location",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "used for",
+        "dst": 1
+      }
+    ],
+    "text": "prisons --[at location]--> guantanamo bay --[capable of]--> had detection help --[used for]--> prisoners",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "guantanamo bay",
+      "had detection help",
+      "aided",
+      "using detection field"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "capable of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "created by",
+        "dst": 3
+      }
+    ],
+    "text": "guantanamo bay --[capable of]--> had detection help --[receives action]--> aided --[created by]--> using detection field",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

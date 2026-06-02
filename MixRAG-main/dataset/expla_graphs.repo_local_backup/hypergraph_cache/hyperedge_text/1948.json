@@ -1,0 +1,7 @@
+{
+  "0": "show business --[causes]--> intense scrutiny --[capable of]--> poor mental health --[capable of]--> substance abuse issues",
+  "1": "child actors --[part of]--> show business --[causes]--> intense scrutiny --[capable of]--> poor mental health",
+  "2": "poor mental health --[capable of]--> substance abuse issues --[is a]--> harmful --[is not a]--> good",
+  "3": "intense scrutiny --[capable of]--> poor mental health --[capable of]--> substance abuse issues --[is a]--> harmful",
+  "4": "intense scrutiny --[capable of]--> poor mental health --[capable of]--> substance abuse issues --[is not a]--> worth the money"
+}

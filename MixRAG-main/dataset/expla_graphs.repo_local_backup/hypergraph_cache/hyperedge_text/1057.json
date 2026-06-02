@@ -1,0 +1,4 @@
+{
+  "0": "parents --[capable of]--> adoption --[used for]--> children --[receives action]--> care",
+  "1": "adoption --[used for]--> children --[receives action]--> care --[is not a]--> negative"
+}

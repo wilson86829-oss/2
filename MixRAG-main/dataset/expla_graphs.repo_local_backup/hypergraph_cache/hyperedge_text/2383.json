@@ -1,0 +1,4 @@
+{
+  "0": "marriage --[causes]--> benefits --[used for]--> couples --[has property]--> combined income",
+  "1": "benefits --[used for]--> couples --[has property]--> combined income --[capable of]--> tax benefits"
+}

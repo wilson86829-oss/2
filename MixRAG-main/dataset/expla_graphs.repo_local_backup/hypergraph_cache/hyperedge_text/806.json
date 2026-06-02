@@ -1,0 +1,7 @@
+{
+  "0": "three strikes policy --[has context]--> criminal convictions --[has context]--> recidivism --[created by]--> outside factors",
+  "1": "outside factors --[causes]--> limited personal choices --[not desires]--> ignores --[is a]--> bad",
+  "2": "limited personal choices --[not desires]--> ignores --[is a]--> bad --[is not a]--> fair",
+  "3": "recidivism --[created by]--> outside factors --[causes]--> limited personal choices --[not desires]--> ignores",
+  "4": "criminal convictions --[has context]--> recidivism --[created by]--> outside factors --[causes]--> limited personal choices"
+}

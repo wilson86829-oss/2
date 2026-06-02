@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      5,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "targeted killings",
+      "more holistic approach",
+      "eliminate",
+      "eradicate"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not has property",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      }
+    ],
+    "text": "targeted killings --[desires]--> more holistic approach --[not has property]--> eliminate --[synonym of]--> eradicate",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      0
+    ],
+    "node_attrs": [
+      "targeted killings",
+      "only individuals",
+      "dismantle problematic ideology",
+      "eliminate"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has subevent",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not has subevent",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 0
+      }
+    ],
+    "text": "targeted killings --[has subevent]--> only individuals --[not has subevent]--> dismantle problematic ideology --[desires]--> eliminate",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "only individuals",
+      "dismantle problematic ideology",
+      "eliminate",
+      "eradicate"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "not has subevent",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      }
+    ],
+    "text": "only individuals --[not has subevent]--> dismantle problematic ideology --[desires]--> eliminate --[synonym of]--> eradicate",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "eliminate",
+      "eradicate",
+      "terrorists",
+      "re educate"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not used for",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "receives action",
+        "dst": 7
+      }
+    ],
+    "text": "eliminate --[synonym of]--> eradicate --[not used for]--> terrorists --[receives action]--> re educate",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      0,
+      1,
+      6
+    ],
+    "node_attrs": [
+      "dismantle problematic ideology",
+      "eliminate",
+      "eradicate",
+      "terrorists"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "synonym of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "not used for",
+        "dst": 6
+      }
+    ],
+    "text": "dismantle problematic ideology --[desires]--> eliminate --[synonym of]--> eradicate --[not used for]--> terrorists",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

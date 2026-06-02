@@ -1,0 +1,5 @@
+{
+  "0": "maintain quality --[has property]--> quality products --[has property]--> long term use --[has property]--> cheaper long run",
+  "1": "companies --[capable of]--> maintain quality --[has property]--> quality products --[not causes]--> cheaper",
+  "2": "companies --[capable of]--> maintain quality --[has property]--> quality products --[has property]--> long term use"
+}

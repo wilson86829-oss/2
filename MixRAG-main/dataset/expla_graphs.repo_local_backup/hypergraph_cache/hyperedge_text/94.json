@@ -1,0 +1,5 @@
+{
+  "0": "precise --[synonym of]--> efficient --[used for]--> trading stock --[has context]--> algorithmic trading",
+  "1": "algorithm --[has property]--> precise --[synonym of]--> efficient --[used for]--> trading stock",
+  "2": "efficient --[used for]--> trading stock --[has context]--> algorithmic trading --[desires]--> large scale implementation"
+}

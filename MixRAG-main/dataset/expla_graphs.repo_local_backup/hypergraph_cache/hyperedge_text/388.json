@@ -1,0 +1,6 @@
+{
+  "0": "meat --[created by]--> factory farming --[used for]--> growing populations --[desires]--> nutrition",
+  "1": "factory farming --[used for]--> growing populations --[desires]--> nutrition --[not desires]--> expensive food",
+  "2": "nutrition --[not desires]--> expensive food --[not used for]--> the masses --[desires]--> large quantities",
+  "3": "growing populations --[desires]--> nutrition --[not desires]--> expensive food --[not used for]--> the masses"
+}

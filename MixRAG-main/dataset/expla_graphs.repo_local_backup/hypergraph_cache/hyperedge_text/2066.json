@@ -1,0 +1,5 @@
+{
+  "0": "legalized organ trade --[causes]--> money for organs --[capable of]--> improving finances --[capable of]--> improve their lives",
+  "1": "money for organs --[capable of]--> improving finances --[capable of]--> improve their lives --[has context]--> aid the poor",
+  "2": "improving finances --[capable of]--> improve their lives --[has context]--> aid the poor --[is not a]--> exploit the poor"
+}

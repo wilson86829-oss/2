@@ -1,0 +1,87 @@
+{
+  "num_samples_checked": 100,
+  "num_missing_cache": 0,
+  "num_zero_hyperedges": 0,
+  "min_hyperedges": 1,
+  "max_hyperedges": 5,
+  "avg_hyperedges": 2.46,
+  "anchor_distribution": {
+    "both": 231,
+    "only_a2": 8,
+    "only_a1": 7
+  },
+  "has_bridge_distribution": {
+    "counts": {
+      "false": 110,
+      "true": 136
+    },
+    "true_ratio": 0.5528455284552846
+  },
+  "representative_strong_examples": [
+    {
+      "sample_id": 1,
+      "hyperedge_id": 0,
+      "score": 11.0,
+      "anchor": "both",
+      "has_bridge": true,
+      "text_preview": "women and men --[is a]--> citizens --[causes]--> have same rights --[causes]--> women"
+    },
+    {
+      "sample_id": 1,
+      "hyperedge_id": 1,
+      "score": 11.0,
+      "anchor": "both",
+      "has_bridge": true,
+      "text_preview": "have same rights --[causes]--> women --[capable of]--> help the country --[desires]--> be in combat"
+    },
+    {
+      "sample_id": 2,
+      "hyperedge_id": 0,
+      "score": 11.0,
+      "anchor": "both",
+      "has_bridge": true,
+      "text_preview": "marijuana --[receives action]--> popular --[used for]--> people --[at location]--> everywhere"
+    },
+    {
+      "sample_id": 3,
+      "hyperedge_id": 0,
+      "score": 11.0,
+      "anchor": "both",
+      "has_bridge": true,
+      "text_preview": "armed forces --[desires]--> nurses and helpers --[made of]--> women --[causes]--> more open"
+    },
+    {
+      "sample_id": 4,
+      "hyperedge_id": 0,
+      "score": 10.0,
+      "anchor": "both",
+      "has_bridge": true,
+      "text_preview": "marijuana --[is a]--> recreational drug --[capable of]--> drug addiction --[is a]--> dangerous for society"
+    },
+    {
+      "sample_id": 4,
+      "hyperedge_id": 1,
+      "score": 10.0,
+      "anchor": "both",
+      "has_bridge": true,
+      "text_preview": "recreational drug --[capable of]--> drug addiction --[is a]--> dangerous for society --[not desires]--> legalized"
+    },
+    {
+      "sample_id": 6,
+      "hyperedge_id": 0,
+      "score": 11.0,
+      "anchor": "both",
+      "has_bridge": true,
+      "text_preview": "men --[has property]--> testosterone --[not part of]--> women --[is a]--> different"
+    },
+    {
+      "sample_id": 6,
+      "hyperedge_id": 1,
+      "score": 10.0,
+      "anchor": "both",
+      "has_bridge": true,
+      "text_preview": "combat --[desires]--> physical capabilities --[part of]--> men --[has property]--> testosterone"
+    }
+  ],
+  "representative_weak_examples": []
+}

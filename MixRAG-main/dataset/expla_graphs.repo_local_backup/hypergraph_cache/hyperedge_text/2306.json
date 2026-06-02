@@ -1,0 +1,6 @@
+{
+  "0": "government --[capable of]--> contracting out services --[has subevent]--> private military company --[has property]--> private",
+  "1": "buying weapons --[created by]--> private companies --[has property]--> private --[has context]--> doesn't vary",
+  "2": "government --[capable of]--> buying weapons --[created by]--> private companies --[has property]--> private",
+  "3": "contracting out services --[has subevent]--> private military company --[has property]--> private --[has context]--> doesn't vary"
+}

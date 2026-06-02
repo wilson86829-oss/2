@@ -1,0 +1,5 @@
+{
+  "0": "missionaries --[has property]--> forceful --[used for]--> beliefs --[capable of]--> being imposed",
+  "1": "forceful --[used for]--> beliefs --[capable of]--> being imposed --[used for]--> people",
+  "2": "beliefs --[capable of]--> being imposed --[used for]--> people --[at location]--> where they are"
+}

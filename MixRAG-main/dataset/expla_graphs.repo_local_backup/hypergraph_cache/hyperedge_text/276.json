@@ -1,0 +1,6 @@
+{
+  "0": "public defender --[used for]--> affordable --[capable of]--> fair trial --[used for]--> protect people",
+  "1": "expensive --[not part of]--> public defender --[used for]--> affordable --[capable of]--> fair trial",
+  "2": "attorneys --[has context]--> expensive --[not part of]--> public defender --[used for]--> affordable",
+  "3": "affordable --[capable of]--> fair trial --[used for]--> protect people --[is a]--> needed"
+}

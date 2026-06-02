@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      6,
+      7,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "takeover",
+      "terror attacks",
+      "gaza strip",
+      "blockade"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "at location",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "takeover --[has context]--> terror attacks --[at location]--> gaza strip --[has context]--> blockade",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "iran",
+      "military regime",
+      "takeover",
+      "terror attacks"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      }
+    ],
+    "text": "iran --[is a]--> military regime --[desires]--> takeover --[has context]--> terror attacks",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      6,
+      7,
+      2
+    ],
+    "node_attrs": [
+      "military regime",
+      "takeover",
+      "terror attacks",
+      "gaza strip"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "at location",
+        "dst": 2
+      }
+    ],
+    "text": "military regime --[desires]--> takeover --[has context]--> terror attacks --[at location]--> gaza strip",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "gaza strip",
+      "blockade",
+      "protect the people",
+      "peace in region"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 5
+      }
+    ],
+    "text": "gaza strip --[has context]--> blockade --[has property]--> protect the people --[has subevent]--> peace in region",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      7,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "terror attacks",
+      "gaza strip",
+      "blockade",
+      "protect the people"
+    ],
+    "edge_records": [
+      {
+        "src": 7,
+        "edge_attr": "at location",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "has property",
+        "dst": 4
+      }
+    ],
+    "text": "terror attacks --[at location]--> gaza strip --[has context]--> blockade --[has property]--> protect the people",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

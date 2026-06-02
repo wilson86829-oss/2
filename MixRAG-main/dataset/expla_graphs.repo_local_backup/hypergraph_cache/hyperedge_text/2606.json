@@ -1,0 +1,4 @@
+{
+  "0": "guantanamo bay --[used for]--> military activities --[has subevent]--> prisons --[has subevent]--> people have escaped",
+  "1": "military activities --[has subevent]--> prisons --[has subevent]--> people have escaped --[not has context]--> layer of protection"
+}

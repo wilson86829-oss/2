@@ -1,0 +1,4 @@
+{
+  "0": "public defender --[is a]--> lawyer --[capable of]--> insure the rights --[part of]--> due process",
+  "1": "lawyer --[capable of]--> insure the rights --[part of]--> due process --[capable of]--> help defendants"
+}

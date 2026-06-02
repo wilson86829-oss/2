@@ -1,0 +1,5 @@
+{
+  "0": "assisted suicide --[created by]--> lethal drugs --[capable of]--> causes less pain --[is not a]--> murder",
+  "1": "causes less pain --[is not a]--> murder --[is a]--> helpful to patients --[is not a]--> immoral",
+  "2": "lethal drugs --[capable of]--> causes less pain --[is not a]--> murder --[is a]--> helpful to patients"
+}

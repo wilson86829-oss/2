@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "armed services integration",
+      "act",
+      "united states congress",
+      "military"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      }
+    ],
+    "text": "armed services integration --[is a]--> act --[created by]--> united states congress --[not part of]--> military",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "act",
+      "united states congress",
+      "military",
+      "female members"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not has property",
+        "dst": 4
+      }
+    ],
+    "text": "act --[created by]--> united states congress --[not part of]--> military --[not has property]--> female members",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "female members",
+      "let women serve",
+      "legislation",
+      "join all branches"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "created by",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has subevent",
+        "dst": 7
+      }
+    ],
+    "text": "female members --[desires]--> let women serve --[created by]--> legislation --[has subevent]--> join all branches",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "node_attrs": [
+      "let women serve",
+      "legislation",
+      "join all branches",
+      "should join"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "created by",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has subevent",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "desires",
+        "dst": 8
+      }
+    ],
+    "text": "let women serve --[created by]--> legislation --[has subevent]--> join all branches --[desires]--> should join",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "united states congress",
+      "military",
+      "female members",
+      "let women serve"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 5
+      }
+    ],
+    "text": "united states congress --[not part of]--> military --[not has property]--> female members --[desires]--> let women serve",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

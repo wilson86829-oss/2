@@ -1,0 +1,7 @@
+{
+  "0": "human gender --[has property]--> different --[has context]--> physical ability --[not part of]--> women",
+  "1": "different --[has context]--> physical ability --[not part of]--> women --[has property]--> physical limitations",
+  "2": "different --[has context]--> physical ability --[part of]--> male gender --[capable of]--> combat",
+  "3": "human gender --[has property]--> different --[has context]--> physical ability --[antonym of]--> physical limitations",
+  "4": "human gender --[has property]--> different --[has context]--> physical ability --[part of]--> male gender"
+}

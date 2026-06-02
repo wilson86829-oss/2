@@ -1,0 +1,21 @@
+Scene Graphs — Official/Full Low-Budget: Next Steps (NOT ACTIVE)
+==================================================================
+
+This file records future options only. Do not treat any item here as a running experiment unless explicitly scheduled.
+
+When continuing Scene Graphs work (training was intentionally paused at documentation freeze):
+
+Option A — More seeds, same protocol
+------------------------------------
+• Run seed 2 (and only if needed, further seeds) under the identical official/full split and max_train_batches=3000 two-arm protocol (baseline vs locked hyper).
+• Purpose: further stress-test stability of the positive gap without increasing training cost per run.
+
+Option B — Richer training budget
+---------------------------------
+• Increase training budget toward a more “full train” setting (e.g. more train batches or full epochs), keeping the two arms configuration-aligned aside from the hyper mainline.
+• Purpose: move from low-budget trend validation toward something closer to a defensible official benchmark; expect longer runs and possibly different relative margins.
+
+Explicit do-nots (unless project direction changes)
+---------------------------------------------------
+• Do NOT reopen mini attribution (expert1-off / expert3-off, etc.) unless a genuinely new expert-level hypothesis motivates it; the mini attribution line is frozen as ambiguous.
+• Do NOT describe the current official/full low-budget numbers as the final official benchmark; always label them as capped-budget, two-arm, two-seed trend validation.

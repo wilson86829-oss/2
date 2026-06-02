@@ -1,0 +1,76 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "urban neighborhoods",
+      "high crime rate",
+      "less safe",
+      "dangerous"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 4
+      }
+    ],
+    "text": "urban neighborhoods --[has context]--> high crime rate --[has property]--> less safe --[synonym of]--> dangerous",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "suburban areas",
+      "urban neighborhoods",
+      "high crime rate",
+      "less safe"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "antonym of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has property",
+        "dst": 2
+      }
+    ],
+    "text": "suburban areas --[antonym of]--> urban neighborhoods --[has context]--> high crime rate --[has property]--> less safe",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

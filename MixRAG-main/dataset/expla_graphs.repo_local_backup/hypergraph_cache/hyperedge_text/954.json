@@ -1,0 +1,4 @@
+{
+  "0": "telemarketing --[at location]--> busy --[has context]--> intrusion --[is a]--> disturbance",
+  "1": "telemarketing --[capable of]--> intrusion --[is a]--> disturbance"
+}

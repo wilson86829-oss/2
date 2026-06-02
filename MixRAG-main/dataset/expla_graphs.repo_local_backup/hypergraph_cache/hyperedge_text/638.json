@@ -1,0 +1,4 @@
+{
+  "0": "people --[has property]--> choice --[used for]--> school prayer --[not desires]--> some people",
+  "1": "choice --[used for]--> school prayer --[not desires]--> some people --[not desires]--> good"
+}

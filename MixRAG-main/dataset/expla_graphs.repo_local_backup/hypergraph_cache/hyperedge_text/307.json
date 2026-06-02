@@ -1,0 +1,4 @@
+{
+  "0": "job candidates --[used for]--> skills --[receives action]--> assessed --[created by]--> intelligence tests",
+  "1": "skills --[receives action]--> assessed --[created by]--> intelligence tests --[is a]--> essential"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "women --[has context]--> armed services --[not has property]--> protect reproductive ability --[causes]--> existence of people",
+  "1": "armed services --[not has property]--> protect reproductive ability --[causes]--> existence of people --[desires]--> children being born",
+  "2": "existence of people --[desires]--> children being born --[has subevent]--> families --[desires]--> woman at home",
+  "3": "children being born --[has subevent]--> families --[desires]--> woman at home --[not has property]--> can't be born",
+  "4": "families --[desires]--> woman at home --[not has property]--> can't be born --[not part of]--> society needs women"
+}

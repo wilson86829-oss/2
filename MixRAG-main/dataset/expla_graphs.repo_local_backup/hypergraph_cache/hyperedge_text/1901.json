@@ -1,0 +1,4 @@
+{
+  "0": "whales --[receives action]--> under attack --[not has subevent]--> protected",
+  "1": "whaling --[part of]--> under attack --[not has subevent]--> protected"
+}

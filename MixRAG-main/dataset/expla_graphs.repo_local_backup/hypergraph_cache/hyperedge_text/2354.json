@@ -1,0 +1,7 @@
+{
+  "0": "no information --[is a]--> ignorance --[capable of]--> poor choices --[capable of]--> death",
+  "1": "cancer treatment --[has property]--> options --[causes]--> choices --[has context]--> requires information",
+  "2": "cancer --[receives action]--> cancer treatment --[has property]--> options --[causes]--> choices",
+  "3": "choices --[has context]--> requires information --[has property]--> no information --[is a]--> ignorance",
+  "4": "requires information --[has property]--> no information --[is a]--> ignorance --[capable of]--> poor choices"
+}

@@ -1,0 +1,6 @@
+{
+  "0": "adolescents --[part of]--> children --[capable of]--> disfiguration --[receives action]--> cosmetic surgery",
+  "1": "cosmetic surgery --[capable of]--> removing disfiguration --[capable of]--> improve life --[desires]--> allowed",
+  "2": "children --[capable of]--> disfiguration --[receives action]--> cosmetic surgery --[capable of]--> removing disfiguration",
+  "3": "disfiguration --[receives action]--> cosmetic surgery --[capable of]--> removing disfiguration --[capable of]--> improve life"
+}

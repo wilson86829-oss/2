@@ -1,0 +1,6 @@
+{
+  "0": "whaling --[used for]--> whales --[has property]--> predator of fish --[not causes]--> more dining options",
+  "1": "predator of fish --[not causes]--> more dining options --[not desires]--> eating red meat --[desires]--> fish options",
+  "2": "more dining options --[not desires]--> eating red meat --[desires]--> fish options --[created by]--> allowing whaling",
+  "3": "whales --[has property]--> predator of fish --[not causes]--> more dining options --[not desires]--> eating red meat"
+}

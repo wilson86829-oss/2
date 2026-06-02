@@ -1,0 +1,7 @@
+{
+  "0": "intelligence --[has property]--> variability --[has context]--> types of intelligence --[has property]--> common sense",
+  "1": "types of intelligence --[has property]--> common sense --[created by]--> real world experience --[causes]--> talents",
+  "2": "common sense --[created by]--> real world experience --[causes]--> talents --[not part of]--> iq",
+  "3": "real world experience --[causes]--> talents --[not part of]--> iq --[has context]--> intelligence tests",
+  "4": "talents --[not part of]--> iq --[has context]--> intelligence tests --[is a]--> relative to experience"
+}

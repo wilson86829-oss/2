@@ -1,0 +1,6 @@
+{
+  "0": "marriage --[part of]--> people showing commitment --[part of]--> modern times --[has context]--> relevant",
+  "1": "marriage --[part of]--> people showing commitment --[part of]--> modern times --[is not a]--> outdated",
+  "2": "people --[desires]--> marriage --[part of]--> people showing commitment --[part of]--> modern times",
+  "3": "people --[desires]--> marriage --[part of]--> people showing commitment --[part of]--> historic times"
+}

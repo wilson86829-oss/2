@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      1,
+      2,
+      4,
+      7
+    ],
+    "node_attrs": [
+      "viewed by",
+      "millions of people",
+      "get entertainment",
+      "waste of money"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not causes",
+        "dst": 7
+      }
+    ],
+    "text": "viewed by --[has context]--> millions of people --[capable of]--> get entertainment --[not causes]--> waste of money",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "millions of people",
+      "over the world",
+      "explore more spaces",
+      "olympic venues"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "used for",
+        "dst": 6
+      }
+    ],
+    "text": "millions of people --[at location]--> over the world --[capable of]--> explore more spaces --[used for]--> olympic venues",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      3,
+      5,
+      6,
+      8
+    ],
+    "node_attrs": [
+      "over the world",
+      "explore more spaces",
+      "olympic venues",
+      "waste of space"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "used for",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not causes",
+        "dst": 8
+      }
+    ],
+    "text": "over the world --[capable of]--> explore more spaces --[used for]--> olympic venues --[not causes]--> waste of space",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "the olympic games",
+      "viewed by",
+      "millions of people",
+      "over the world"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "at location",
+        "dst": 3
+      }
+    ],
+    "text": "the olympic games --[receives action]--> viewed by --[has context]--> millions of people --[at location]--> over the world",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "node_attrs": [
+      "the olympic games",
+      "viewed by",
+      "millions of people",
+      "get entertainment"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 4
+      }
+    ],
+    "text": "the olympic games --[receives action]--> viewed by --[has context]--> millions of people --[capable of]--> get entertainment",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

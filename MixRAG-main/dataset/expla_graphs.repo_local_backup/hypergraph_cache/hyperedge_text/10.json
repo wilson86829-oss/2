@@ -1,0 +1,7 @@
+{
+  "0": "opportunities --[created by]--> the military --[has subevent]--> combat --[has property]--> universal",
+  "1": "women --[desires]--> opportunities --[created by]--> the military --[has subevent]--> combat",
+  "2": "universal --[desires]--> women and men --[desires]--> equal treatment --[not desires]--> prohibited",
+  "3": "the military --[has subevent]--> combat --[has property]--> universal --[desires]--> women and men",
+  "4": "combat --[has property]--> universal --[desires]--> women and men --[desires]--> equal treatment"
+}

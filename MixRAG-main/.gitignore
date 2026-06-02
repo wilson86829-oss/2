@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+venv/
+*.egg-info/
+
+# Logs
+*.log
+
+# Large model weights
+src/model/all-roberta-large-v1/
+src/model/Llama-2-7b-hf/
+src/model/Llama-2-7b-chat-hf/
+src/model/Llama-2-13b-hf/
+src/model/Llama-2-13b-chat-hf/
+
+# Large datasets / caches
+dataset/**/graphs/
+dataset/**/cached_graphs/
+dataset/**/cached_desc/
+dataset/**/query_embeds/
+dataset/**/split/
+dataset/**/q_embs.pt
+dataset/gqa/
+*.zip
+*.pt
+
+# Training outputs
+output/
+outputs/
+checkpoints/
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db

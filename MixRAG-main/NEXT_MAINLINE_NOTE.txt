@@ -1,0 +1,14 @@
+Mainline handoff — after scene_graphs relation-aware freeze
+===========================================================
+
+The scene_graphs relation-aware expert2 line is in MAINTENANCE / FROZEN mode:
+- Gating assets and preferred hard-case command are documented in-repo.
+- No further time on d_ref sweeps, matching micro-tunes, or long runs on this
+  track unless a genuinely new expert2 hypothesis is proposed.
+
+Current mainline effort should return to the broader project roadmap (other
+datasets, training goals, or new features) — not incremental scene_graphs
+relation-aware iteration.
+
+If you touch relation-aware matching again: run the frozen hard-case regression
+first (SCENE_GRAPHS_HARD_CASE_GATE_COMMAND.txt), then decide.

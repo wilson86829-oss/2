@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      3,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "condense living space",
+      "high rises",
+      "walkable city",
+      "benefits of cities"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 1
+      }
+    ],
+    "text": "condense living space --[created by]--> high rises --[has subevent]--> walkable city --[part of]--> benefits of cities",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      5,
+      6,
+      7,
+      1
+    ],
+    "node_attrs": [
+      "sprawl",
+      "take up space",
+      "problems like pollution",
+      "benefits of cities"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "causes",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "not part of",
+        "dst": 1
+      }
+    ],
+    "text": "sprawl --[synonym of]--> take up space --[causes]--> problems like pollution --[not part of]--> benefits of cities",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      0
+    ],
+    "node_attrs": [
+      "cities",
+      "condense living space",
+      "high rises",
+      "walkable city"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "created by",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has subevent",
+        "dst": 0
+      }
+    ],
+    "text": "cities --[capable of]--> condense living space --[created by]--> high rises --[has subevent]--> walkable city",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      2,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "cities",
+      "sprawl",
+      "take up space",
+      "problems like pollution"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "synonym of",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "causes",
+        "dst": 7
+      }
+    ],
+    "text": "cities --[capable of]--> sprawl --[synonym of]--> take up space --[causes]--> problems like pollution",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

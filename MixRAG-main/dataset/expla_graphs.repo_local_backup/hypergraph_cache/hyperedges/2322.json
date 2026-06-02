@@ -1,0 +1,143 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      6,
+      0
+    ],
+    "node_attrs": [
+      "how many people",
+      "people over 18",
+      "forced to vote",
+      "form of census"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 0
+      }
+    ],
+    "text": "how many people --[has property]--> people over 18 --[receives action]--> forced to vote --[has context]--> form of census",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "how many people",
+      "people under 18",
+      "cant vote"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "has property",
+        "dst": 5
+      }
+    ],
+    "text": "how many people --[has property]--> people under 18 --[has property]--> cant vote",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      4,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "how many people",
+      "people under 18",
+      "form of census",
+      "accurate"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not part of",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not has property",
+        "dst": 1
+      }
+    ],
+    "text": "how many people --[has property]--> people under 18 --[not part of]--> form of census --[not has property]--> accurate",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      6,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "people over 18",
+      "forced to vote",
+      "form of census",
+      "accurate"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "not has property",
+        "dst": 1
+      }
+    ],
+    "text": "people over 18 --[receives action]--> forced to vote --[has context]--> form of census --[not has property]--> accurate",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

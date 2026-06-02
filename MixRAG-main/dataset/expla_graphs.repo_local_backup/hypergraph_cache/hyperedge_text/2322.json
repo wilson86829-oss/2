@@ -1,0 +1,6 @@
+{
+  "0": "how many people --[has property]--> people over 18 --[receives action]--> forced to vote --[has context]--> form of census",
+  "1": "how many people --[has property]--> people under 18 --[has property]--> cant vote",
+  "2": "how many people --[has property]--> people under 18 --[not part of]--> form of census --[not has property]--> accurate",
+  "3": "people over 18 --[receives action]--> forced to vote --[has context]--> form of census --[not has property]--> accurate"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "racial profiling --[receives action]--> allows --[has context]--> criminals --[part of]--> certain races",
+  "1": "allows --[has context]--> criminals --[part of]--> certain races --[capable of]--> be fished out",
+  "2": "certain races --[capable of]--> be fished out --[has subevent]--> earliest possible --[causes]--> people",
+  "3": "be fished out --[has subevent]--> earliest possible --[causes]--> people --[receives action]--> committed an offence",
+  "4": "earliest possible --[causes]--> people --[receives action]--> committed an offence --[capable of]--> be caught quickly"
+}

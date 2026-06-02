@@ -1,0 +1,4 @@
+{
+  "0": "military --[has property]--> main purpose --[is a]--> battle --[created by]--> battle related roles",
+  "1": "main purpose --[is a]--> battle --[created by]--> battle related roles --[has property]--> skills"
+}

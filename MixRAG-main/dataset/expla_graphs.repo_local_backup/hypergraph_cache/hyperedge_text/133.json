@@ -1,0 +1,5 @@
+{
+  "0": "the olympic games --[created by]--> resources --[has context]--> expensive --[used for]--> entertainment",
+  "1": "expensive --[used for]--> entertainment --[part of]--> unnecessary --[has context]--> not worth it",
+  "2": "resources --[has context]--> expensive --[used for]--> entertainment --[part of]--> unnecessary"
+}

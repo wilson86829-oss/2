@@ -1,0 +1,7 @@
+{
+  "0": "ai --[has property]--> parameters --[receives action]--> edits its own --[causes]--> turn on people",
+  "1": "parameters --[receives action]--> edits its own --[causes]--> turn on people --[has property]--> get around rules",
+  "2": "edits its own --[causes]--> turn on people --[has property]--> get around rules --[not part of]--> set in place",
+  "3": "turn on people --[has property]--> get around rules --[not part of]--> set in place --[has subevent]--> cause everyone harm",
+  "4": "get around rules --[not part of]--> set in place --[has subevent]--> cause everyone harm --[created by]--> ai self aware"
+}

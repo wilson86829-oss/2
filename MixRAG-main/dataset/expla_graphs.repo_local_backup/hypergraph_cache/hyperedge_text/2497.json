@@ -1,0 +1,6 @@
+{
+  "0": "any type --[not created by]--> austerity --[not capable of]--> forces --[has context]--> poor people poor",
+  "1": "any type --[used for]--> government --[capable of]--> keeps --[has context]--> poor people poor",
+  "2": "government --[capable of]--> keeps --[has context]--> poor people poor --[not capable of]--> become even poorer",
+  "3": "austerity --[not capable of]--> forces --[has context]--> poor people poor --[not capable of]--> become even poorer"
+}

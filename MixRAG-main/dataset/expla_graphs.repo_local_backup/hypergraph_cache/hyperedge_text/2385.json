@@ -1,0 +1,7 @@
+{
+  "0": "relationships --[desires]--> cooperation --[not created by]--> religion --[capable of]--> problematic in society",
+  "1": "problematic in society --[antonym of]--> good for society --[desires]--> secular decisions --[capable of]--> assuring successful relationships",
+  "2": "good for society --[desires]--> secular decisions --[capable of]--> assuring successful relationships --[not part of]--> marriage",
+  "3": "cooperation --[not created by]--> religion --[capable of]--> problematic in society --[antonym of]--> good for society",
+  "4": "religion --[capable of]--> problematic in society --[antonym of]--> good for society --[desires]--> secular decisions"
+}

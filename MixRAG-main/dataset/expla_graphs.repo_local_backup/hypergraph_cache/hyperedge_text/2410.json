@@ -1,0 +1,5 @@
+{
+  "0": "pollution --[causes]--> harm --[synonym of]--> terrible --[part of]--> society",
+  "1": "urbanization --[causes]--> buildings --[capable of]--> pollution --[causes]--> harm",
+  "2": "buildings --[capable of]--> pollution --[causes]--> harm --[synonym of]--> terrible"
+}

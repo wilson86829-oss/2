@@ -1,0 +1,4 @@
+{
+  "0": "crowded area --[not receives action]--> growth --[capable of]--> hard --[not capable of]--> opportunities",
+  "1": "urbanization --[part of]--> crowded area --[not receives action]--> growth --[capable of]--> hard"
+}

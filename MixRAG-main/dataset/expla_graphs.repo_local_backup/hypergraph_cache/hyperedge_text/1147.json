@@ -1,0 +1,5 @@
+{
+  "0": "bear arms --[capable of]--> causing murders --[desires]--> needs to reduce --[created by]--> must be limited",
+  "1": "causing murders --[desires]--> needs to reduce --[created by]--> must be limited --[causes]--> reduce murders",
+  "2": "needs to reduce --[created by]--> must be limited --[causes]--> reduce murders --[created by]--> must be controlled"
+}

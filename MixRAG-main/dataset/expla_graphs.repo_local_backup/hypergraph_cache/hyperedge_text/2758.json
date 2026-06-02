@@ -1,0 +1,5 @@
+{
+  "0": "detention centers --[is a]--> prison --[has property]--> prisoners",
+  "1": "detention centers --[is a]--> prison --[is not a]--> acceptable",
+  "2": "detention centers --[causes]--> bigger target --[causes]--> take down"
+}

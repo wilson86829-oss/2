@@ -1,0 +1,6 @@
+{
+  "0": "trade --[has context]--> stock market --[receives action]--> high security level --[not desires]--> hacked",
+  "1": "stock market --[receives action]--> high security level --[not desires]--> hacked --[is a]--> bad consequences",
+  "2": "computers --[has context]--> algorithms --[has context]--> trade --[has context]--> stock market",
+  "3": "algorithms --[has context]--> trade --[has context]--> stock market --[receives action]--> high security level"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "private military --[has property]--> cannot control --[causes]--> war crimes --[not has subevent]--> save us",
+  "1": "cannot control --[causes]--> war crimes --[not has subevent]--> save us --[desires]--> regular military",
+  "2": "cannot control --[causes]--> war crimes --[not has subevent]--> save us --[not part of]--> war profiteering",
+  "3": "war crimes --[not has subevent]--> save us --[not part of]--> war profiteering --[not part of]--> regular military",
+  "4": "save us --[not part of]--> war profiteering --[not part of]--> regular military --[has property]--> legal boundaries"
+}

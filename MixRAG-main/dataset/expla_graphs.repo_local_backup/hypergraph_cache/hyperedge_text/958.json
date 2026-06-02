@@ -1,0 +1,5 @@
+{
+  "0": "foster care --[has property]--> dangerous --[created by]--> desires --[used for]--> support money",
+  "1": "dangerous --[created by]--> desires --[used for]--> support money --[not used for]--> children",
+  "2": "desires --[used for]--> support money --[not used for]--> children --[at location]--> foster system"
+}

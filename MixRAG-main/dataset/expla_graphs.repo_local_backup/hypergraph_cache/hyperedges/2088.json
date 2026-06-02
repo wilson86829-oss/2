@@ -1,0 +1,106 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "executives",
+      "work harder",
+      "reflect hard work",
+      "compensated well"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 5
+      }
+    ],
+    "text": "executives --[not has property]--> work harder --[part of]--> reflect hard work --[receives action]--> compensated well",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      1,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "normal employees",
+      "work harder",
+      "reflect hard work",
+      "compensated well"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has property",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 5
+      }
+    ],
+    "text": "normal employees --[has property]--> work harder --[part of]--> reflect hard work --[receives action]--> compensated well",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      4,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "compensation",
+      "reflect hard work",
+      "compensated well"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "receives action",
+        "dst": 5
+      }
+    ],
+    "text": "compensation --[has context]--> reflect hard work --[receives action]--> compensated well",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

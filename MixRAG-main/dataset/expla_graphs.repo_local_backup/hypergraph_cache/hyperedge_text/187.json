@@ -1,0 +1,5 @@
+{
+  "0": "expensive --[has property]--> wasteful --[desires]--> revision of impact --[desires]--> reevaluate olympics relevance",
+  "1": "olympic games --[has property]--> expensive --[has property]--> wasteful --[desires]--> revision of impact",
+  "2": "wasteful --[desires]--> revision of impact --[desires]--> reevaluate olympics relevance --[part of]--> judge genuine value"
+}

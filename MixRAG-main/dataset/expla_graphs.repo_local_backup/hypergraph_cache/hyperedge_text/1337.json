@@ -1,0 +1,5 @@
+{
+  "0": "alternative medicines --[has property]--> little governmental oversight --[causes]--> lack of safety --[capable of]--> harm",
+  "1": "little governmental oversight --[causes]--> lack of safety --[capable of]--> harm --[antonym of]--> harmless",
+  "2": "homeopathic medicines --[part of]--> alternative medicines --[has property]--> little governmental oversight --[causes]--> lack of safety"
+}

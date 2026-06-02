@@ -1,0 +1,5 @@
+{
+  "0": "killing someone else --[has context]--> heartless --[has context]--> immoral --[has context]--> no conscience",
+  "1": "assisted suicide --[has context]--> immoral --[has context]--> no conscience",
+  "2": "assisted suicide --[is a]--> killing someone else --[has context]--> heartless --[has context]--> immoral"
+}

@@ -1,0 +1,5 @@
+{
+  "0": "democracy --[capable of]--> gives leader choice --[created by]--> voting --[created by]--> participating in democracy",
+  "1": "voting --[created by]--> participating in democracy --[is a]--> essential --[has context]--> mandated",
+  "2": "gives leader choice --[created by]--> voting --[created by]--> participating in democracy --[is a]--> essential"
+}

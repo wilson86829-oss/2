@@ -1,0 +1,17 @@
+# MixRAG 实验环境（与 README.md 一致，Python 3.9 + CUDA 11.8）
+torch==2.0.1
+torchvision==0.15.2
+torchaudio==2.0.2
+# PyG 扩展需按 CUDA 版本安装，见 REPRODUCTION.md
+peft
+pandas
+ogb
+transformers==4.37.2
+wandb
+sentencepiece
+torch_geometric
+datasets
+pcst_fast
+gensim
+scipy==1.12
+protobuf

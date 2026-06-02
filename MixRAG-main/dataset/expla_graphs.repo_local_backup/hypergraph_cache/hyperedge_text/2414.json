@@ -1,0 +1,5 @@
+{
+  "0": "marriage --[created by]--> legal papers --[not causes]--> true happiness --[causes]--> healthy families",
+  "1": "true happiness --[causes]--> healthy families --[not made of]--> relationship labels --[has context]--> outdated",
+  "2": "legal papers --[not causes]--> true happiness --[causes]--> healthy families --[not made of]--> relationship labels"
+}

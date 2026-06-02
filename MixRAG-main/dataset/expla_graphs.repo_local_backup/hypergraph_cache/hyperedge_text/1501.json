@@ -1,0 +1,7 @@
+{
+  "0": "decided by society --[has property]--> capital punishment --[not causes]--> right to live --[synonym of]--> right to life",
+  "1": "everyone --[has subevent]--> murderers --[has property]--> taken the life --[receives action]--> punishment",
+  "2": "punishment --[receives action]--> decided by society --[has property]--> capital punishment --[not causes]--> right to live",
+  "3": "murderers --[has property]--> taken the life --[receives action]--> punishment --[receives action]--> decided by society",
+  "4": "taken the life --[receives action]--> punishment --[receives action]--> decided by society --[has property]--> capital punishment"
+}

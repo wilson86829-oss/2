@@ -1,0 +1,6 @@
+{
+  "0": "married life --[synonym of]--> marriage --[has context]--> long historical existence --[has property]--> old idea",
+  "1": "marriage --[has context]--> long historical existence --[has property]--> old idea --[antonym of]--> new idea",
+  "2": "old idea --[antonym of]--> new idea --[has context]--> present society --[has subevent]--> current culture",
+  "3": "long historical existence --[has property]--> old idea --[antonym of]--> new idea --[has context]--> present society"
+}

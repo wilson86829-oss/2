@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "trying to help",
+      "medical help",
+      "needed by everyone",
+      "interfere with"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not causes",
+        "dst": 6
+      }
+    ],
+    "text": "trying to help --[capable of]--> medical help --[is a]--> needed by everyone --[not causes]--> interfere with",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "medical help",
+      "needed by everyone",
+      "interfere with",
+      "different cultures"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not causes",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      }
+    ],
+    "text": "medical help --[is a]--> needed by everyone --[not causes]--> interfere with --[has context]--> different cultures",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "missionaries",
+      "interact with",
+      "people everywhere",
+      "trying to help"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "receives action",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 2
+      }
+    ],
+    "text": "missionaries --[receives action]--> interact with --[has context]--> people everywhere --[desires]--> trying to help",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "interact with",
+      "people everywhere",
+      "trying to help",
+      "medical help"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "has context",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      }
+    ],
+    "text": "interact with --[has context]--> people everywhere --[desires]--> trying to help --[capable of]--> medical help",
+    "type": "reasoning_chain",
+    "score": 7.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      2,
+      3,
+      5
+    ],
+    "node_attrs": [
+      "people everywhere",
+      "trying to help",
+      "medical help",
+      "needed by everyone"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "capable of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "is a",
+        "dst": 5
+      }
+    ],
+    "text": "people everywhere --[desires]--> trying to help --[capable of]--> medical help --[is a]--> needed by everyone",
+    "type": "reasoning_chain",
+    "score": 6.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

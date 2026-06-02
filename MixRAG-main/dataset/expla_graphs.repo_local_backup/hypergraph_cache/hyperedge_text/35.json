@@ -1,0 +1,5 @@
+{
+  "0": "cannabis --[has property]--> psychotropic drug --[has subevent]--> gateway to addiction --[not desires]--> should be legal",
+  "1": "gateway to addiction --[not desires]--> should be legal --[has subevent]--> increased drug addiction --[desires]--> not be legalized",
+  "2": "psychotropic drug --[has subevent]--> gateway to addiction --[not desires]--> should be legal --[has subevent]--> increased drug addiction"
+}

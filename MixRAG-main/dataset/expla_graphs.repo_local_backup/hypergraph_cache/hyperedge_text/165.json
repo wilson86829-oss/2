@@ -1,0 +1,7 @@
+{
+  "0": "olympic games --[capable of]--> burden economy --[created by]--> too expensive --[causes]--> reallocation of funds",
+  "1": "burden economy --[created by]--> too expensive --[causes]--> reallocation of funds --[desires]--> money",
+  "2": "too expensive --[causes]--> reallocation of funds --[desires]--> money --[used for]--> social programs",
+  "3": "reallocation of funds --[desires]--> money --[used for]--> social programs --[not created by]--> olympics",
+  "4": "money --[used for]--> social programs --[not created by]--> olympics --[has subevent]--> no lasting impact"
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "taking a life",
+      "accepted",
+      "immoral"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not has property",
+        "dst": 7
+      }
+    ],
+    "text": "taking a life --[desires]--> accepted --[not has property]--> immoral",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "taking a life",
+      "always wrong",
+      "absolutism",
+      "moral flexibility"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "not has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      }
+    ],
+    "text": "taking a life --[not has context]--> always wrong --[desires]--> absolutism --[not has property]--> moral flexibility",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "always wrong",
+      "absolutism",
+      "moral flexibility",
+      "targeted killings"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "desires",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      }
+    ],
+    "text": "always wrong --[desires]--> absolutism --[not has property]--> moral flexibility --[part of]--> targeted killings",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "targeted killings",
+      "war",
+      "accepted",
+      "immoral"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "has property",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not has property",
+        "dst": 7
+      }
+    ],
+    "text": "targeted killings --[used for]--> war --[has property]--> accepted --[not has property]--> immoral",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "absolutism",
+      "moral flexibility",
+      "targeted killings",
+      "war"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not has property",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "part of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      }
+    ],
+    "text": "absolutism --[not has property]--> moral flexibility --[part of]--> targeted killings --[used for]--> war",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

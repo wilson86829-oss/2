@@ -1,0 +1,5 @@
+{
+  "0": "children --[synonym of]--> kids --[has context]--> school uniforms --[capable of]--> cost less",
+  "1": "kids --[has context]--> school uniforms --[capable of]--> cost less --[has context]--> regular clothes",
+  "2": "children --[synonym of]--> kids --[desires]--> feel better"
+}

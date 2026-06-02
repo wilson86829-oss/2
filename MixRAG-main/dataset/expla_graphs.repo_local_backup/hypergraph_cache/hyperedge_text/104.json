@@ -1,0 +1,5 @@
+{
+  "0": "algorithmic trading --[has context]--> stocks --[has property]--> difficult to predict --[desires]--> a tool",
+  "1": "computers --[used for]--> predictions --[created by]--> algorithmic trading --[has context]--> stocks",
+  "2": "predictions --[created by]--> algorithmic trading --[has context]--> stocks --[has property]--> difficult to predict"
+}

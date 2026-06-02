@@ -1,0 +1,5 @@
+{
+  "0": "children --[has property]--> enjoy different things --[receives action]--> communicate desires --[causes]--> decide",
+  "1": "children --[has property]--> enjoy different things --[has subevent]--> including acting --[has context]--> actors",
+  "2": "enjoy different things --[receives action]--> communicate desires --[causes]--> decide --[has context]--> actors"
+}

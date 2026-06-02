@@ -1,0 +1,143 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      6,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "universe",
+      "explore",
+      "provide information",
+      "our own world"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not has context",
+        "dst": 5
+      }
+    ],
+    "text": "universe --[not desires]--> explore --[not capable of]--> provide information --[not has context]--> our own world",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      6,
+      4,
+      7
+    ],
+    "node_attrs": [
+      "universe",
+      "explore",
+      "provide information",
+      "learn more"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 7
+      }
+    ],
+    "text": "universe --[not desires]--> explore --[not capable of]--> provide information --[synonym of]--> learn more",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "earth",
+      "universe",
+      "space"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "synonym of",
+        "dst": 3
+      }
+    ],
+    "text": "earth --[part of]--> universe --[synonym of]--> space",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      0,
+      2,
+      6,
+      4
+    ],
+    "node_attrs": [
+      "earth",
+      "universe",
+      "explore",
+      "provide information"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "part of",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "not desires",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "not capable of",
+        "dst": 4
+      }
+    ],
+    "text": "earth --[part of]--> universe --[not desires]--> explore --[not capable of]--> provide information",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

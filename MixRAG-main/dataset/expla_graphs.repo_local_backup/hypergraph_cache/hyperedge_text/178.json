@@ -1,0 +1,6 @@
+{
+  "0": "supporting --[antonym of]--> restricted --[has context]--> illegal actions --[desires]--> restricted or outlawed",
+  "1": "activities --[has property]--> immoral --[not receives action]--> supporting --[antonym of]--> restricted",
+  "2": "immoral --[not receives action]--> supporting --[antonym of]--> restricted --[has context]--> illegal actions",
+  "3": "restricted --[has context]--> illegal actions --[desires]--> restricted or outlawed --[has context]--> ethically problematic"
+}

@@ -1,0 +1,5 @@
+{
+  "0": "religions --[is a]--> decision --[part of]--> choose",
+  "1": "religions --[is a]--> decision --[used for]--> everyone --[capable of]--> religious beliefs",
+  "2": "decision --[used for]--> everyone --[capable of]--> religious beliefs --[receives action]--> practiced"
+}

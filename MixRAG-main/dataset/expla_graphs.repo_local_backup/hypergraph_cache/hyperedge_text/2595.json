@@ -1,0 +1,4 @@
+{
+  "0": "cloning human --[has property]--> positive effect --[created by]--> transplants --[has property]--> helpful",
+  "1": "positive effect --[created by]--> transplants --[has property]--> helpful --[not receives action]--> eliminate"
+}

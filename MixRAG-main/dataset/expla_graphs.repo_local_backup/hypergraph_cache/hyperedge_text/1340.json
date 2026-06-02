@@ -1,0 +1,6 @@
+{
+  "0": "company members --[created by]--> groups of people --[receives action]--> have different opinions --[not capable of]--> automatically agree",
+  "1": "automatically agree --[has context]--> with one another --[causes]--> arguments --[causes]--> lead into conflict",
+  "2": "groups of people --[receives action]--> have different opinions --[not capable of]--> automatically agree --[has context]--> with one another",
+  "3": "have different opinions --[not capable of]--> automatically agree --[has context]--> with one another --[causes]--> arguments"
+}

@@ -1,0 +1,7 @@
+{
+  "0": "guantanamo bay --[used for]--> possible criminals --[receives action]--> locked up --[receives action]--> without charges",
+  "1": "locked up --[receives action]--> without charges --[is a]--> bad thing --[has context]--> should be stopped",
+  "2": "without charges --[is a]--> bad thing --[has context]--> should be stopped --[not causes]--> kept open",
+  "3": "guantanamo bay --[used for]--> possible criminals --[has property]--> people",
+  "4": "possible criminals --[receives action]--> locked up --[receives action]--> without charges --[is a]--> bad thing"
+}

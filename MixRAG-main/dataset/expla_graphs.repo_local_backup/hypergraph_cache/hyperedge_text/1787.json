@@ -1,0 +1,7 @@
+{
+  "0": "children --[capable of]--> dispute --[causes]--> fighting --[has property]--> self-defence",
+  "1": "fighting --[has property]--> self-defence --[capable of]--> do harm --[has context]--> be punished",
+  "2": "children --[capable of]--> dispute --[causes]--> fighting --[has property]--> attack",
+  "3": "fighting --[has property]--> attack --[capable of]--> do harm --[has context]--> be punished",
+  "4": "dispute --[causes]--> fighting --[has property]--> attack --[capable of]--> do harm"
+}

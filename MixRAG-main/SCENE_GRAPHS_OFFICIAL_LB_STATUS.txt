@@ -1,0 +1,24 @@
+Scene Graphs — Official/Full Split, Low-Budget Trend Validation (FROZEN STATUS)
+================================================================================
+
+Last updated: documentation freeze only; no new training implied by this file.
+
+1. What is already established
+-----------------------------
+• Mini split trend validation: completed; weak positive average signal, not strong enough to stand alone.
+• Mini attribution line (e.g. expert1-off / expert3-off): frozen as ambiguous across seeds; not reopened unless a new expert hypothesis appears.
+• Official/full split low-budget runs: completed for seed 0 and seed 1 under the same protocol (max_train_batches=3000, two-arm baseline vs locked hyper, aligned hyperparameters except the hyper mainline flags).
+
+2. Current official/full low-budget conclusion
+-----------------------------------------------
+• Locked hyper (paper_track + e2_low_align_fallback + relation_aware + specified fallback refs) achieves higher Test Acc than baseline on both seed 0 and seed 1.
+• Under this capped-budget protocol, the evidence supports describing the direction as a stable positive trend (both seeds agree; hyper > baseline).
+
+3. Strict limitation
+--------------------
+• This remains low-budget validation (training capped at 3000 train batches), not full multi-epoch training to convergence.
+• This is NOT the final full official benchmark result and must not be reported as such.
+
+4. Interpretation (one paragraph)
+---------------------------------
+Taken together with the weaker mini-split signal, the official/full split low-budget results raise project confidence that the locked hyper mainline is a real improvement direction on Scene Graphs when evaluated on the real train/val/test partition, at least under the same short training budget. The two-seed agreement reduces concern that seed 0 was a fluke, but variance across seeds still exists and longer or fuller training could change margins; the appropriate stance is cautiously higher confidence in the hyper path for Scene Graphs pending a fuller training budget or additional seeds, not certainty about final leaderboard placement.

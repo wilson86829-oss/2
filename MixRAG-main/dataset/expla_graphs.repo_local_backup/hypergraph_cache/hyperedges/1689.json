@@ -1,0 +1,32 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      2,
+      3,
+      1
+    ],
+    "node_attrs": [
+      "libertarianism",
+      "small government",
+      "taken care of"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "part of",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "not used for",
+        "dst": 1
+      }
+    ],
+    "text": "libertarianism --[part of]--> small government --[not used for]--> taken care of",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  }
+]

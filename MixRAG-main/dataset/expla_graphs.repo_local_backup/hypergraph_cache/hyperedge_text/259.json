@@ -1,0 +1,5 @@
+{
+  "0": "women --[capable of]--> power --[used for]--> strength --[used for]--> fighting",
+  "1": "power --[used for]--> strength --[used for]--> fighting --[part of]--> soldier",
+  "2": "strength --[used for]--> fighting --[part of]--> soldier --[is not a]--> fire fighter"
+}

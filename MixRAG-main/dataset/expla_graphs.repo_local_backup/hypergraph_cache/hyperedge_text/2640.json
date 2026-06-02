@@ -1,0 +1,4 @@
+{
+  "0": "surgeries --[has subevent]--> cosmetic surgery --[capable of]--> heal some conditions --[part of]--> medical reasons",
+  "1": "cosmetic surgery --[capable of]--> heal some conditions --[part of]--> medical reasons --[not has property]--> unnecessary"
+}

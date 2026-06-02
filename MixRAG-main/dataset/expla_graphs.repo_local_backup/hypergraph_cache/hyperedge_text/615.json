@@ -1,0 +1,7 @@
+{
+  "0": "history --[has context]--> past mistakes --[has context]--> war and strife --[at location]--> holocaust",
+  "1": "lessons --[created by]--> past mistakes --[has context]--> war and strife --[at location]--> holocaust",
+  "2": "history --[has subevent]--> lessons --[created by]--> past mistakes --[has context]--> war and strife",
+  "3": "past mistakes --[has context]--> war and strife --[at location]--> holocaust --[has context]--> genocide",
+  "4": "holocaust --[has context]--> genocide --[is a]--> significant world event --[not capable of]--> deny"
+}

@@ -1,0 +1,166 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "guantanamo",
+      "prison",
+      "keep world safe"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "guantanamo --[is a]--> prison --[capable of]--> keep world safe",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      3,
+      1,
+      2
+    ],
+    "node_attrs": [
+      "terrorists",
+      "prison",
+      "keep world safe"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "at location",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 2
+      }
+    ],
+    "text": "terrorists --[at location]--> prison --[capable of]--> keep world safe",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "guantanamo",
+      "prison",
+      "protection",
+      "keep world safe"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "is a",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "guantanamo --[is a]--> prison --[capable of]--> protection --[synonym of]--> keep world safe",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "terrorists",
+      "prison",
+      "protection",
+      "keep world safe"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "at location",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "terrorists --[at location]--> prison --[capable of]--> protection --[synonym of]--> keep world safe",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      5,
+      4,
+      2
+    ],
+    "node_attrs": [
+      "world",
+      "protection",
+      "keep world safe"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "synonym of",
+        "dst": 2
+      }
+    ],
+    "text": "world --[desires]--> protection --[synonym of]--> keep world safe",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]

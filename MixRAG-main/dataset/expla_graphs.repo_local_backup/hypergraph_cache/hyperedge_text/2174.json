@@ -1,0 +1,7 @@
+{
+  "0": "subsidizing wikipedia --[capable of]--> unverified information --[capable of]--> nonsense exercise",
+  "1": "subsidizing wikipedia --[capable of]--> unverified information --[not capable of]--> preserving facts",
+  "2": "anyone may edit --[capable of]--> unverified information --[capable of]--> nonsense exercise",
+  "3": "subsidizing wikipedia --[capable of]--> unverified information --[not capable of]--> valued resource",
+  "4": "anyone may edit --[capable of]--> unverified information --[not capable of]--> preserving facts"
+}

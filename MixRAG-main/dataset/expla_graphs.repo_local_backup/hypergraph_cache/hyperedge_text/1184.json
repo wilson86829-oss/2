@@ -1,0 +1,6 @@
+{
+  "0": "american flag --[is a]--> symbol --[has context]--> our country --[has context]--> helped defend it",
+  "1": "american flag --[is a]--> symbol --[has context]--> our country --[has context]--> americans",
+  "2": "symbol --[has context]--> our country --[has context]--> helped defend it --[synonym of]--> fought for",
+  "3": "american flag --[is a]--> symbol --[desires]--> respectful"
+}

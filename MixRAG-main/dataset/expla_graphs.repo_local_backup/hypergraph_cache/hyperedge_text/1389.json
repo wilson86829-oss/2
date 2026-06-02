@@ -1,0 +1,7 @@
+{
+  "0": "changing to --[has context]--> gender-neutral language --[receives action]--> need amendments --[desires]--> prompt the revision",
+  "1": "gender-neutral language --[receives action]--> need amendments --[desires]--> prompt the revision --[has context]--> billions of documents",
+  "2": "prompt the revision --[has context]--> billions of documents --[desires]--> funding --[is a]--> too costly venture",
+  "3": "adopting --[causes]--> changing to --[has context]--> gender-neutral language --[receives action]--> need amendments",
+  "4": "need amendments --[desires]--> prompt the revision --[has context]--> billions of documents --[desires]--> funding"
+}

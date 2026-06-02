@@ -1,0 +1,5 @@
+{
+  "0": "right --[has context]--> constitution --[has property]--> highest law --[not desires]--> be limited",
+  "1": "bear arms --[has property]--> right --[has context]--> constitution --[has property]--> highest law",
+  "2": "bear arms --[has property]--> right --[causes]--> guns exist legally"
+}

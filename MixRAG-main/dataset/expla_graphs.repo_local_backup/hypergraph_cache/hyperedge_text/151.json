@@ -1,0 +1,7 @@
+{
+  "0": "taking a life --[desires]--> accepted --[not has property]--> immoral",
+  "1": "taking a life --[not has context]--> always wrong --[desires]--> absolutism --[not has property]--> moral flexibility",
+  "2": "always wrong --[desires]--> absolutism --[not has property]--> moral flexibility --[part of]--> targeted killings",
+  "3": "targeted killings --[used for]--> war --[has property]--> accepted --[not has property]--> immoral",
+  "4": "absolutism --[not has property]--> moral flexibility --[part of]--> targeted killings --[used for]--> war"
+}

@@ -1,0 +1,5 @@
+{
+  "0": "marriage --[has property]--> religious tradition --[has context]--> marriage for procreation --[is a]--> old fashioned",
+  "1": "marriage for procreation --[is a]--> old fashioned --[is a]--> no longer relevant --[desires]--> abandoned",
+  "2": "religious tradition --[has context]--> marriage for procreation --[is a]--> old fashioned --[is a]--> no longer relevant"
+}

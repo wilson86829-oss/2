@@ -1,0 +1,6 @@
+{
+  "0": "homeopathic remedies --[has context]--> no sound evidence --[causes]--> unintended impacts --[has subevent]--> bad for health",
+  "1": "homeopathic medics --[causes]--> homeopathic remedies --[has context]--> no sound evidence --[causes]--> unintended impacts",
+  "2": "homeopathic medics --[causes]--> homeopathic remedies --[has property]--> treatments",
+  "3": "no sound evidence --[causes]--> unintended impacts --[has subevent]--> bad for health --[synonym of]--> bad"
+}

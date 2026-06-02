@@ -1,0 +1,5 @@
+{
+  "0": "assisted suicide --[causes]--> helping someone die --[synonym of]--> person's death --[part of]--> killing someone",
+  "1": "helping someone die --[synonym of]--> person's death --[part of]--> killing someone --[has subevent]--> murder",
+  "2": "helping someone die --[synonym of]--> person's death --[part of]--> killing someone --[has property]--> illegal"
+}

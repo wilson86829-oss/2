@@ -1,0 +1,7 @@
+{
+  "0": "no target killing --[causes]--> bad people --[capable of]--> get away --[desires]--> last resort",
+  "1": "no target killing --[causes]--> innocents in danger --[desires]--> last resort --[has subevent]--> target killing",
+  "2": "bad people --[capable of]--> get away --[desires]--> last resort --[has subevent]--> target killing",
+  "3": "get away --[desires]--> last resort --[has subevent]--> target killing --[is a]--> important",
+  "4": "innocents in danger --[desires]--> last resort --[has subevent]--> target killing --[is a]--> important"
+}

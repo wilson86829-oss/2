@@ -1,0 +1,5 @@
+{
+  "0": "people --[not desires]--> pain --[created by]--> surgery --[has subevent]--> plastic surgery",
+  "1": "surgery --[has subevent]--> plastic surgery --[not capable of]--> desirable --[not causes]--> quite helpful",
+  "2": "pain --[created by]--> surgery --[has subevent]--> plastic surgery --[not capable of]--> desirable"
+}

@@ -1,0 +1,5 @@
+{
+  "0": "body parts --[has context]--> paid --[capable of]--> exploited for parts --[used for]--> everyone",
+  "1": "body parts --[has context]--> paid --[synonym of]--> bought and sold",
+  "2": "paid --[capable of]--> exploited for parts --[used for]--> everyone --[not has context]--> poor"
+}

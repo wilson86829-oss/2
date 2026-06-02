@@ -1,0 +1,6 @@
+{
+  "0": "government spending --[receives action]--> increased spending --[antonym of]--> austerity --[is not a]--> good",
+  "1": "stimulating economy --[capable of]--> create jobs --[has property]--> helpful --[synonym of]--> good",
+  "2": "government spending --[receives action]--> increased spending --[capable of]--> stimulating economy --[capable of]--> create jobs",
+  "3": "increased spending --[capable of]--> stimulating economy --[capable of]--> create jobs --[has property]--> helpful"
+}

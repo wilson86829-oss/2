@@ -1,0 +1,6 @@
+{
+  "0": "frame someone --[is a]--> criminal behavior --[has subevent]--> manipulation --[created by]--> entrapment",
+  "1": "crime --[has property]--> set someone up --[synonym of]--> frame someone --[is a]--> criminal behavior",
+  "2": "set someone up --[synonym of]--> frame someone --[is a]--> criminal behavior --[has subevent]--> manipulation",
+  "3": "police --[capable of]--> crime --[has property]--> set someone up --[synonym of]--> frame someone"
+}

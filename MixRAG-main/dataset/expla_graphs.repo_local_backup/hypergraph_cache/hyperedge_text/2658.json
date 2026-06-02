@@ -1,0 +1,5 @@
+{
+  "0": "stem cell research --[has property]--> prohibitively expensive --[receives action]--> subsidized --[causes]--> still very expensive",
+  "1": "stem cell research --[has property]--> prohibitively expensive --[receives action]--> subsidized --[synonym of]--> subsidize",
+  "2": "prohibitively expensive --[receives action]--> subsidized --[causes]--> still very expensive --[has property]--> not worthwhile"
+}

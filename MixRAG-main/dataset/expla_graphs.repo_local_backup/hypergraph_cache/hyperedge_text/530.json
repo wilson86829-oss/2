@@ -1,0 +1,6 @@
+{
+  "0": "holocaust --[has context]--> second world war --[has context]--> history --[not desires]--> denial",
+  "1": "history --[not desires]--> denial --[receives action]--> evidence and scrutiny --[part of]--> free speech",
+  "2": "denial --[receives action]--> evidence and scrutiny --[part of]--> free speech --[desires]--> moderation",
+  "3": "second world war --[has context]--> history --[not desires]--> denial --[receives action]--> evidence and scrutiny"
+}

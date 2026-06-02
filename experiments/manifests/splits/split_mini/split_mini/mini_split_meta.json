@@ -1,0 +1,15 @@
+{
+  "out_dir": "/root/autodl-tmp/MixRAG-main/dataset/scene_graphs/split_mini",
+  "cap_train": 1024,
+  "cap_val": 256,
+  "cap_test": 256,
+  "filler_seed": 0,
+  "n_hard_in_train_mini": 1024,
+  "n_hard_in_val_mini": 256,
+  "n_hard_in_test_mini": 256,
+  "sizes": {
+    "train": 1024,
+    "val": 256,
+    "test": 256
+  }
+}

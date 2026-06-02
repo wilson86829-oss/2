@@ -1,0 +1,6 @@
+{
+  "0": "proven --[part of]--> science --[capable of]--> stem cell research --[not causes]--> disease",
+  "1": "not proven --[antonym of]--> proven --[part of]--> science --[capable of]--> stem cell research",
+  "2": "science --[capable of]--> stem cell research --[not causes]--> disease --[used for]--> cure",
+  "3": "god --[has property]--> not proven --[antonym of]--> proven --[part of]--> science"
+}

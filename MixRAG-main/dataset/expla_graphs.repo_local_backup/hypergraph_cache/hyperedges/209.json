@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      7,
+      3
+    ],
+    "node_attrs": [
+      "different physical strength",
+      "men physically stronger",
+      "men",
+      "superior than women"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "is a",
+        "dst": 3
+      }
+    ],
+    "text": "different physical strength --[created by]--> men physically stronger --[causes]--> men --[is a]--> superior than women",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      7,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "men physically stronger",
+      "men",
+      "superior than women",
+      "military"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "is a",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "used for",
+        "dst": 4
+      }
+    ],
+    "text": "men physically stronger --[causes]--> men --[is a]--> superior than women --[used for]--> military",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      5,
+      6,
+      0,
+      1
+    ],
+    "node_attrs": [
+      "men and women",
+      "different",
+      "different physical strength",
+      "men physically stronger"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      }
+    ],
+    "text": "men and women --[is a]--> different --[created by]--> different physical strength --[created by]--> men physically stronger",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      5,
+      6,
+      0,
+      2
+    ],
+    "node_attrs": [
+      "men and women",
+      "different",
+      "different physical strength",
+      "women physically weaker"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "is a",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 2
+      }
+    ],
+    "text": "men and women --[is a]--> different --[created by]--> different physical strength --[created by]--> women physically weaker",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      6,
+      0,
+      1,
+      7
+    ],
+    "node_attrs": [
+      "different",
+      "different physical strength",
+      "men physically stronger",
+      "men"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "created by",
+        "dst": 0
+      },
+      {
+        "src": 0,
+        "edge_attr": "created by",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "causes",
+        "dst": 7
+      }
+    ],
+    "text": "different --[created by]--> different physical strength --[created by]--> men physically stronger --[causes]--> men",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

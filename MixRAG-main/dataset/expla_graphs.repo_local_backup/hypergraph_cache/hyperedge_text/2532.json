@@ -1,0 +1,4 @@
+{
+  "0": "urbanization --[causes]--> land become cities --[receives action]--> removes green space --[has subevent]--> health problems",
+  "1": "urbanization --[causes]--> land become cities --[receives action]--> cars and pollution --[causes]--> health problems"
+}

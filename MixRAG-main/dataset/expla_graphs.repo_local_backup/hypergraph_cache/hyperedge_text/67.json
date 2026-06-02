@@ -1,0 +1,7 @@
+{
+  "0": "marijuana --[has subevent]--> damage to lungs --[causes]--> lung cancer --[causes]--> pain",
+  "1": "damage to lungs --[causes]--> lung cancer --[causes]--> pain --[not desires]--> marijuana legally permissible",
+  "2": "allowing smoke into --[causes]--> illness --[not desires]--> un regulated treatment --[has context]--> marijuana",
+  "3": "illness --[not desires]--> un regulated treatment --[has context]--> marijuana --[has subevent]--> damage to lungs",
+  "4": "un regulated treatment --[has context]--> marijuana --[has subevent]--> damage to lungs --[causes]--> lung cancer"
+}

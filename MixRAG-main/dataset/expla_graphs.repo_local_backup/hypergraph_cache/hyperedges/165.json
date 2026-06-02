@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "olympic games",
+      "burden economy",
+      "too expensive",
+      "reallocation of funds"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "capable of",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "olympic games --[capable of]--> burden economy --[created by]--> too expensive --[causes]--> reallocation of funds",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "burden economy",
+      "too expensive",
+      "reallocation of funds",
+      "money"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "created by",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      }
+    ],
+    "text": "burden economy --[created by]--> too expensive --[causes]--> reallocation of funds --[desires]--> money",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "too expensive",
+      "reallocation of funds",
+      "money",
+      "social programs"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      }
+    ],
+    "text": "too expensive --[causes]--> reallocation of funds --[desires]--> money --[used for]--> social programs",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "reallocation of funds",
+      "money",
+      "social programs",
+      "olympics"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "desires",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not created by",
+        "dst": 6
+      }
+    ],
+    "text": "reallocation of funds --[desires]--> money --[used for]--> social programs --[not created by]--> olympics",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "money",
+      "social programs",
+      "olympics",
+      "no lasting impact"
+    ],
+    "edge_records": [
+      {
+        "src": 4,
+        "edge_attr": "used for",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not created by",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has subevent",
+        "dst": 7
+      }
+    ],
+    "text": "money --[used for]--> social programs --[not created by]--> olympics --[has subevent]--> no lasting impact",
+    "type": "reasoning_chain",
+    "score": 4.0,
+    "anchor": "only_a2",
+    "has_bridge": false
+  }
+]

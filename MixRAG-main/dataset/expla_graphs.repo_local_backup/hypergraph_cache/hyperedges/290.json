@@ -1,0 +1,187 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      6,
+      7,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "increases",
+      "food supply",
+      "economy of scale",
+      "get more food"
+    ],
+    "edge_records": [
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      }
+    ],
+    "text": "increases --[has context]--> food supply --[is a]--> economy of scale --[causes]--> get more food",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      7,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "food supply",
+      "economy of scale",
+      "get more food",
+      "at cheaper price"
+    ],
+    "edge_records": [
+      {
+        "src": 7,
+        "edge_attr": "is a",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "causes",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "capable of",
+        "dst": 4
+      }
+    ],
+    "text": "food supply --[is a]--> economy of scale --[causes]--> get more food --[capable of]--> at cheaper price",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      0,
+      1,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "by using",
+      "factory farming",
+      "mass food production",
+      "increases"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      }
+    ],
+    "text": "by using --[has context]--> factory farming --[capable of]--> mass food production --[causes]--> increases",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      1,
+      5,
+      6,
+      7
+    ],
+    "node_attrs": [
+      "factory farming",
+      "mass food production",
+      "increases",
+      "food supply"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      }
+    ],
+    "text": "factory farming --[capable of]--> mass food production --[causes]--> increases --[has context]--> food supply",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 4,
+    "node_ids": [
+      5,
+      6,
+      7,
+      2
+    ],
+    "node_attrs": [
+      "mass food production",
+      "increases",
+      "food supply",
+      "economy of scale"
+    ],
+    "edge_records": [
+      {
+        "src": 5,
+        "edge_attr": "causes",
+        "dst": 6
+      },
+      {
+        "src": 6,
+        "edge_attr": "has context",
+        "dst": 7
+      },
+      {
+        "src": 7,
+        "edge_attr": "is a",
+        "dst": 2
+      }
+    ],
+    "text": "mass food production --[causes]--> increases --[has context]--> food supply --[is a]--> economy of scale",
+    "type": "reasoning_chain",
+    "score": 9.0,
+    "anchor": "both",
+    "has_bridge": false
+  }
+]

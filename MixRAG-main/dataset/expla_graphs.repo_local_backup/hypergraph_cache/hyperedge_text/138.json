@@ -1,0 +1,5 @@
+{
+  "0": "enjoy the olympics --[not has property]--> positive increase --[is a]--> change in sentiment --[has property]--> olympics should end",
+  "1": "olympics outdated --[part of]--> number of people --[has context]--> enjoy the olympics --[not has property]--> positive increase",
+  "2": "number of people --[has context]--> enjoy the olympics --[not has property]--> positive increase --[is a]--> change in sentiment"
+}

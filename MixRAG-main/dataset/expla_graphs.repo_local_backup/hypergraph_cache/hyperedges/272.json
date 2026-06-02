@@ -1,0 +1,150 @@
+[
+  {
+    "hyperedge_id": 0,
+    "node_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "node_attrs": [
+      "a test",
+      "subjective questions",
+      "someone",
+      "intelligence"
+    ],
+    "edge_records": [
+      {
+        "src": 0,
+        "edge_attr": "has context",
+        "dst": 1
+      },
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      }
+    ],
+    "text": "a test --[has context]--> subjective questions --[used for]--> someone --[has context]--> intelligence",
+    "type": "reasoning_chain",
+    "score": 11.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 1,
+    "node_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "node_attrs": [
+      "someone",
+      "intelligence",
+      "many different forms",
+      "tested on paper"
+    ],
+    "edge_records": [
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "made of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not capable of",
+        "dst": 5
+      }
+    ],
+    "text": "someone --[has context]--> intelligence --[made of]--> many different forms --[not capable of]--> tested on paper",
+    "type": "reasoning_chain",
+    "score": 10.0,
+    "anchor": "both",
+    "has_bridge": true
+  },
+  {
+    "hyperedge_id": 2,
+    "node_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "node_attrs": [
+      "subjective questions",
+      "someone",
+      "intelligence",
+      "many different forms"
+    ],
+    "edge_records": [
+      {
+        "src": 1,
+        "edge_attr": "used for",
+        "dst": 2
+      },
+      {
+        "src": 2,
+        "edge_attr": "has context",
+        "dst": 3
+      },
+      {
+        "src": 3,
+        "edge_attr": "made of",
+        "dst": 4
+      }
+    ],
+    "text": "subjective questions --[used for]--> someone --[has context]--> intelligence --[made of]--> many different forms",
+    "type": "reasoning_chain",
+    "score": 8.0,
+    "anchor": "both",
+    "has_bridge": false
+  },
+  {
+    "hyperedge_id": 3,
+    "node_ids": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "node_attrs": [
+      "intelligence",
+      "many different forms",
+      "tested on paper",
+      "determining"
+    ],
+    "edge_records": [
+      {
+        "src": 3,
+        "edge_attr": "made of",
+        "dst": 4
+      },
+      {
+        "src": 4,
+        "edge_attr": "not capable of",
+        "dst": 5
+      },
+      {
+        "src": 5,
+        "edge_attr": "not capable of",
+        "dst": 6
+      }
+    ],
+    "text": "intelligence --[made of]--> many different forms --[not capable of]--> tested on paper --[not capable of]--> determining",
+    "type": "reasoning_chain",
+    "score": 5.0,
+    "anchor": "only_a1",
+    "has_bridge": false
+  }
+]
